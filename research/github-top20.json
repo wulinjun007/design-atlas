@@ -1,0 +1,189 @@
+{
+  "query": "topic:portfolio-website fork:false archived:false",
+  "queriedAt": "2026-12-13 Asia/Shanghai",
+  "ranking": "GitHub Search API, stars desc",
+  "total_count": 30426,
+  "incomplete_results": false,
+  "items": [
+    {
+      "full_name": "academicpages/academicpages.github.io",
+      "html_url": "https://github.com/academicpages/academicpages.github.io",
+      "description": "Github Pages template based upon HTML and Markdown for personal, portfolio-based websites.",
+      "stargazers_count": 17877,
+      "language": "SCSS",
+      "license": "MIT",
+      "updated_at": "2026-12-12T15:48:40Z"
+    },
+    {
+      "full_name": "alshedivat/al-folio",
+      "html_url": "https://github.com/alshedivat/al-folio",
+      "description": "A beautiful, simple, clean, and responsive Jekyll theme for academics",
+      "stargazers_count": 16426,
+      "language": "HTML",
+      "license": "MIT",
+      "updated_at": "2026-12-12T11:53:45Z"
+    },
+    {
+      "full_name": "codewithsadee/vcard-personal-portfolio",
+      "html_url": "https://github.com/codewithsadee/vcard-personal-portfolio",
+      "description": "vCard is a fully responsive personal portfolio website, responsive for all devices.",
+      "stargazers_count": 8189,
+      "language": "HTML",
+      "license": "MIT",
+      "updated_at": "2026-12-12T17:19:04Z"
+    },
+    {
+      "full_name": "saadpasta/developerFolio",
+      "html_url": "https://github.com/saadpasta/developerFolio",
+      "description": "🚀 Software Developer Portfolio Template that helps you showcase your work and skills as a software developer. (This is currently not being actively maintained)",
+      "stargazers_count": 6676,
+      "language": "JavaScript",
+      "license": "GPL-3.0",
+      "updated_at": "2026-12-12T20:20:55Z"
+    },
+    {
+      "full_name": "Evavic44/portfolio-ideas",
+      "html_url": "https://github.com/Evavic44/portfolio-ideas",
+      "description": "A curation of awesome portfolio website ideas for developers and designers to draw inspiration from. Raise a pull request to add more. 💜 ",
+      "stargazers_count": 6452,
+      "language": "Markdown",
+      "license": "MIT",
+      "updated_at": "2026-12-12T20:11:46Z"
+    },
+    {
+      "full_name": "HugoBlox/hugo-theme-academic-cv",
+      "html_url": "https://github.com/HugoBlox/hugo-theme-academic-cv",
+      "description": "🎓 Academic portfolio that boosts citations. AI generates pages, you own as Markdown. BibTeX auto-import, Jupyter, LaTeX, slides, visual block editor — free to host forever. 学术主页，AI 生成，Markdown 拥有 👇",
+      "stargazers_count": 5106,
+      "language": "Jupyter Notebook",
+      "license": "MIT",
+      "updated_at": "2026-12-11T13:53:29Z"
+    },
+    {
+      "full_name": "RyanFitzgerald/devportfolio",
+      "html_url": "https://github.com/RyanFitzgerald/devportfolio",
+      "description": "A modern, minimalist portfolio template built with Astro and Tailwind CSS. Perfect for developers looking to showcase their skills, experience, and projects in a clean, professional way.",
+      "stargazers_count": 5007,
+      "language": "Astro",
+      "license": "MIT",
+      "updated_at": "2026-12-12T20:43:34Z"
+    },
+    {
+      "full_name": "vivek9patel/vivek9patel.github.io",
+      "html_url": "https://github.com/vivek9patel/vivek9patel.github.io",
+      "description": "Web simulation of Ubuntu 20.04, made using NEXT.js & tailwind CSS",
+      "stargazers_count": 4333,
+      "language": "JavaScript",
+      "license": "MIT",
+      "updated_at": "2026-12-11T14:51:34Z"
+    },
+    {
+      "full_name": "ashutosh1919/masterPortfolio",
+      "html_url": "https://github.com/ashutosh1919/masterPortfolio",
+      "description": "🔥 The Complete Customizable Software Developer Portfolio Template which lets you showcase your work and provides each and every detail about you as Software Developer.",
+      "stargazers_count": 4226,
+      "language": "JavaScript",
+      "license": "MIT",
+      "updated_at": "2026-12-12T22:07:39Z"
+    },
+    {
+      "full_name": "rammcodes/Dopefolio",
+      "html_url": "https://github.com/rammcodes/Dopefolio",
+      "description": "Dopefolio 🔥 - Portfolio Template for Developers 🚀",
+      "stargazers_count": 3763,
+      "language": "HTML",
+      "license": "GPL-3.0",
+      "updated_at": "2026-12-11T05:22:01Z"
+    },
+    {
+      "full_name": "adrianhajdin/portfolio_website",
+      "html_url": "https://github.com/adrianhajdin/portfolio_website",
+      "description": "Tutorial created by Enyel Sequeira, taught by JavaScript Mastery",
+      "stargazers_count": 3489,
+      "language": "JavaScript",
+      "license": "UNKNOWN",
+      "updated_at": "2026-12-12T06:52:06Z"
+    },
+    {
+      "full_name": "albinotonnina/albinotonnina.com",
+      "html_url": "https://github.com/albinotonnina/albinotonnina.com",
+      "description": "Personal portfolio website with interactive animations and visual storytelling. Built with React, featuring modular scene management, comprehensive testing, and smooth cross-device performance.",
+      "stargazers_count": 2825,
+      "language": "JavaScript",
+      "license": "NOASSERTION",
+      "updated_at": "2026-12-12T15:35:07Z"
+    },
+    {
+      "full_name": "bedimcode/responsive-portfolio-website-Alexa",
+      "html_url": "https://github.com/bedimcode/responsive-portfolio-website-Alexa",
+      "description": "Responsive Portfolio Website Using HTML, CSS & JavaScript",
+      "stargazers_count": 2676,
+      "language": "CSS",
+      "license": "UNKNOWN",
+      "updated_at": "2026-12-10T22:34:35Z"
+    },
+    {
+      "full_name": "said7388/developer-portfolio",
+      "html_url": "https://github.com/said7388/developer-portfolio",
+      "description": "Software Developer Portfolio Website built with next.js and tailwind CSS that helps you showcase your work and skills as a software developer.",
+      "stargazers_count": 2415,
+      "language": "JavaScript",
+      "license": "UNKNOWN",
+      "updated_at": "2026-12-12T18:53:39Z"
+    },
+    {
+      "full_name": "arifszn/gitprofile",
+      "html_url": "https://github.com/arifszn/gitprofile",
+      "description": "🚀 Create and publish a GitHub-synced portfolio by just providing your GitHub username.",
+      "stargazers_count": 2332,
+      "language": "TypeScript",
+      "license": "MIT",
+      "updated_at": "2026-12-09T08:42:11Z"
+    },
+    {
+      "full_name": "tbakerx/react-resume-template",
+      "html_url": "https://github.com/tbakerx/react-resume-template",
+      "description": "A personal resume website template built with React.js, Typescript, Next.js, and styled with Tailwind css",
+      "stargazers_count": 2150,
+      "language": "TypeScript",
+      "license": "MIT",
+      "updated_at": "2026-12-10T20:16:08Z"
+    },
+    {
+      "full_name": "chrismwilliams/astro-theme-cactus",
+      "html_url": "https://github.com/chrismwilliams/astro-theme-cactus",
+      "description": "A simple Astro theme. Use it to create your blog or website.",
+      "stargazers_count": 1757,
+      "language": "Astro",
+      "license": "MIT",
+      "updated_at": "2026-12-11T16:13:45Z"
+    },
+    {
+      "full_name": "chetanverma16/react-portfolio-template",
+      "html_url": "https://github.com/chetanverma16/react-portfolio-template",
+      "description": "Modern React Portfolio Template (FREE)",
+      "stargazers_count": 1710,
+      "language": "JavaScript",
+      "license": "UNKNOWN",
+      "updated_at": "2026-12-05T06:08:54Z"
+    },
+    {
+      "full_name": "mldangelo/personal-site",
+      "html_url": "https://github.com/mldangelo/personal-site",
+      "description": "My personal website - built with Next for Static-Export, and GitHub Pages.",
+      "stargazers_count": 1702,
+      "language": "TypeScript",
+      "license": "MIT",
+      "updated_at": "2026-12-12T08:59:37Z"
+    },
+    {
+      "full_name": "varadbhogayata/varadbhogayata.github.io",
+      "html_url": "https://github.com/varadbhogayata/varadbhogayata.github.io",
+      "description": "My Portfolio - Personal Website",
+      "stargazers_count": 1544,
+      "language": "HTML",
+      "license": "MIT",
+      "updated_at": "2026-12-11T17:17:00Z"
+    }
+  ]
+}
