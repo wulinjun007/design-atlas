@@ -1,233 +1,99 @@
 <!doctype html>
 <html lang="zh-CN">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="theme-color" content="#f5f5f7" />
-    <meta
-      name="description"
-      content="Design Atlas 汇总作品集、UI/UX、游戏交互、HMI、设计系统、全球个人站与 GitHub 开源项目，帮助设计师更快发现、比较和收藏高质量参考。"
-    />
-    <title>Design Atlas · 全球作品集与设计参考</title>
-    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='15' fill='%231d1d1f'/%3E%3Cpath d='M19 45 28 18h8l9 27h-7l-2-7H27l-2 7Zm10-13h5l-2.5-8Z' fill='white'/%3E%3C/svg%3E" />
-    <link rel="stylesheet" href="./styles.css?v=20261213-4" />
-  </head>
-  <body>
-    <a class="skip-link" href="#explore">跳到资源库</a>
-    <div class="grain" aria-hidden="true"></div>
-    <header class="topbar">
-      <a class="brand" href="#top" aria-label="Design Atlas 首页">
-        <span class="brand-mark"></span>
-        <span>
-          <strong>Design Atlas</strong>
-          <small>Portfolio Intelligence</small>
-        </span>
-      </a>
-      <nav class="topnav" aria-label="页面导航">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="description" content="Design Atlas 汇聚全球作品集、游戏交互、汽车座舱、UI/UX 设计参考与 GitHub 项目，按用途探索并收藏。">
+  <title>Design Atlas · 设计灵感库</title>
+  <link rel="icon" href="./assets/atlas.svg">
+  <link rel="preload" href="./assets/hero.webp" as="image">
+  <link rel="stylesheet" href="./styles.css">
+  <script defer src="./catalog.js"></script>
+  <script defer src="./research/design-resources.js"></script>
+  <script defer src="./script.js"></script>
+</head>
+<body>
+  <a href="#library" class="skip">跳至资源列表</a>
+  <header>
+    <div class="wrap bar">
+      <a class="brand" href="#explore"><img src="./assets/atlas.svg" alt="" width="35" height="35">Design Atlas</a>
+      <nav aria-label="主导航">
         <a href="#explore">探索</a>
         <a href="#global">全球精选</a>
-        <a href="#opensource">GitHub</a>
-        <a href="#collections">分类</a>
-        <a href="#saved">收藏</a>
+        <a href="#opensource">GitHub 项目</a>
       </nav>
-      <button class="motion-control" id="motionControl" type="button" aria-pressed="false">
-        <span aria-hidden="true">◐</span><span>减少动态</span>
-      </button>
-    </header>
-
-    <main id="top">
-      <section class="shell hero">
-        <div class="hero-copy">
-          <p class="eyebrow">A global design reference system</p>
-          <h1>从灵感，<br />到设计判断。</h1>
-          <p class="hero-lede">
-            汇总 80 个原始收藏、全球个人站与 GitHub 开源项目。为产品设计、游戏 UI、HMI、设计系统和创意前端研究，提供更快的发现、比较与复访路径。
-          </p>
-          <div class="hero-command" role="search">
-            <label for="heroSearch">
-              <span aria-hidden="true">⌕</span>
-              <input id="heroSearch" type="search" placeholder="先搜一个方向：Mobbin、HMI、Game UI、Case Study..." autocomplete="off" />
-            </label>
-            <div class="quick-cats" aria-label="快速分类入口">
-              <button type="button" data-quick-category="ux">UI/UX</button>
-              <button type="button" data-quick-category="game">游戏 UI</button>
-              <button type="button" data-quick-category="system">设计系统</button>
-              <button type="button" data-quick-category="creative">创意前端</button>
-            </div>
-          </div>
-          <div class="hero-actions">
-            <a class="primary-action" href="#explore">探索全部参考</a>
-            <button class="ghost-action" id="focusTopTen" type="button">只看长期必看 10 个</button>
-          </div>
-        </div>
-
-        <aside class="signal-panel" aria-label="精选推荐概览">
-          <div class="signal-header">
-            <span>Editor’s Focus</span>
-            <strong>10</strong>
-          </div>
-          <div class="focus-stack" id="focusStack"></div>
-        </aside>
-      </section>
-
-      <section class="shell command-surface" id="explore">
-        <div class="command-head">
-          <div>
-            <p class="eyebrow">Explore faster</p>
-            <h2>搜索、筛选、优先级和用途在同一个视野里。</h2>
-          </div>
-          <div class="stats-grid" aria-label="资源统计">
-            <span><strong id="totalCount">0</strong> 站点</span>
-            <span><strong>9</strong> 主题</span>
-            <span><strong id="verifiedCount">0</strong> 已确认</span>
-          </div>
-        </div>
-
-        <div class="toolbar" role="search">
-          <label class="search-box" for="searchInput">
-            <span aria-hidden="true">⌕</span>
-            <input id="searchInput" type="search" placeholder="搜索名称、用途、标签、适合人群..." autocomplete="off" />
-          </label>
-          <div class="select-wrap">
-            <label for="priorityFilter">优先级</label>
-            <select id="priorityFilter">
-              <option value="all">全部</option>
-              <option value="3">⭐⭐⭐</option>
-              <option value="2">⭐⭐</option>
-              <option value="1">⭐</option>
-            </select>
-          </div>
-          <button class="filter-toggle active" type="button" data-status="all">全部</button>
-          <button class="filter-toggle" type="button" data-status="verified">已确认</button>
-          <button class="filter-toggle" type="button" data-status="pending">待核验</button>
-          <button class="filter-toggle" type="button" data-status="historic">历史站点</button>
-        </div>
-
-        <div class="category-rail" id="categoryRail" aria-label="分类筛选"></div>
-
-        <div class="workspace-grid">
-          <aside class="memory-panel" id="saved">
-            <section>
-              <div class="panel-title">
-                <span>收藏占位</span>
-                <small>Local board</small>
-              </div>
-              <div class="empty-state" id="savedList">
-                <strong>尚未收藏</strong>
-                <p>点击卡片上的收藏按钮后，这里会成为你的短名单。</p>
-              </div>
-            </section>
-
-            <section>
-              <div class="panel-title">
-                <span>最近浏览占位</span>
-                <small>Last viewed</small>
-              </div>
-              <div class="empty-state" id="recentList">
-                <strong>还没有访问记录</strong>
-                <p>访问按钮会把站点加入最近浏览，方便回到刚研究过的资料。</p>
-              </div>
-            </section>
-          </aside>
-
-          <section class="results-area">
-            <div class="results-meta">
-              <span id="resultCount">0 个结果</span>
-              <button class="text-button" type="button" id="resetFilters">重置筛选</button>
-            </div>
-            <div class="site-grid" id="siteGrid"></div>
-          </section>
-        </div>
-      </section>
-
-      <section class="shell atlas-section global-section" id="global" aria-labelledby="globalTitle">
-        <div class="section-heading-wide">
-          <div>
-            <p class="eyebrow">Global spotlight · 6 references</p>
-            <h2 id="globalTitle">先比较表达，再决定复杂度。</h2>
-          </div>
-          <p>六个国际原站按内容优先、局部增强与沉浸式体验分层。这里提炼的是可迁移的做法与代价，不是全球质量排名，也不复制第三方画面。</p>
-        </div>
-        <div class="segment-control" role="group" aria-label="筛选全球精选">
-          <button type="button" data-global-filter="all" aria-pressed="true">全部</button>
-          <button type="button" data-global-filter="2d" aria-pressed="false">内容与微交互</button>
-          <button type="button" data-global-filter="hybrid" aria-pressed="false">局部增强</button>
-          <button type="button" data-global-filter="3d" aria-pressed="false">沉浸式</button>
-        </div>
-        <div class="global-grid" id="globalGrid"></div>
-      </section>
-
-      <section class="open-source-section" id="opensource" aria-labelledby="githubTitle">
-        <div class="shell atlas-section">
-          <div class="section-heading-wide">
-            <div>
-              <p class="eyebrow">Open source · GitHub Top 20</p>
-              <h2 id="githubTitle">看热度，也看它是否适合你。</h2>
-            </div>
-            <p>2026-12-13 重新查询 <code>topic:portfolio-website fork:false archived:false</code>，按 Stars 降序。Stars 只代表该检索口径下的热度，不是设计质量、许可完整性或求职效果分。</p>
-          </div>
-          <div class="github-summary">
-            <div><strong>30,426</strong><span>实时命中</span></div>
-            <div><strong>20</strong><span>本页候选</span></div>
-            <div><strong id="mitCount">0</strong><span>API 标记 MIT</span></div>
-            <a href="https://github.com/search?q=topic%3Aportfolio-website+fork%3Afalse+archived%3Afalse&amp;type=repositories&amp;s=stars&amp;o=desc" target="_blank" rel="noopener noreferrer">打开原始查询 ↗</a>
-          </div>
-          <div class="repo-toolbar">
-            <label class="search-box" for="repoSearch"><span aria-hidden="true">⌕</span><input id="repoSearch" type="search" placeholder="搜索仓库、技术、许可或用途..." autocomplete="off" /></label>
-            <span id="repoCount" aria-live="polite">20 个项目</span>
-          </div>
-          <div class="repo-grid" id="repoGrid"></div>
-        </div>
-      </section>
-
-      <section class="shell collections" id="collections">
-        <div class="section-kicker">
-          <p class="eyebrow">Collections</p>
-          <h2>九个研究入口，分别服务不同设计任务。</h2>
-        </div>
-        <div class="collection-grid" id="collectionGrid"></div>
-      </section>
-    </main>
-
-    <footer class="site-footer">
-      <div class="shell footer-grid">
-        <div><a class="brand footer-brand" href="#top"><span class="brand-mark"></span><strong>Design Atlas</strong></a><p>把收藏变成可以复用的设计判断。</p></div>
-        <div><strong>研究边界</strong><p>原始收藏 80 条；全球精选 6 个原站；GitHub 前 20 为 2026-12-13 的 Stars 快照。未确认链接不补造，第三方内容与商标归各自作者。</p></div>
-        <div><strong>隐私</strong><p>收藏、最近浏览与减少动态只保存在当前浏览器；无账号、无追踪、无第三方运行时依赖。</p></div>
+      <div class="personal">
+        <a href="#saved" title="我的收藏" aria-label="我的收藏"><i data-icon="bookmark"></i><span>我的收藏</span><b id="savedCount"></b></a>
+        <a href="#recent" class="circle" title="最近浏览" aria-label="最近浏览"><i data-icon="clock"></i></a>
+        <button class="circle" id="theme" aria-label="切换深浅外观"></button>
       </div>
-    </footer>
-
-    <template id="cardTemplate">
-      <article class="site-card">
-        <div class="card-topline">
-          <span class="category-pill"></span>
-          <button class="save-button" type="button" aria-label="收藏站点">♡</button>
+    </div>
+  </header>
+  <main class="wrap">
+    <noscript>请开启 JavaScript 以浏览、检索和收藏设计资料。</noscript>
+    <section class="hero" id="hero" aria-labelledby="headline">
+      <div class="hero-art"></div>
+      <div class="intro">
+        <h1 id="headline">设计灵感库</h1>
+        <p id="subtitle">探索全球作品集、设计资源与开源项目</p>
+        <form role="search" class="search">
+          <i data-icon="search"></i>
+          <input type="search" aria-label="搜索资源" placeholder="搜索网站、标签、用途或 GitHub 项目" id="search" autocomplete="off" maxlength="120" enterkeyhint="search">
+          <kbd>⌘ K</kbd>
+          <button type="button" id="clearSearch" aria-label="清空搜索" hidden><i data-icon="x"></i></button>
+        </form>
+      </div>
+    </section>
+    <section id="featured" aria-label="编辑精选">
+      <div class="heading">
+        <h2>编辑精选</h2>
+        <div class="tools">
+          <a href="#featured-all" class="more">查看全部<i data-icon="right"></i></a>
+          <button id="prev" class="circle" aria-label="上一组精选"><i data-icon="left"></i></button>
+          <button id="next" class="circle" aria-label="下一组精选"><i data-icon="right"></i></button>
         </div>
-        <h3></h3>
-        <p class="summary"></p>
-        <div class="meta-row">
-          <span class="priority"></span>
-          <span class="status-badge"></span>
+      </div>
+      <div id="rail" tabindex="0" aria-label="精选资源，可横向滚动"></div>
+    </section>
+    <section id="library" tabindex="-1">
+      <div class="heading">
+        <h2><span id="viewTitle">全部资源</span><span id="count" aria-live="polite"></span></h2>
+        <div class="tools">
+          <button id="clearHistory" hidden>清空记录</button>
+          <div class="panel">
+            <button id="filter" aria-expanded="false" aria-controls="filters"><i data-icon="filter"></i>筛选</button>
+            <form id="filters" hidden>
+              <label>推荐指数<select id="priority"><option value="">全部推荐指数</option><option value="3">三星 · 优先研究</option><option value="2">二星 · 值得参考</option><option value="1">一星 · 补充线索</option></select></label>
+              <label>链接状态<select id="status"><option value="">全部状态</option><option value="linked">有访问链接</option><option value="pending">待核验</option><option value="historic">历史归档</option><option value="concept">搭建思路</option></select></label>
+              <label>排列方式<select id="sort"><option value="">默认顺序</option><option value="stars">推荐指数优先</option><option value="name">名称 A–Z</option></select></label>
+              <div><button type="reset">重置筛选</button><button type="submit" class="primary">完成</button></div>
+            </form>
+          </div>
+          <div class="views" role="group" aria-label="切换视图">
+            <button data-view="grid" aria-label="网格视图" title="网格视图"><i data-icon="grid"></i></button>
+            <button data-view="list" aria-label="列表视图" title="列表视图"><i data-icon="list"></i></button>
+          </div>
         </div>
-        <dl class="detail-list">
-          <div>
-            <dt>用途</dt>
-            <dd class="use"></dd>
-          </div>
-          <div>
-            <dt>适合谁看</dt>
-            <dd class="audience"></dd>
-          </div>
-          <div>
-            <dt>核心价值</dt>
-            <dd class="value"></dd>
-          </div>
-        </dl>
-        <div class="tag-row"></div>
-        <a class="visit-link" target="_blank" rel="noreferrer">访问网站</a>
-      </article>
-    </template>
-
-    <script src="./script.js?v=20261213-4"></script>
-  </body>
+      </div>
+      <div id="chips" aria-label="分类"></div>
+      <div id="context"></div>
+      <div id="cards"></div>
+      <button id="load" hidden>显示更多<i data-icon="down"></i></button>
+    </section>
+  </main>
+  <footer class="wrap">
+    <span>Design Atlas</span>
+    <a href="./open-type-atlas/">字体图鉴 <i data-icon="arrow"></i></a>
+    <a href="https://github.com/wulinjun007/design-atlas/tree/main/research" target="_blank" rel="noopener noreferrer">收录说明 <i data-icon="arrow"></i></a>
+    <button id="motion">减少动态</button>
+    <button id="top">回到顶部 ↑</button>
+  </footer>
+  <dialog aria-labelledby="detailTitle" id="detail"></dialog>
+  <dialog id="confirmClear" aria-labelledby="confirmTitle">
+    <h2 id="confirmTitle">清空最近浏览？</h2>
+    <p>将清除此浏览器中的浏览记录，收藏会保留。</p>
+    <form method="dialog"><button value="cancel" autofocus>取消</button><button class="primary" value="ok">确认清空</button></form>
+  </dialog>
+  <div id="toast" role="status"></div>
+</body>
 </html>
