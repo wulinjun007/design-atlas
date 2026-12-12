@@ -1,0 +1,110 @@
+[
+  {
+    "id": "GL-01",
+    "url": "https://docs.xbox.com/build/game-principles/accessibility/xbox-accessibility-guidelines",
+    "status": 200,
+    "final_url": "https://docs.xbox.com/build/game-principles/accessibility/xbox-accessibility-guidelines",
+    "content_type": "text/html; charset=utf-8",
+    "check": "HTTP可达不等于内容或合规核验",
+    "date": "2026-12-13"
+  },
+  {
+    "id": "GL-02",
+    "url": "https://gameaccessibilityguidelines.com/full-list/",
+    "status": 200,
+    "final_url": "https://gameaccessibilityguidelines.com/full-list/",
+    "content_type": "text/html; charset=UTF-8",
+    "check": "HTTP可达不等于内容或合规核验",
+    "date": "2026-12-13"
+  },
+  {
+    "id": "GL-03",
+    "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/common-ui-plugin-for-advanced-user-interfaces-in-unreal-engine",
+    "status": 200,
+    "final_url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/common-ui-plugin-for-advanced-user-interfaces-in-unreal-engine",
+    "content_type": "text/html; charset=utf-8",
+    "check": "HTTP可达不等于内容或合规核验",
+    "date": "2026-12-13"
+  },
+  {
+    "id": "GL-04",
+    "url": "https://developer.apple.com/design/human-interface-guidelines/",
+    "status": 200,
+    "final_url": "https://developer.apple.com/design/human-interface-guidelines/",
+    "content_type": "text/html",
+    "check": "HTTP可达不等于内容或合规核验",
+    "date": "2026-12-13"
+  },
+  {
+    "id": "GL-05",
+    "url": "https://www.w3.org/WAI/WCAG22/Understanding/",
+    "status": 200,
+    "final_url": "https://www.w3.org/WAI/WCAG22/Understanding/",
+    "content_type": "text/html; charset=utf-8",
+    "check": "HTTP可达不等于内容或合规核验",
+    "date": "2026-12-13"
+  },
+  {
+    "id": "GL-06",
+    "url": "https://www.gov.uk/service-manual/design",
+    "status": 200,
+    "final_url": "https://www.gov.uk/service-manual/design",
+    "content_type": "text/html; charset=utf-8",
+    "check": "HTTP可达不等于内容或合规核验",
+    "date": "2026-12-13"
+  },
+  {
+    "id": "GL-07",
+    "url": "https://www.isa.org/standards/isa-101-series-of-standards",
+    "status": 200,
+    "final_url": "https://www.isa.org/standards/isa-101-series-of-standards",
+    "content_type": "text/html;charset=UTF-8",
+    "check": "HTTP可达不等于内容或合规核验",
+    "date": "2026-12-13"
+  },
+  {
+    "id": "GL-08",
+    "url": "https://www.siemens.com/en-us/products/simatic-hmi/unified-design-practice/",
+    "status": 200,
+    "final_url": "https://www.siemens.com/en-us/products/simatic-hmi/unified-design-practice/",
+    "content_type": "text/html",
+    "check": "HTTP可达不等于内容或合规核验",
+    "date": "2026-12-13"
+  },
+  {
+    "id": "GL-09",
+    "url": "https://infosys.beckhoff.com/content/1033/tc3_plc_intro/3524501003.html",
+    "status": 200,
+    "final_url": "https://infosys.beckhoff.com/content/1033/tc3_plc_intro/3524501003.html",
+    "content_type": "text/html",
+    "check": "HTTP可达不等于内容或合规核验",
+    "date": "2026-12-13"
+  },
+  {
+    "id": "GL-10",
+    "url": "https://source.android.com/docs/automotive/driver_distraction/consume",
+    "status": 200,
+    "final_url": "https://source.android.com/docs/automotive/driver_distraction/consume",
+    "content_type": "text/html; charset=utf-8",
+    "check": "HTTP可达不等于内容或合规核验",
+    "date": "2026-12-13"
+  },
+  {
+    "id": "GL-11",
+    "url": "https://developer.apple.com/design/human-interface-guidelines/carplay",
+    "status": 200,
+    "final_url": "https://developer.apple.com/design/human-interface-guidelines/carplay",
+    "content_type": "text/html",
+    "check": "HTTP可达不等于内容或合规核验",
+    "date": "2026-12-13"
+  },
+  {
+    "id": "GL-12",
+    "url": "https://tc.canada.ca/en/road-transportation/stay-safe-when-driving/transport-canada-guidelines-limit-distraction-visual-displays-vehicles",
+    "status": 200,
+    "final_url": "https://tc.canada.ca/en/road-transportation/stay-safe-when-driving/transport-canada-guidelines-limit-distraction-visual-displays-vehicles",
+    "content_type": "text/html; charset=UTF-8",
+    "check": "HTTP可达不等于内容或合规核验",
+    "date": "2026-12-13"
+  }
+]

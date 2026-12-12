@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-13",
+  "query": "portfolio website in:description archived:false fork:false",
+  "sort": "stars",
+  "order": "desc",
+  "per_page": 20,
+  "total_count": 410618,
+  "api_url": "https://api.github.com/search/repositories?q=portfolio%20website%20in%3Adescription%20archived%3Afalse%20fork%3Afalse&sort=stars&order=desc&per_page=20",
+  "search_url": "https://github.com/search?q=portfolio+website+in%3Adescription+archived%3Afalse+fork%3Afalse&type=repositories&s=stars&o=desc",
+  "method": "GitHub公开REST搜索，第一页20条，按star降序；同star按API返回次序，不宣称穷尽。",
+  "scope": "网站实现、作品集表达和原站发现的公开仓库；不评定游戏、互联网、制造业或汽车设计师水平。",
+  "limitations": [
+    "英文描述与开源开发者偏差明显。",
+    "Star仅表示此查询口径下的流行度，非代码质量、交互判断或求职效果。",
+    "Topic初次探索混入金融portfolio，因此另保留探索响应，最终榜采用明确website描述口径。",
+    "仓库许可不自动覆盖第三方截图、品牌和演示素材。",
+    "只深读5个README；未安装或运行所有20个仓库。"
+  ]
+}
