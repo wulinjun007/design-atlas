@@ -5,7 +5,7 @@
 ## 可复查的 GitHub 检索
 
 - 查询 `topic:font archived:false fork:false stars:>100`，按 Stars 降序取前 20 项。快照总匹配 460，API 的 `incomplete_results` 为 `false`。[打开 GitHub 原查询](https://github.com/search?q=topic%3Afont+archived%3Afalse+fork%3Afalse+stars%3A%3E100&type=repositories&s=stars&o=desc) · [REST 查询](https://api.github.com/search/repositories?q=topic%3Afont+archived%3Afalse+fork%3Afalse+stars%3A%3E100&sort=stars&order=desc&per_page=20&page=1)
-- 保留检索的原始前 20 顺序和 Star 数量，同时标注字体、图标库、索引、开发工具等用途。Star 代表该时点在此搜索范围内的社区关注度，字体取舍还要看真实字形、授权和用例。[网站快照](./index.html#ranking) · [快照数据](./research.js)
+- 保留检索的原始前 20 顺序和 Star 数量，同时标注字体、图标库、索引、开发工具等用途。Star 代表该时点在此搜索范围内的社区关注度，字体取舍还要看真实字形、授权和用例。[网站快照](https://wulinjun007.github.io/design-atlas/open-type-atlas/#ranking) · [快照数据](./research.js)
 - GitHub 标签依赖项目自行添加，榜单存在语言、标签和受众偏差。站内全球资源以文字体系和使用场景扩展检索覆盖。[W3C 全球文字资料](https://www.w3.org/International/typography/) · [Fonts In Use](https://fontsinuse.com/)
 
 ## 主要参考与转化
