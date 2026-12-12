@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f5f7">
+  <meta name="description" content="为 HMI、设计提案和个人作品集准备的字体库。试排中文粗标题、英文展示字和仪表数字，查官方来源与授权。">
+  <title>字样库 · 开源字体与排版试验台</title>
+  <link rel="icon" href="./assets/icon.png" type="image/png">
+  <link rel="stylesheet" href="./font-faces.css">
+  <link rel="stylesheet" href="./style.css">
+  <script src="./catalog.js" defer></script>
+  <script src="./research.js" defer></script>
+  <script src="./atlas.js" defer></script>
+</head>
+<body id="top">
+  <a class="skip-link" href="#main">跳到主要内容</a>
+  <header class="topbar">
+    <div class="page topbar-inner">
+      <a class="brand" href="#top" aria-label="字样库首页"><span class="brand-mark" aria-hidden="true">Aa</span><span>字样库</span></a>
+      <nav aria-label="主要导航">
+        <a href="#library">字体库</a><a href="#compare">试字体</a><a href="#world">全球资源</a><a href="#projects">GitHub</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page hero" aria-labelledby="intro-title">
+      <div class="hero-heading">
+        <div>
+          <p class="eyebrow">开放字体 / HMI 与作品集</p>
+          <h1 id="intro-title">让重点，一眼可见<span>。</span></h1>
+        </div>
+        <div class="hero-action">
+          <p>给封面找一款够粗的字，<br class="desktop-break">给仪表挑一组清楚的数字。</p>
+          <a href="#library" class="button primary">浏览字体库 <span aria-hidden="true">↘</span></a>
+        </div>
+      </div>
+
+      <div class="hero-board">
+        <div class="board-top"><span>字体试样</span><span lang="en">TYPE SPECIMEN / 01</span></div>
+        <div class="board-grid">
+          <button type="button" data-preset="zh" class="board-field board-chinese">
+            <span class="board-glyph">锋芒</span>
+            <span class="board-caption"><b>中文粗标题</b><span lang="en">Noto Sans SC · 900</span></span>
+            <span class="board-arrow" aria-hidden="true">↗</span>
+          </button>
+          <button type="button" data-preset="en" class="board-field board-english">
+            <span class="board-glyph" lang="en">SHIFT</span>
+            <span class="board-caption"><b>英文展示字</b><span lang="en">Archivo Black</span></span>
+            <span class="board-arrow" aria-hidden="true">↗</span>
+          </button>
+          <button type="button" data-preset="num" class="board-field board-numeric">
+            <span class="board-glyph"><span>128.6</span> <small>km/h</small></span>
+            <span class="board-caption"><b>仪表数字</b><span lang="en">Orbitron · 700</span></span>
+            <span class="board-arrow" aria-hidden="true">↗</span>
+          </button>
+        </div>
+        <div class="board-bottom"><span>点选字样，打开试排</span><span>简中 · 拉丁 · 0–9</span></div>
+      </div>
+    </section>
+
+    <section class="page section" id="library" aria-labelledby="library-title">
+      <div class="section-heading">
+        <div><p class="eyebrow">THE COLLECTION</p><h2 id="library-title">先挑一款。</h2></div>
+        <p>先看字形，再看用途。每款都有官方来源和许可入口。</p>
+      </div>
+      <div class="library-controls">
+        <div class="pill-group" id="library-filters" aria-label="按用途筛选">
+          <button type="button" data-filter="all" aria-pressed="true">全部</button>
+          <button type="button" data-filter="zh" aria-pressed="false">中文标题</button>
+          <button type="button" data-filter="en" aria-pressed="false">英文展示</button>
+          <button type="button" data-filter="num" aria-pressed="false">仪表数字</button>
+          <button type="button" data-filter="body" aria-pressed="false">正文与 UI</button>
+          <button type="button" data-filter="world" aria-pressed="false">全球文字</button>
+        </div>
+        <div class="search-group">
+          <label class="visually-hidden" for="font-search">搜索字体</label>
+          <input type="search" id="font-search" placeholder="搜索字体、中文名或用途" autocomplete="off">
+          <label class="visually-hidden" for="license-filter">许可筛选</label>
+          <select id="license-filter"><option value="all">全部许可</option><option value="OFL-1.1">SIL OFL</option><option value="IPA 1.0">IPA 1.0</option><option value="ITF FFL">ITF FFL</option></select>
+        </div>
+      </div>
+      <p class="result-count" id="font-count" role="status"></p>
+      <div class="library-grid" id="font-grid"></div>
+      <div class="more-row"><button type="button" class="button secondary" id="more-fonts" hidden>查看更多字体 <span aria-hidden="true">↓</span></button></div>
+      <noscript><p>启用 JavaScript 后可搜索并试排。也可以直接打开 <a href="https://fonts.google.com/">Google Fonts</a> 或 <a href="https://github.com/adobe-fonts/source-han-sans">思源黑体</a>。</p></noscript>
+    </section>
+
+    <section class="section lab-section" id="compare" aria-labelledby="compare-title">
+      <div class="page">
+        <div class="section-heading">
+          <div><p class="eyebrow">TYPE LAB</p><h2 id="compare-title" tabindex="-1">把字放一起看。</h2></div>
+          <p>输入你的文案，用同一字号比较字重、缺字和数字对齐。</p>
+        </div>
+        <div class="lab">
+          <div class="lab-controls">
+            <div class="control-group text-control">
+              <div class="label-line"><label for="sample-text">试排文案</label><span id="sample-count"></span></div>
+              <textarea id="sample-text" rows="2" maxlength="120" spellcheck="false" dir="auto">锋芒与秩序</textarea>
+            </div>
+            <div class="control-group">
+              <div class="label-line"><label for="font-size">字号</label><output id="size-value" for="font-size">64 px</output></div>
+              <input id="font-size" type="range" min="20" max="112" value="64">
+              <label class="check-control"><input id="tabular" type="checkbox"> 等宽数字 <span lang="en">(tnum)</span></label>
+            </div>
+            <div class="pill-group sample-pills" aria-label="试排预设">
+              <button type="button" data-preset="zh">中文粗标题</button>
+              <button type="button" data-preset="en">英文封面</button>
+              <button type="button" data-preset="num">数字与单位</button>
+              <button type="button" data-preset="rtl">阿拉伯文 / RTL</button>
+            </div>
+          </div>
+          <div class="comparison-grid" id="comparison">
+            <div class="comparison-card" data-side="a">
+              <div class="compare-controls"><div class="control-group"><label for="font-a">字体 A</label><select id="font-a"></select></div><div class="control-group weight-control"><label for="weight-a">字重 A</label><select id="weight-a"></select></div></div>
+              <div class="compare-specimen" id="preview-a"><p dir="auto"></p></div>
+              <div class="compare-info"><p class="coverage-state" id="coverage-a"></p><p class="measure-state" id="measure-a"></p><div class="compare-links"></div></div>
+            </div>
+            <div class="comparison-card" data-side="b">
+              <div class="compare-controls"><div class="control-group"><label for="font-b">字体 B</label><select id="font-b"></select></div><div class="control-group weight-control"><label for="weight-b">字重 B</label><select id="weight-b"></select></div></div>
+              <div class="compare-specimen" id="preview-b"><p dir="auto"></p></div>
+              <div class="compare-info"><p class="coverage-state" id="coverage-b"></p><p class="measure-state" id="measure-b"></p><div class="compare-links"></div></div>
+            </div>
+          </div>
+          <p class="lab-note">缺字按本站网页字样计算，显示效果取决于系统后备字体。完整桌面版请从上游下载。数字宽度按当前浏览器实测。</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="page section use-section" id="pairings" aria-labelledby="pairings-title">
+      <div class="section-heading"><div><p class="eyebrow">IN PRACTICE</p><h2 id="pairings-title">从这三组开始。</h2></div><p>把字形放进实际版面，再决定哪组适合你的项目。</p></div>
+      <div class="pairings">
+        <article class="pair-card pair-cover">
+          <p class="pair-visual"><span>作品集</span><strong lang="en">SHIFT.</strong></p>
+          <h3>封面与章节</h3><p>Noto Sans SC 900 + Archivo Black</p><button type="button" class="text-link" data-preset="en">试排英文标题 <span aria-hidden="true">↗</span></button>
+        </article>
+        <article class="pair-card pair-dash">
+          <div class="pair-visual"><span class="speed">086 <small>km/h</small></span><span class="dash-line" aria-hidden="true"></span><small>剩余里程　312 km</small></div>
+          <h3>驾驶舱概念稿</h3><p>Orbitron 做大读数，Inter 做动态数据</p><button type="button" class="text-link" data-preset="num">比较数字宽度 <span aria-hidden="true">↗</span></button>
+        </article>
+        <article class="pair-card pair-body">
+          <div class="pair-visual"><span lang="en">Design review</span><strong>交互方案</strong><i aria-hidden="true"></i><small>信息层级 · 操作反馈</small></div>
+          <h3>提案与正文</h3><p>Source Sans 3 + Noto Sans SC 400</p><button type="button" class="text-link" data-preset="body">试排正文 <span aria-hidden="true">↗</span></button>
+        </article>
+      </div>
+      <p class="micro-note">驾驶舱样张用于概念排版。实际车载界面需另行验证字号、辨识度和驾驶时的可读性。<a href="https://developer.android.com/design/ui/cars/guides/foundations/design-principles">Android 车载设计原则 ↗</a></p>
+    </section>
+
+    <section class="section global-section" id="world" aria-labelledby="world-title">
+      <div class="page">
+        <div class="section-heading"><div><p class="eyebrow">WORLD TYPOGRAPHY</p><h2 id="world-title">跨文字，也讲究。</h2></div><p>从字形到断行、标点与阅读方向。按文字体系找样张和排版资料。</p></div>
+        <div class="world-grid" id="world-grid"></div>
+        <div class="subheading"><h3>案例、知识与开发</h3></div>
+        <div class="reference-grid" id="reference-grid"></div>
+      </div>
+    </section>
+
+    <section class="page section projects-section" id="projects" aria-labelledby="projects-title">
+      <div class="section-heading"><div><p class="eyebrow">OPEN SOURCE ON GITHUB</p><h2 id="projects-title">沿着项目找源头。</h2></div><p>先看和 HMI、作品集有关的项目，再查 GitHub 检索的完整前 20 项。</p></div>
+      <div class="project-highlights" id="project-highlights"></div>
+      <details class="ranking-box" id="ranking">
+        <summary><span>GitHub Top 20 检索快照</span><span class="details-meta">2026.12.13 · 按 Star 降序</span></summary>
+        <div class="ranking-content">
+          <p id="ranking-method"></p>
+          <div class="table-scroll" role="region" aria-label="GitHub 前 20 项目" tabindex="0">
+            <table>
+              <caption class="visually-hidden">GitHub 字体主题 Star 排名快照</caption>
+              <thead><tr><th scope="col">排名</th><th scope="col">仓库</th><th scope="col">Stars</th><th scope="col">主要用途</th></tr></thead>
+              <tbody id="ranking-rows"></tbody>
+            </table>
+          </div>
+        </div>
+      </details>
+    </section>
+
+    <section class="section guide-section" id="guide" aria-labelledby="guide-title">
+      <div class="page">
+        <div class="section-heading"><div><p class="eyebrow">FIGMA & LICENSING</p><h2 id="guide-title">用进你的方案。</h2></div></div>
+        <div class="guide-grid">
+          <article><h3>Figma 里怎么试</h3><ol>
+            <li>从官方入口下载桌面版 <code>.ttf</code> 或 <code>.otf</code>，解压后装入 macOS 字体册。</li>
+            <li>重开 Figma 桌面端。Chrome 网页端按 Figma 指引启用字体服务并允许本地网络访问。</li>
+            <li>用卡片上的英文家族名搜索。试 400、700 和字体支持的最重字阶，密集数字再查 OpenType 的 <span lang="en">Tabular Figures</span>。</li>
+          </ol><div class="guide-links"><a href="https://help.figma.com/hc/en-us/articles/34458998159511-Local-network-access-in-Figma">本地字体服务 ↗</a><a href="https://help.figma.com/hc/en-us/articles/5579502031511-Use-variable-fonts">可变字体 ↗</a><a href="https://help.figma.com/hc/en-us/articles/4913951097367-Use-OpenType-features">OpenType 设置 ↗</a></div></article>
+          <article><h3>能用在公开作品集吗？</h3><p>本库标为 SIL OFL 的字体允许制作并公开展示作品，也可用于商业设计。再分发字体文件时保留版权和许可证，修改字体需遵守保留名称等条款。</p><p>霞鹜新晰黑和新致宋采用 IPA Font License 1.0。Satoshi、Clash Display 适用 ITF Free Font License。发布字体文件或衍生版本前，按对应原文核查。</p><div class="guide-links"><a href="https://openfontlicense.org/ofl-faq/">OFL 官方 FAQ ↗</a><a href="https://github.com/lxgw/LxgwNeoXiHei/blob/main/LICENSE.md">IPA 条款 ↗</a><a href="https://www.fontshare.com/licenses/itf-ffl">Fontshare 条款 ↗</a></div></article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer"><div class="page footer-inner">
+    <a class="brand" href="#top"><span class="brand-mark" aria-hidden="true">Aa</span><span>字样库</span></a>
+    <div><a href="https://github.com/wulinjun007/design-atlas/tree/main/open-type-atlas">网站源码 ↗</a><a href="https://github.com/wulinjun007/design-atlas/blob/main/open-type-atlas/research.md">调研与验收 ↗</a><a href="#top">返回顶部 ↑</a></div>
+  </div></footer>
+</body>
+</html>

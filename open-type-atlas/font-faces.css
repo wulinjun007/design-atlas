@@ -1,0 +1,55 @@
+@font-face { font-family: 'Atlas Preview notosanssc'; src: url('./fonts/notosanssc.woff2') format('woff2'); font-style: normal; font-weight: 100 900; font-display: swap; }
+@font-face { font-family: 'Atlas Preview archivoblack'; src: url('./fonts/archivoblack.woff2') format('woff2'); font-style: normal; font-weight: 400; font-display: swap; }
+@font-face { font-family: 'Atlas Preview orbitron'; src: url('./fonts/orbitron.woff2') format('woff2'); font-style: normal; font-weight: 400 900; font-display: swap; }
+@font-face { font-family: 'Atlas Preview smiley-sans'; src: url('./fonts/smiley-sans.woff2') format('woff2'); font-style: normal; font-weight: 400; font-display: swap; }
+@font-face { font-family: 'Atlas Preview wdxllubrifontsc'; src: url('./fonts/wdxllubrifontsc.woff2') format('woff2'); font-style: normal; font-weight: 400; font-display: swap; }
+@font-face { font-family: 'Atlas Preview notoserifsc'; src: url('./fonts/notoserifsc.woff2') format('woff2'); font-style: normal; font-weight: 200 900; font-display: swap; }
+@font-face { font-family: 'Atlas Preview anton'; src: url('./fonts/anton.woff2') format('woff2'); font-style: normal; font-weight: 400; font-display: swap; }
+@font-face { font-family: 'Atlas Preview inter'; src: url('./fonts/inter.woff2') format('woff2'); font-style: normal; font-weight: 100 900; font-display: swap; }
+@font-face { font-family: 'Atlas Preview rajdhani'; src: url('./fonts/rajdhani.woff2') format('woff2'); font-style: normal; font-weight: 700; font-display: swap; }
+@font-face { font-family: 'Atlas Preview leaguespartan'; src: url('./fonts/leaguespartan.woff2') format('woff2'); font-style: normal; font-weight: 100 900; font-display: swap; }
+@font-face { font-family: 'Atlas Preview geistmono'; src: url('./fonts/geistmono.woff2') format('woff2'); font-style: normal; font-weight: 100 900; font-display: swap; }
+@font-face { font-family: 'Atlas Preview ibmplexsans'; src: url('./fonts/ibmplexsans.woff2') format('woff2'); font-style: normal; font-weight: 100 700; font-display: swap; }
+@font-face { font-family: 'Atlas Preview be-vietnam-pro'; src: url('./fonts/be-vietnam-pro.woff2') format('woff2'); font-style: normal; font-weight: 900; font-display: swap; }
+@font-face { font-family: 'Atlas Preview lxgw-wenkai'; src: url('./fonts/lxgw-wenkai.woff2') format('woff2'); font-style: normal; font-weight: 400; font-display: swap; }
+@font-face { font-family: 'Atlas Preview lxgw-bright'; src: url('./fonts/lxgw-bright.woff2') format('woff2'); font-style: normal; font-weight: 400; font-display: swap; }
+@font-face { font-family: 'Atlas Preview zhuque'; src: url('./fonts/zhuque.woff2') format('woff2'); font-style: normal; font-weight: 400; font-display: swap; }
+@font-face { font-family: 'Atlas Preview sarasa'; src: url('./fonts/sarasa.woff2') format('woff2'); font-style: normal; font-weight: 400; font-display: swap; }
+@font-face { font-family: 'Atlas Preview maple-mono-cn'; src: url('./fonts/maple-mono-cn.woff2') format('woff2'); font-style: normal; font-weight: 400; font-display: swap; }
+@font-face { font-family: 'Atlas Preview zcoolqingkehuangyou'; src: url('./fonts/zcoolqingkehuangyou.woff2') format('woff2'); font-style: normal; font-weight: 400; font-display: swap; }
+@font-face { font-family: 'Atlas Preview zcoolxiaowei'; src: url('./fonts/zcoolxiaowei.woff2') format('woff2'); font-style: normal; font-weight: 400; font-display: swap; }
+@font-face { font-family: 'Atlas Preview zcoolkuaile'; src: url('./fonts/zcoolkuaile.woff2') format('woff2'); font-style: normal; font-weight: 400; font-display: swap; }
+@font-face { font-family: 'Atlas Preview antonsc'; src: url('./fonts/antonsc.woff2') format('woff2'); font-style: normal; font-weight: 400; font-display: swap; }
+@font-face { font-family: 'Atlas Preview bigshouldersdisplay'; src: url('./fonts/bigshouldersdisplay.woff2') format('woff2'); font-style: normal; font-weight: 100 900; font-display: swap; }
+@font-face { font-family: 'Atlas Preview bigshouldersdisplaysc'; src: url('./fonts/bigshouldersdisplaysc.woff2') format('woff2'); font-style: normal; font-weight: 100 900; font-display: swap; }
+@font-face { font-family: 'Atlas Preview bebasneue'; src: url('./fonts/bebasneue.woff2') format('woff2'); font-style: normal; font-weight: 400; font-display: swap; }
+@font-face { font-family: 'Atlas Preview oswald'; src: url('./fonts/oswald.woff2') format('woff2'); font-style: normal; font-weight: 200 700; font-display: swap; }
+@font-face { font-family: 'Atlas Preview teko'; src: url('./fonts/teko.woff2') format('woff2'); font-style: normal; font-weight: 300 700; font-display: swap; }
+@font-face { font-family: 'Atlas Preview chakrapetch'; src: url('./fonts/chakrapetch.woff2') format('woff2'); font-style: normal; font-weight: 700; font-display: swap; }
+@font-face { font-family: 'Atlas Preview robotocondensed'; src: url('./fonts/robotocondensed.woff2') format('woff2'); font-style: normal; font-weight: 100 900; font-display: swap; }
+@font-face { font-family: 'Atlas Preview robotoflex'; src: url('./fonts/robotoflex.woff2') format('woff2'); font-style: normal; font-weight: 100 1000; font-display: swap; }
+@font-face { font-family: 'Atlas Preview jetbrainsmono'; src: url('./fonts/jetbrainsmono.woff2') format('woff2'); font-style: normal; font-weight: 100 800; font-display: swap; }
+@font-face { font-family: 'Atlas Preview manrope'; src: url('./fonts/manrope.woff2') format('woff2'); font-style: normal; font-weight: 200 800; font-display: swap; }
+@font-face { font-family: 'Atlas Preview spacegrotesk'; src: url('./fonts/spacegrotesk.woff2') format('woff2'); font-style: normal; font-weight: 300 700; font-display: swap; }
+@font-face { font-family: 'Atlas Preview outfit'; src: url('./fonts/outfit.woff2') format('woff2'); font-style: normal; font-weight: 100 900; font-display: swap; }
+@font-face { font-family: 'Atlas Preview geist'; src: url('./fonts/geist.woff2') format('woff2'); font-style: normal; font-weight: 100 900; font-display: swap; }
+@font-face { font-family: 'Atlas Preview montserrat'; src: url('./fonts/montserrat.woff2') format('woff2'); font-style: normal; font-weight: 100 900; font-display: swap; }
+@font-face { font-family: 'Atlas Preview worksans'; src: url('./fonts/worksans.woff2') format('woff2'); font-style: normal; font-weight: 100 900; font-display: swap; }
+@font-face { font-family: 'Atlas Preview dmsans'; src: url('./fonts/dmsans.woff2') format('woff2'); font-style: normal; font-weight: 100 1000; font-display: swap; }
+@font-face { font-family: 'Atlas Preview publicsans'; src: url('./fonts/publicsans.woff2') format('woff2'); font-style: normal; font-weight: 100 900; font-display: swap; }
+@font-face { font-family: 'Atlas Preview sourcesans3'; src: url('./fonts/sourcesans3.woff2') format('woff2'); font-style: normal; font-weight: 200 900; font-display: swap; }
+@font-face { font-family: 'Atlas Preview sourceserif4'; src: url('./fonts/sourceserif4.woff2') format('woff2'); font-style: normal; font-weight: 200 900; font-display: swap; }
+@font-face { font-family: 'Atlas Preview lora'; src: url('./fonts/lora.woff2') format('woff2'); font-style: normal; font-weight: 400 700; font-display: swap; }
+@font-face { font-family: 'Atlas Preview notosanstc'; src: url('./fonts/notosanstc.woff2') format('woff2'); font-style: normal; font-weight: 100 900; font-display: swap; }
+@font-face { font-family: 'Atlas Preview notosansjp'; src: url('./fonts/notosansjp.woff2') format('woff2'); font-style: normal; font-weight: 100 900; font-display: swap; }
+@font-face { font-family: 'Atlas Preview delagothicone'; src: url('./fonts/delagothicone.woff2') format('woff2'); font-style: normal; font-weight: 400; font-display: swap; }
+@font-face { font-family: 'Atlas Preview blackhansans'; src: url('./fonts/blackhansans.woff2') format('woff2'); font-style: normal; font-weight: 400; font-display: swap; }
+@font-face { font-family: 'Atlas Preview notosanskr'; src: url('./fonts/notosanskr.woff2') format('woff2'); font-style: normal; font-weight: 100 900; font-display: swap; }
+@font-face { font-family: 'Atlas Preview notosansarabic'; src: url('./fonts/notosansarabic.woff2') format('woff2'); font-style: normal; font-weight: 100 900; font-display: swap; }
+@font-face { font-family: 'Atlas Preview cairo'; src: url('./fonts/cairo.woff2') format('woff2'); font-style: normal; font-weight: 200 1000; font-display: swap; }
+@font-face { font-family: 'Atlas Preview notosanshebrew'; src: url('./fonts/notosanshebrew.woff2') format('woff2'); font-style: normal; font-weight: 100 900; font-display: swap; }
+@font-face { font-family: 'Atlas Preview notosansdevanagari'; src: url('./fonts/notosansdevanagari.woff2') format('woff2'); font-style: normal; font-weight: 100 900; font-display: swap; }
+@font-face { font-family: 'Atlas Preview notosansbengali'; src: url('./fonts/notosansbengali.woff2') format('woff2'); font-style: normal; font-weight: 100 900; font-display: swap; }
+@font-face { font-family: 'Atlas Preview notosansthai'; src: url('./fonts/notosansthai.woff2') format('woff2'); font-style: normal; font-weight: 100 900; font-display: swap; }
+@font-face { font-family: 'Atlas Preview notosansethiopic'; src: url('./fonts/notosansethiopic.woff2') format('woff2'); font-style: normal; font-weight: 100 900; font-display: swap; }
+@font-face { font-family: 'Atlas Preview notosansgeorgian'; src: url('./fonts/notosansgeorgian.woff2') format('woff2'); font-style: normal; font-weight: 100 900; font-display: swap; }
