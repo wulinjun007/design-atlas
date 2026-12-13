@@ -1,6 +1,6 @@
 # Design Atlas · 设计灵感库
 
-[打开网站](https://wulinjun007.github.io/design-atlas/) · [全球精选](https://wulinjun007.github.io/design-atlas/#global) · [GitHub 项目](https://wulinjun007.github.io/design-atlas/#opensource) · [字体图鉴](https://wulinjun007.github.io/design-atlas/open-type-atlas/)
+[打开网站](https://wulinjun007.github.io/design-atlas/) · [全球精选](https://wulinjun007.github.io/design-atlas/#global) · [GitHub 项目](https://wulinjun007.github.io/design-atlas/#opensource) · [字体图鉴](https://wulinjun007.github.io/design-atlas/open-type-atlas/) · [交互作品集图鉴](https://wulinjun007.github.io/design-atlas/beyond-the-grid/)
 
 按设计任务浏览作品集、真实产品流程、游戏交互、汽车座舱、网页灵感、设计系统、求职案例、建站工具和创意个人站。
 
@@ -24,5 +24,6 @@
 - [research/design-resources.js](./research/design-resources.js) 保存设计资源项目及筛选说明。
 - [script.js](./script.js) 管理导航、搜索与展示，[styles.css](./styles.css) 提供响应式外观。
 - [open-type-atlas/](./open-type-atlas/) 是独立维护的字体图鉴。
+- [beyond-the-grid/](./beyond-the-grid/) 是独立的交互作品集图鉴，收录真实首页截图、设计拆解与可研究的 GitHub 项目。
 
 主视觉与四幅精选插画使用生成式图像制作，只用于编辑导览。站名、商标及原站内容归各权利人所有。源码许可见 [LICENSE](./LICENSE)。

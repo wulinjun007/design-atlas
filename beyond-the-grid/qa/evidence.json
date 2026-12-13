@@ -1,0 +1,66 @@
+{
+  "contract": "2026-12-13 交互作品集图鉴：14 个带实拍图、原站和作者来源的案例，5 个 GitHub 入口；桌面和手机可浏览、筛选、搜索、打开案例分析，失败图片有文字退路。",
+  "targetViewports": ["1440x900", "1280x800", "390x844", "360x800", "320x568"],
+  "renderedEvidence": [
+    {
+      "viewport": "1440x900",
+      "artifact": "desktop-1440.png",
+      "observation": "桌面三列案例、双列仓库；14 张案例图与 4 张仓库官网图在浏览器中解码成功，无横向溢出或脚本错误。"
+    },
+    {
+      "viewport": "1280x800",
+      "artifact": "desktop-1280.png",
+      "observation": "较窄桌面宽度下主图、筛选和卡片完整显示；所有案例图与四张仓库图加载，无横向溢出。"
+    },
+    {
+      "viewport": "390x844",
+      "artifact": "mobile-390.png",
+      "observation": "手机单列卡片、横向可滚动筛选项与纵向内容顺序正常；案例弹窗能打开和关闭，无横向溢出。"
+    },
+    {
+      "viewport": "360x800",
+      "artifact": "mobile-360.png",
+      "observation": "360 CSS px 手机宽度下 14 张案例图与 4 张仓库图解码成功，无横向溢出。"
+    },
+    {
+      "viewport": "320x568",
+      "artifact": "mobile-320.png",
+      "observation": "320 CSS px 窄屏下标题、按钮、案例和仓库仍可纵向阅读，无横向溢出。"
+    }
+  ],
+  "accessibility": {
+    "status": "pass",
+    "evidence": "QA 脚本确认图片有 alt；键盘 Enter 可切换筛选且 aria-pressed 更新；Escape 可关闭原生 dialog；模拟 reduced-motion 时媒体查询生效。此记录不宣称整站 WCAG 认证。"
+  },
+  "responsive": {
+    "status": "pass",
+    "evidence": "Playwright Chromium 在 1440、1280、390、360、320 CSS px 五个宽度实际渲染并保存整页截图；44 项检查通过，每个视口 document 滚动宽度未超出客户区。"
+  },
+  "contentStates": {
+    "loading": {
+      "status": "not-applicable",
+      "reason": "静态页面无需等待应用数据或账户权限；标题与主图在 HTML 中直接提供，案例 JavaScript 同源即时渲染。"
+    },
+    "empty": {
+      "status": "pass",
+      "evidence": "输入无匹配关键词时显示空结果说明与重置按钮，点击后恢复 14 个案例。"
+    },
+    "error": {
+      "status": "pass",
+      "evidence": "拦截 Nesterov 截图请求后，对应案例出现文字图片退路；原站链接仍可使用。"
+    },
+    "partial": {
+      "status": "pass",
+      "evidence": "单张截图加载失败时，其他案例仍渲染，失败卡的原站链接保留；按单资源异常检验。"
+    },
+    "success": {
+      "status": "pass",
+      "evidence": "14 个案例、5 个仓库及其链接、作者来源和验证边界在数据与页面中齐全；五个视口均无浏览器控制台错误。"
+    },
+    "permission": {
+      "status": "not-applicable",
+      "reason": "站点无登录、定位、摄像头、麦克风或其他需要用户授权的浏览器功能。"
+    }
+  },
+  "method": "NODE_PATH=/Users/mac/.local/lib/node_modules node qa/visual-check.cjs；结果见 checks.json。截图为本地图鉴实拍，不代表远端原作者网站的长期状态。"
+}

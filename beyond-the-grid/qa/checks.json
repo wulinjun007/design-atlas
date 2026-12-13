@@ -1,0 +1,182 @@
+{
+  "url": "http://127.0.0.1:4174/beyond-the-grid/",
+  "records": [
+    {
+      "pass": true,
+      "message": "1440x900: HTTP 200"
+    },
+    {
+      "pass": true,
+      "message": "1440x900: rendered 14 case cards"
+    },
+    {
+      "pass": true,
+      "message": "1440x900: all visible case screenshots loaded"
+    },
+    {
+      "pass": true,
+      "message": "1440x900: four GitHub showcase screenshots loaded"
+    },
+    {
+      "pass": true,
+      "message": "1440x900: horizontal overflow 0px"
+    },
+    {
+      "pass": true,
+      "message": "1440x900: browser errors []"
+    },
+    {
+      "pass": true,
+      "message": "all 14 cases and 5 repositories have links, source fields, and evidence boundary"
+    },
+    {
+      "pass": true,
+      "message": "all rendered images have alt attributes"
+    },
+    {
+      "pass": true,
+      "message": "system filter shows 1 cases"
+    },
+    {
+      "pass": true,
+      "message": "keyboard Enter activates filter and updates pressed state"
+    },
+    {
+      "pass": true,
+      "message": "empty search state is visible"
+    },
+    {
+      "pass": true,
+      "message": "reset restores all cases"
+    },
+    {
+      "pass": true,
+      "message": "case detail dialog opens"
+    },
+    {
+      "pass": true,
+      "message": "dialog original link is correct"
+    },
+    {
+      "pass": true,
+      "message": "Escape closes detail dialog"
+    },
+    {
+      "pass": true,
+      "message": "reduced motion preference is recognized"
+    },
+    {
+      "pass": true,
+      "message": "1280x800: HTTP 200"
+    },
+    {
+      "pass": true,
+      "message": "1280x800: rendered 14 case cards"
+    },
+    {
+      "pass": true,
+      "message": "1280x800: all visible case screenshots loaded"
+    },
+    {
+      "pass": true,
+      "message": "1280x800: four GitHub showcase screenshots loaded"
+    },
+    {
+      "pass": true,
+      "message": "1280x800: horizontal overflow 0px"
+    },
+    {
+      "pass": true,
+      "message": "1280x800: browser errors []"
+    },
+    {
+      "pass": true,
+      "message": "390x844: HTTP 200"
+    },
+    {
+      "pass": true,
+      "message": "390x844: rendered 14 case cards"
+    },
+    {
+      "pass": true,
+      "message": "390x844: all visible case screenshots loaded"
+    },
+    {
+      "pass": true,
+      "message": "390x844: four GitHub showcase screenshots loaded"
+    },
+    {
+      "pass": true,
+      "message": "390x844: horizontal overflow 0px"
+    },
+    {
+      "pass": true,
+      "message": "390x844: browser errors []"
+    },
+    {
+      "pass": true,
+      "message": "mobile: case detail dialog opens"
+    },
+    {
+      "pass": true,
+      "message": "mobile: close button closes detail dialog"
+    },
+    {
+      "pass": true,
+      "message": "360x800: HTTP 200"
+    },
+    {
+      "pass": true,
+      "message": "360x800: rendered 14 case cards"
+    },
+    {
+      "pass": true,
+      "message": "360x800: all visible case screenshots loaded"
+    },
+    {
+      "pass": true,
+      "message": "360x800: four GitHub showcase screenshots loaded"
+    },
+    {
+      "pass": true,
+      "message": "360x800: horizontal overflow 0px"
+    },
+    {
+      "pass": true,
+      "message": "360x800: browser errors []"
+    },
+    {
+      "pass": true,
+      "message": "320x568: HTTP 200"
+    },
+    {
+      "pass": true,
+      "message": "320x568: rendered 14 case cards"
+    },
+    {
+      "pass": true,
+      "message": "320x568: all visible case screenshots loaded"
+    },
+    {
+      "pass": true,
+      "message": "320x568: four GitHub showcase screenshots loaded"
+    },
+    {
+      "pass": true,
+      "message": "320x568: horizontal overflow 0px"
+    },
+    {
+      "pass": true,
+      "message": "320x568: browser errors []"
+    },
+    {
+      "pass": true,
+      "message": "image error: fallback text is shown"
+    },
+    {
+      "pass": true,
+      "message": "image error: original site link remains available"
+    }
+  ],
+  "failures": []
+}

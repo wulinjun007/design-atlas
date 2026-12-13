@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#101116" />
+    <meta name="description" content="交互作品集图鉴：研究把个人作品集做成房间、电视、桌面系统与可探索世界的真实网站，附原站、首页截图、设计拆解和 GitHub 开源项目。" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Beyond the Grid｜交互作品集图鉴" />
+    <meta property="og:description" content="从页面走进空间。探索真实案例、设计思路和开源项目。" />
+    <meta property="og:image" content="https://wulinjun007.github.io/design-atlas/beyond-the-grid/assets/screenshots/nesterov.png" />
+    <title>Beyond the Grid｜交互作品集图鉴</title>
+    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+    <link rel="stylesheet" href="styles.css" />
+    <script type="module" src="app.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">跳到主要内容</a>
+
+    <header class="site-header">
+      <div class="header-inner">
+        <a class="brand" href="#top" aria-label="Beyond the Grid，返回首页">
+          <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+          <span>BEYOND <b>THE GRID</b></span>
+        </a>
+        <nav class="top-nav" aria-label="主导航">
+          <a href="#cases">案例</a>
+          <a href="#principles">方法</a>
+          <a href="#open-source">开源项目</a>
+        </nav>
+        <a class="header-action" href="#cases">开始探索 <span aria-hidden="true">↗</span></a>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero" id="top" aria-labelledby="hero-title">
+        <div class="hero-glow" aria-hidden="true"></div>
+        <div class="hero-inner">
+          <div class="hero-copy">
+            <p class="eyebrow eyebrow-light"><span class="eyebrow-dot"></span> 交互作品集图鉴 <span class="eyebrow-separator">/</span> 2026</p>
+            <h1 id="hero-title">好作品集，<br />也可以是一座<span>世界。</span></h1>
+            <p class="hero-description">房间、电视、游戏地图、桌面系统——这里收集真实的个人作品集，拆解它们如何让作品被看见、被发现、被理解。</p>
+            <div class="hero-actions">
+              <a class="button button-primary" href="#cases">浏览案例 <span aria-hidden="true">↗</span></a>
+              <a class="button button-ghost" href="#open-source">查看开源项目 <span aria-hidden="true">↓</span></a>
+            </div>
+            <div class="hero-footnote"><span>真实站点</span><i></i><span>首页实拍</span><i></i><span>原始来源可追溯</span></div>
+          </div>
+          <figure class="hero-visual">
+            <div class="hero-image-wrap">
+              <img src="assets/screenshots/nesterov.png" alt="Looking for D.V. 的复古房间：电视与 VHS 磁带是作品集的入口" width="1440" height="900" fetchpriority="high" />
+              <div class="hero-image-shade" aria-hidden="true"></div>
+              <div class="hero-image-caption">
+                <div><span class="micro-label">FEATURED / 01</span><strong>Looking for D.V.</strong><small>把作品藏进一间值得探索的房间。</small></div>
+                <a href="https://nesterov.space/" target="_blank" rel="noopener noreferrer" aria-label="在新标签页打开 Looking for D.V. 原站"><span aria-hidden="true">↗</span></a>
+              </div>
+            </div>
+            <figcaption>首页画面：<a href="https://nesterov.space/" target="_blank" rel="noopener noreferrer">Dmitrii Nesterov × Elena Bobina</a> · 2026.12.04 实拍</figcaption>
+          </figure>
+        </div>
+        <div class="hero-bottom" aria-hidden="true"><span>SCROLL TO EXPLORE</span><span class="hero-bottom-line"></span><span>01 / 04</span></div>
+      </section>
+
+      <section class="intro section-pad" aria-labelledby="intro-title">
+        <div class="wrap intro-layout">
+          <p class="section-kicker">01 / 从页面，到场景</p>
+          <div>
+            <h2 id="intro-title">这里研究的不是<br /><em>3D 装饰。</em></h2>
+            <p>有趣的作品集让空间承担信息结构：一台电视负责预览，一张桌子交代工作方式，一座岛屿组织项目。你可以先看画面，再点开每站的设计拆解和原作者说明。</p>
+          </div>
+        </div>
+        <div class="wrap stat-row" aria-label="图鉴概览">
+          <div><strong id="site-stat">14</strong><span>个真实站点</span></div>
+          <div><strong>4</strong><span>类内容隐喻</span></div>
+          <div><strong id="repo-stat">5</strong><span>个开源入口</span></div>
+          <p>截图为当时真实首页画面；点击进入后的场景会明确标注。所有案例均附原站与来源。</p>
+        </div>
+      </section>
+
+      <section class="cases-section section-pad" id="cases" aria-labelledby="cases-title">
+        <div class="wrap">
+          <div class="section-heading">
+            <div><p class="section-kicker">02 / 精选案例</p><h2 id="cases-title">一站一世界。</h2></div>
+            <p>按内容隐喻浏览。每张图都指向作者自己的网页；“拆解思路”会告诉你看什么，也会标明本次没有验证的部分。</p>
+          </div>
+          <div class="case-toolbar">
+            <div class="filter-list" role="group" aria-label="按设计方式筛选">
+              <button class="filter-button is-active" type="button" data-filter="all" aria-pressed="true">全部</button>
+              <button class="filter-button" type="button" data-filter="room" aria-pressed="false">房间与物件</button>
+              <button class="filter-button" type="button" data-filter="medium" aria-pressed="false">复古媒介</button>
+              <button class="filter-button" type="button" data-filter="world" aria-pressed="false">可探索世界</button>
+              <button class="filter-button" type="button" data-filter="system" aria-pressed="false">桌面系统</button>
+            </div>
+            <span class="filter-hint" aria-hidden="true">左右滑动查看更多分类 →</span>
+            <label class="search-field"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.9" cy="10.9" r="6.2"/><path d="m16 16 5 5"/></svg><span class="sr-only">搜索案例</span><input id="case-search" type="search" placeholder="搜索站点或想法" autocomplete="off" /></label>
+          </div>
+          <p class="result-count" id="result-count" role="status" aria-live="polite">显示 14 个案例</p>
+          <div class="case-grid" id="case-grid"></div>
+          <div class="empty-state" id="empty-state" hidden><span aria-hidden="true">⌁</span><h3>还没有匹配的案例</h3><p>换个关键词，或查看全部站点。</p><button type="button" id="reset-filters">查看全部案例</button></div>
+        </div>
+      </section>
+
+      <section class="principles-section section-pad" id="principles" aria-labelledby="principles-title">
+        <div class="wrap">
+          <div class="section-heading section-heading-light">
+            <div><p class="section-kicker">03 / 从参考到方法</p><h2 id="principles-title">值得带走的，<br />是设计判断。</h2></div>
+            <p>把别人的视觉形式直接搬走，通常只会得到一个相似的外壳。真正可迁移的是内容与场景之间的关系。</p>
+          </div>
+          <div class="principle-grid">
+            <article class="principle principle-wide"><span class="principle-number">01</span><div><h3>让物件拥有明确职责。</h3><p>电视放项目预览，磁带放完整案例，记事本放过程。访客无需先学会一套新导航，也能猜到内容在哪。</p><small>参考：Nesterov · Nishara</small></div><div class="mini-diagram" aria-hidden="true"><span>物件</span><b>→</b><span>线索</span><b>→</b><span>内容</span></div></article>
+            <article class="principle"><span class="principle-number">02</span><h3>探索，也要有路标。</h3><p>编号、进度、热点提示和文字目录都能减少迷路。重要案例不应该只能靠碰运气找到。</p><small>参考：Kalan · Vivek</small></article>
+            <article class="principle"><span class="principle-number">03</span><h3>让人选择浏览速度。</h3><p>想体验的人可以走进世界；想快速判断的人可以直接读项目。两条路径通往同一批真实内容。</p><small>参考：Parthiv · Henry</small></article>
+            <article class="principle"><span class="principle-number">04</span><h3>动效遵守媒介逻辑。</h3><p>电视用换台，电脑用窗口，房间用视角切换。短而准确的反馈，比不断播放的表演更能帮助理解。</p><small>参考：Hardik · Rishit</small></article>
+          </div>
+        </div>
+      </section>
+
+      <section class="application-section section-pad" aria-labelledby="application-title">
+        <div class="wrap application-layout">
+          <div><p class="section-kicker">一个可延伸的方向</p><h2 id="application-title">如果把它用于<br />游戏交互作品集。</h2><p>可以构思一张“交互设计工作台”：控制器通往代表项目，设计板展开流程与状态，工作日志呈现个人职责和验证材料。页面始终保留可直接打开的项目目录与简历。</p><span class="proposal-note">这是依据案例综合提出的设计方案，并非已经完成的个人网站改动。</span></div>
+          <div class="mapping-card" aria-label="游戏交互作品集的内容映射示意"><div class="mapping-row"><span>控制器 / 街机</span><b>代表项目</b><span aria-hidden="true">↗</span></div><div class="mapping-row"><span>设计板</span><b>交互流程与状态</b><span aria-hidden="true">↗</span></div><div class="mapping-row"><span>工作日志</span><b>本人职责与证据</b><span aria-hidden="true">↗</span></div><div class="mapping-row"><span>直接入口</span><b>项目目录与简历</b><span aria-hidden="true">↗</span></div></div>
+        </div>
+      </section>
+
+      <section class="open-source-section section-pad" id="open-source" aria-labelledby="open-source-title">
+        <div class="wrap">
+          <div class="section-heading">
+            <div><p class="section-kicker">04 / GitHub 项目</p><h2 id="open-source-title">从想法，走到实现。</h2></div>
+            <p>这些仓库可用于研究场景结构和实现方式。仓库受关注程度不等于设计质量；代码许可也不自动覆盖作者个人图片、模型和文案。</p>
+          </div>
+          <div class="repo-grid" id="repo-grid"></div>
+          <a class="text-link benchmark-link" href="https://github.com/wulinjun007/design-atlas/blob/main/beyond-the-grid/research/github-benchmark.md" target="_blank" rel="noopener noreferrer">查看 2026.12.13 GitHub 前 20 原榜记录 <span aria-hidden="true">↗</span></a>
+        </div>
+      </section>
+
+      <section class="method-section section-pad" id="method" aria-labelledby="method-title">
+        <div class="wrap method-layout">
+          <div><p class="section-kicker">关于这份图鉴</p><h2 id="method-title">每一个链接，<br />都能追到原处。</h2></div>
+          <div class="method-copy"><p>案例从真实网站、作者复盘与 GitHub 原仓库中筛选。首页截图分别采集于 <strong>2026.12.04</strong> 与 <strong>2026.12.13</strong>，GitHub 候选池于 <strong>2026.12.13</strong> 重新检索。截图只证明当时浏览器中看见的画面；更深的互动和长期可达性，仍以访问原站为准。</p><div class="method-links"><a href="https://github.com/wulinjun007/design-atlas/blob/main/beyond-the-grid/research/github-benchmark.md" target="_blank" rel="noopener noreferrer">GitHub 检索记录 ↗</a><a href="https://github.com/wulinjun007/design-atlas/blob/main/beyond-the-grid/research/global-sources.md" target="_blank" rel="noopener noreferrer">全球案例与作者来源 ↗</a><a href="https://github.com/wulinjun007/design-atlas/blob/main/beyond-the-grid/research/design-direction.md" target="_blank" rel="noopener noreferrer">设计与验收依据 ↗</a><a href="https://developer.apple.com/design/human-interface-guidelines/design-principles" target="_blank" rel="noopener noreferrer">Apple 设计原则 ↗</a></div></div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer"><div class="wrap footer-inner"><div><span class="footer-brand">BEYOND THE GRID</span><p>一份关于“作品集还能怎样被浏览”的开放研究。</p></div><div><a href="#top">返回顶部 ↑</a><a href="https://github.com/wulinjun007/design-atlas/tree/main/beyond-the-grid" target="_blank" rel="noopener noreferrer">GitHub 仓库 ↗</a></div></div><p class="wrap footer-note">站点截图用于设计评述，作品与视觉素材归各原作者所有。本图鉴与 Apple 及所收录作者无关联。</p></footer>
+
+    <dialog class="case-dialog" id="case-dialog" aria-labelledby="dialog-title"><div class="dialog-shell"><div class="dialog-top"><span>CASE STUDY / 案例拆解</span><button id="dialog-close" type="button" aria-label="关闭案例拆解"><span aria-hidden="true">×</span></button></div><div class="dialog-scroll"><div class="dialog-image-wrap"><img id="dialog-image" alt="" width="1440" height="900" /><p id="dialog-image-fallback" hidden>截图暂时无法加载。你仍可通过下方链接访问原站。</p></div><div class="dialog-main"><div class="dialog-heading"><p id="dialog-category" class="section-kicker"></p><h2 id="dialog-title"></h2><p id="dialog-maker"></p></div><div class="dialog-content"><div><span>核心想法</span><h3 id="dialog-concept"></h3></div><div><span>内容如何进入场景</span><p id="dialog-mechanism"></p></div><div><span>可以借鉴</span><p id="dialog-takeaway"></p></div><div class="dialog-boundary"><span>截图与验证边界</span><p id="dialog-boundary"></p></div></div><div class="dialog-actions"><a id="dialog-visit" class="button button-primary" target="_blank" rel="noopener noreferrer">查看原站 ↗</a><a id="dialog-source" class="button button-outline" target="_blank" rel="noopener noreferrer">阅读原始说明 ↗</a></div><p id="dialog-capture" class="dialog-capture"></p></div></div></div></dialog>
+
+    <noscript><div class="noscript-note">本站的筛选和案例拆解需要 JavaScript。你仍可直接访问 <a href="https://nesterov.space/">Nesterov</a>、<a href="https://www.nishararamasinghe.com/">Nishara</a>、<a href="https://room.kalan.dev/">Kalan</a> 等原站。</div></noscript>
+  </body>
+</html>
