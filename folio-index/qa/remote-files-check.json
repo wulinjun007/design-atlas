@@ -1,0 +1,120 @@
+{
+  "date": "2026-12-13",
+  "method": "对公开静态文件逐一HTTP读取并与本地SHA256比较；不验证外部案例效果",
+  "checks": [
+    {
+      "path": "index.html",
+      "status": 200,
+      "matches_local": true,
+      "bytes": 12452
+    },
+    {
+      "path": "README.md",
+      "status": 200,
+      "matches_local": true,
+      "bytes": 2011
+    },
+    {
+      "path": "style.css",
+      "status": 200,
+      "matches_local": true,
+      "bytes": 29630
+    },
+    {
+      "path": "app.js",
+      "status": 200,
+      "matches_local": true,
+      "bytes": 18901
+    },
+    {
+      "path": "favicon.svg",
+      "status": 200,
+      "matches_local": true,
+      "bytes": 175
+    },
+    {
+      "path": "research/primary-http-check.json",
+      "status": 200,
+      "matches_local": true,
+      "bytes": 4263
+    },
+    {
+      "path": "research/benchmarks.md",
+      "status": 200,
+      "matches_local": true,
+      "bytes": 3051
+    },
+    {
+      "path": "research/github-top20.csv",
+      "status": 200,
+      "matches_local": true,
+      "bytes": 9050
+    },
+    {
+      "path": "research/github-search-method.json",
+      "status": 200,
+      "matches_local": true,
+      "bytes": 1202
+    },
+    {
+      "path": "research/global-sources.json",
+      "status": 200,
+      "matches_local": true,
+      "bytes": 6649
+    },
+    {
+      "path": "research/global-sources.csv",
+      "status": 200,
+      "matches_local": true,
+      "bytes": 4750
+    },
+    {
+      "path": "research/github-top20.json",
+      "status": 200,
+      "matches_local": true,
+      "bytes": 14459
+    },
+    {
+      "path": "qa/independent-review.md",
+      "status": 200,
+      "matches_local": true,
+      "bytes": 6981
+    },
+    {
+      "path": "qa/task-contract.md",
+      "status": 200,
+      "matches_local": true,
+      "bytes": 2112
+    },
+    {
+      "path": "qa/acceptance.md",
+      "status": 200,
+      "matches_local": true,
+      "bytes": 2905
+    },
+    {
+      "path": "data/data-audit.json",
+      "status": 200,
+      "matches_local": true,
+      "bytes": 13328
+    },
+    {
+      "path": "data/ranking-sensitivity.json",
+      "status": 200,
+      "matches_local": true,
+      "bytes": 8480
+    },
+    {
+      "path": "data/portfolios.json",
+      "status": 200,
+      "matches_local": true,
+      "bytes": 654038
+    },
+    {
+      "path": "data/portfolios.csv",
+      "status": 200,
+      "matches_local": true,
+      "bytes": 428935
+    }
+  ]
+}

@@ -28,7 +28,11 @@
 
 ## 部署
 
-线上目标：https://wulinjun007.github.io/design-atlas/folio-index/ 。部署状态将在实际发布后更新；不能以源码存在代替上线。
+已部署：https://wulinjun007.github.io/design-atlas/folio-index/ 。源码提交f50aa9a70d87706f66c68110ef9f97a97995a0fa，GitHub Pages工作流49043134272状态completed/success。
+
+发布后逐一HTTP检查19个公开内容文件，全部200且SHA256与本地一致（.nojekyll为配置文件，不作为网页请求）。详见remote-files-check.json，此记录对应首个网站提交。最终QA记录补充会产生后续提交，前端内容不变。
+
+Chrome线上复测：游戏+“手柄”2条；互联网213条并切换排序/第2页；汽车73条；制造业资料3条与汽车资料3条；展开GitHub20条；G-003打开原案例链接、收藏后刷新=1、深链接详情恢复；测试收藏已取消=0；Esc关闭，重置=431。390×844视口无横向内容溢出，测试后恢复默认尺寸；已把线上首页与源码目录保留在Chrome。控制台未观察到错误日志。
 
 ## 未验证
 
