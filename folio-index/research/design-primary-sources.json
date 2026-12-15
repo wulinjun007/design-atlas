@@ -1,0 +1,57 @@
+[
+  {
+    "id": "DP-01",
+    "title": "Apple HIG · Motion",
+    "url": "https://developer.apple.com/design/human-interface-guidelines/motion",
+    "original_format": "官方页面及其Markdown原件",
+    "confirmed": "动效应支持状态/反馈，不遮蔽任务，可选并可取消，频繁交互避免多余运动。",
+    "scope": "Apple平台通用指导；平台特定帧率或原生实现不直接套到Web。",
+    "checked_date": "2026-12-13",
+    "status": "已读取公开原件",
+    "source_type": "发布者一手文档"
+  },
+  {
+    "id": "DP-02",
+    "title": "W3C APG · Modal Dialog",
+    "url": "https://www.w3.org/WAI/ARIA/apg/patterns/dialog-modal/",
+    "original_format": "W3C原始模式文档",
+    "confirmed": "模态焦点范围、Tab循环、Esc、初始焦点与关闭后归还；长文可聚焦标题。",
+    "scope": "WAI-ARIA实践模式；属性存在不能证明实际行为成立。",
+    "checked_date": "2026-12-13",
+    "status": "已读取公开原件",
+    "source_type": "发布者一手文档"
+  },
+  {
+    "id": "DP-03",
+    "title": "W3C WAI · An alt Decision Tree",
+    "url": "https://www.w3.org/WAI/tutorials/images/decision-tree/",
+    "original_format": "W3C图像教程",
+    "confirmed": "复杂图另给文字等价信息，装饰图空alt，功能图标说明实际动作。",
+    "scope": "辅助图像选择的教程，不是全部WCAG标准或认证。",
+    "checked_date": "2026-12-13",
+    "status": "已读取公开原件",
+    "source_type": "发布者一手文档"
+  },
+  {
+    "id": "DP-04",
+    "title": "IBM Carbon · Motion",
+    "url": "https://www.carbondesignsystem.com/building-blocks/foundations/motion/overview",
+    "original_format": "发布者设计系统指南",
+    "confirmed": "生产性与表达性动效区分；按任务关键时刻设计，提供静态替代。",
+    "scope": "IBM产品规范；本站试行时长需任务验证，不照搬品牌。",
+    "checked_date": "2026-12-13",
+    "status": "已读取公开原件",
+    "source_type": "发布者一手文档"
+  },
+  {
+    "id": "DP-05",
+    "title": "Adobe React Aria · FocusScope",
+    "url": "https://react-aria.adobe.com/FocusScope",
+    "original_format": "发布者组件与行为文档",
+    "confirmed": "contain、restoreFocus、autoFocus及focus manager构成完整焦点生命周期。",
+    "scope": "React工具实现；原生Web可采用同等行为合同，不直接复制API。",
+    "checked_date": "2026-12-13",
+    "status": "已读取公开原件",
+    "source_type": "发布者一手文档"
+  }
+]

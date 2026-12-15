@@ -1,5 +1,5 @@
 {
-  "url": "http://127.0.0.1:4174/beyond-the-grid/",
+  "url": "http://127.0.0.1:4173/",
   "records": [
     {
       "pass": true,
@@ -16,6 +16,10 @@
     {
       "pass": true,
       "message": "1440x900: four GitHub showcase screenshots loaded"
+    },
+    {
+      "pass": true,
+      "message": "1440x900: three annotated screenshot maps loaded"
     },
     {
       "pass": true,
@@ -55,6 +59,14 @@
     },
     {
       "pass": true,
+      "message": "opening dialog moves focus inside it"
+    },
+    {
+      "pass": true,
+      "message": "Tab keeps focus inside modal dialog"
+    },
+    {
+      "pass": true,
       "message": "dialog original link is correct"
     },
     {
@@ -63,7 +75,15 @@
     },
     {
       "pass": true,
+      "message": "closing dialog returns focus to the case trigger"
+    },
+    {
+      "pass": true,
       "message": "reduced motion preference is recognized"
+    },
+    {
+      "pass": true,
+      "message": "reduced motion makes case entrance animation negligible"
     },
     {
       "pass": true,
@@ -80,6 +100,10 @@
     {
       "pass": true,
       "message": "1280x800: four GitHub showcase screenshots loaded"
+    },
+    {
+      "pass": true,
+      "message": "1280x800: three annotated screenshot maps loaded"
     },
     {
       "pass": true,
@@ -104,6 +128,10 @@
     {
       "pass": true,
       "message": "390x844: four GitHub showcase screenshots loaded"
+    },
+    {
+      "pass": true,
+      "message": "390x844: three annotated screenshot maps loaded"
     },
     {
       "pass": true,
@@ -139,6 +167,10 @@
     },
     {
       "pass": true,
+      "message": "360x800: three annotated screenshot maps loaded"
+    },
+    {
+      "pass": true,
       "message": "360x800: horizontal overflow 0px"
     },
     {
@@ -160,6 +192,10 @@
     {
       "pass": true,
       "message": "320x568: four GitHub showcase screenshots loaded"
+    },
+    {
+      "pass": true,
+      "message": "320x568: three annotated screenshot maps loaded"
     },
     {
       "pass": true,

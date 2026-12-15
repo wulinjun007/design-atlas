@@ -1,0 +1,642 @@
+[
+  {
+    "query": "agent workflow local ollama in:description archived:false fork:false",
+    "date": "2026-12-13",
+    "sort": "stars desc",
+    "total_count": 390,
+    "items": [
+      {
+        "repo": "artokun/comfyui-mcp",
+        "stars": 1009,
+        "url": "https://github.com/artokun/comfyui-mcp",
+        "description": "Local-first, agent-native control plane for ComfyUI — MCP server + sidebar agent that generates images, video & audio, authors and runs workflows, and edits your live graph in natural language on ANY LLM (Claude, ChatGPT, Gemini, offline Ollama, or any hosted model). 38 MCP tools, 42 AI skills, 56 installer packs. Local, LAN, VPS, or Comfy Cloud."
+      },
+      {
+        "repo": "alexziskind1/model-shelf",
+        "stars": 129,
+        "url": "https://github.com/alexziskind1/model-shelf",
+        "description": "Model Shelf is a local-first model resolver that helps AI agents and scripts find model weights on your own storage before downloading from Hugging Face. Point it at an internal SSD, NAS, external SSD, or Thunderbolt DAS, and it returns the best local path for GGUF, MLX, safetensors, Ollama, vLLM, and other local AI workflows."
+      },
+      {
+        "repo": "benttega/ovo-local-llm",
+        "stars": 105,
+        "url": "https://github.com/benttega/ovo-local-llm",
+        "description": "A private Claude-Code-style coding agent for Apple Silicon — run chat, code, and local model workflows on-device. MLX-native, Ollama/OpenAI API compatible, zero API keys."
+      },
+      {
+        "repo": "rextanka/zero-cost-cline",
+        "stars": 74,
+        "url": "https://github.com/rextanka/zero-cost-cline",
+        "description": "Tired of paying for frontier AI models? Break free with this guide to 100% local, private LLM code generation on Apple Silicon. Optimized for 24GB+ Macs, it uses Ollama + Cline to build a disciplined, free agentic workflow. Learn to write system rules, configure custom Modelfiles, and run strict two-layer test suites."
+      },
+      {
+        "repo": "Suraj1235/open-dynamic-workflows",
+        "stars": 50,
+        "url": "https://github.com/Suraj1235/open-dynamic-workflows",
+        "description": "Open-source dynamic multi-agent workflows for AI coding agents - the script-as-orchestrator engine behind Claude Code dynamic workflows & ultracode, for OpenCode, Codex, Antigravity & VS Code. Local-first, bring your own model (Anthropic/OpenAI/Ollama), MIT."
+      },
+      {
+        "repo": "AprileNunzio/Nuxiva",
+        "stars": 44,
+        "url": "https://github.com/AprileNunzio/Nuxiva",
+        "description": "Self-hosted, local-first, Jarvis-inspired AI assistant for home & work on Linux. Offline voice, computer vision, Ollama local LLMs, autonomous multi-agent workflows, Home Assistant automation, MCP server, 3D studio & zero-trust sandbox — built with a 93-crate Rust core, Python/FastAPI, React & Android/Windows clients."
+      },
+      {
+        "repo": "MarceloCaporale/codex-agent-mem",
+        "stars": 42,
+        "url": "https://github.com/MarceloCaporale/codex-agent-mem",
+        "description": "Local-first Model Context Protocol (MCP) memory layer for Codex CLI/Desktop, Claude Code, Gemini CLI, Qwen/DeepSeek/Ollama and agent workflows. SQLite + FTS5 compact context packs, token savings, read-only mode, no external memory server."
+      },
+      {
+        "repo": "heaversm/crew-llamafile",
+        "stars": 39,
+        "url": "https://github.com/heaversm/crew-llamafile",
+        "description": "Run CrewAI agent workflows on local LLM models with Llamafile and Ollama"
+      },
+      {
+        "repo": "hoangsonww/Forge-Agentic-Coding-CLI",
+        "stars": 27,
+        "url": "https://github.com/hoangsonww/Forge-Agentic-Coding-CLI",
+        "description": "🦄 Forge - a local-first, multi-agent software-engineering runtime that runs Claude Code / Codex-style agentic workflows entirely on your own machine via Ollama, llama.cpp, vLLM, and LM Studio (cloud models optional). Ships 18 sandboxed tools, 6 model providers, and a full REPL + UI dashboard in a single Node CLI - no telemetry, no lock-in."
+      },
+      {
+        "repo": "DO0OG/Ari-VoiceCommand",
+        "stars": 25,
+        "url": "https://github.com/DO0OG/Ari-VoiceCommand",
+        "description": "Open-source Windows AI voice assistant & desktop automation agent with wake word, STT/TTS, Ollama/local LLMs, MCP, memory, plugins, and agent workflows."
+      },
+      {
+        "repo": "gonicolas12/My_AI",
+        "stars": 16,
+        "url": "https://github.com/gonicolas12/My_AI",
+        "description": "Private, offline AI assistant for your desktop: a local ChatGPT alternative powered by Ollama, in 12 languages. 9 agents and visual workflows, codebase RAG, Word/PDF/Excel/PowerPoint generation, local image generation, two-way voice, MCP, an agentic VS Code extension and end-to-end encrypted mobile access. Your data, your control."
+      },
+      {
+        "repo": "XAIHT/Tlamatini",
+        "stars": 16,
+        "url": "https://github.com/XAIHT/Tlamatini",
+        "description": "Speak an idea. Build the real thing. Tlamatini brings AI to code, 3D worlds and hardware: voice, live editor tutoring, 86 workflow agents, 110 tools, Unreal Engine, Blender, STM32, ESP32 and MCP. Open source on Windows, with local control and cloud reasoning. Full experience requires Ollama Pro+"
+      },
+      {
+        "repo": "albertofettucini/Osler",
+        "stars": 13,
+        "url": "https://github.com/albertofettucini/Osler",
+        "description": "A native Mac canvas for AI agent workflows. Four node types, MCP tools, and local models via Ollama — no account, no cloud, no telemetry."
+      },
+      {
+        "repo": "maghdam/GenAI-MultiAgent-TradingSystem",
+        "stars": 11,
+        "url": "https://github.com/maghdam/GenAI-MultiAgent-TradingSystem",
+        "description": "Local-first GenAI trading workstation with live cTrader data, paper execution, deterministic risk controls, local LLM support via Ollama, and agent-inspired trading and strategy research workflows."
+      },
+      {
+        "repo": "EthanChan050430/Saki-AI",
+        "stars": 11,
+        "url": "https://github.com/EthanChan050430/Saki-AI",
+        "description": "Open-source, local-first AI agent workspace with GUI. Supports Ollama, DeepSeek, Claude, OpenAI, MCP tools, Git-free file checkpoints, and research/office workflows. (开源本地优先的 AI Agent 个人工作区)"
+      },
+      {
+        "repo": "GuideboardLabs/foxforge-code",
+        "stars": 10,
+        "url": "https://github.com/GuideboardLabs/foxforge-code",
+        "description": "A local-only terminal coding assistant. No API keys. No cloud. No subscriptions. Foxforge-code is a TUI-only fork of Foxforge that is focused on coding workflows. It keeps the project-centric workspace and multi-agent loops, drops the web GUI, and runs entirely against local models through Ollama."
+      },
+      {
+        "repo": "dansasser/claude-code-marketplace",
+        "stars": 9,
+        "url": "https://github.com/dansasser/claude-code-marketplace",
+        "description": "Dan Sasser's Claude Code plugin marketplace. AI-powered development tools including multi-agent systems, code   analysis, and workflow automation. Currently features claude-ollama-agents: intelligent delegation to local ollama    models that saves 70%+ context budget through parallel processing and automatic model selection."
+      },
+      {
+        "repo": "ashishpatel26/Agent-harness-using-Agno",
+        "stars": 8,
+        "url": "https://github.com/ashishpatel26/Agent-harness-using-Agno",
+        "description": "Hands-on Agno agent harness: tools, structured I/O, storage, memory, state, RAG knowledge search, learning, guardrails, human-in-the-loop, multi-agent teams, workflows and AgentOS, using local Ollama models."
+      },
+      {
+        "repo": "geniro-io/geniro-app",
+        "stars": 8,
+        "url": "https://github.com/geniro-io/geniro-app",
+        "description": "Local-first macOS app for Claude Code, Cursor Agent and Codex: chat with one agent, wire a team into a workflow, or run a task board. Agent pools, artifacts, stats and Ollama. No cloud, no account, no telemetry."
+      },
+      {
+        "repo": "SarutobiSasuke8/ai-agent-toolkit",
+        "stars": 7,
+        "url": "https://github.com/SarutobiSasuke8/ai-agent-toolkit",
+        "description": "A small, inspectable Python agent workflow: searches recent Web3/AI news, summarises with OpenAI or a local Ollama model, and shapes it into an X thread."
+      }
+    ]
+  },
+  {
+    "query": "multi-agent workflow in:description archived:false fork:false",
+    "date": "2026-12-13",
+    "sort": "stars desc",
+    "total_count": 11229,
+    "items": [
+      {
+        "repo": "openai/openai-agents-python",
+        "stars": 31190,
+        "url": "https://github.com/openai/openai-agents-python",
+        "description": "A lightweight, powerful framework for multi-agent workflows"
+      },
+      {
+        "repo": "1jehuang/jcode",
+        "stars": 22550,
+        "url": "https://github.com/1jehuang/jcode",
+        "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows"
+      },
+      {
+        "repo": "EKKOLearnAI/ekko-studio",
+        "stars": 11978,
+        "url": "https://github.com/EKKOLearnAI/ekko-studio",
+        "description": "Ekko Studio is a local-first AI workspace for multi-agent chat, coding, and visual workflows, available on desktop and the web."
+      },
+      {
+        "repo": "xerrors/Yuxi",
+        "stars": 7832,
+        "url": "https://github.com/xerrors/Yuxi",
+        "description": "可私有部署的多租户企业智能体基座：统一 RAG、知识图谱、多智能体、MCP/Skills、沙盒与权限管理。Yuxi = Cloud Agents + Knowledge RAG, Self-hosted knowledge agent platform for RAG, knowledge graphs and multi-agent workflows."
+      },
+      {
+        "repo": "totec448-spec/chat-on-steroids",
+        "stars": 5950,
+        "url": "https://github.com/totec448-spec/chat-on-steroids",
+        "description": "Cross-platform local MCP capabilities for ChatGPT with Chrome integration, Goal, Compact & Resume, and durable multi-agent workflows."
+      },
+      {
+        "repo": "ageerle/ruoyi-ai",
+        "stars": 5859,
+        "url": "https://github.com/ageerle/ruoyi-ai",
+        "description": "Enterprise-grade AI agent framework with multi-provider LLM management, secure knowledge bases and high-precision RAG, visual workflow orchestration, and multi-agent coordination."
+      },
+      {
+        "repo": "openai/openai-agents-js",
+        "stars": 4093,
+        "url": "https://github.com/openai/openai-agents-js",
+        "description": "A lightweight, powerful framework for multi-agent workflows and voice agents"
+      },
+      {
+        "repo": "golutra/golutra",
+        "stars": 3891,
+        "url": "https://github.com/golutra/golutra",
+        "description": "Multi-agent AI orchestration platform for automation, workflows, and developer tools. Golutra transforms Codex, Claude Code, and OpenClaw into a unified agent system with parallel execution, task orchestration, long-running workflows, and AI productivity workspace."
+      },
+      {
+        "repo": "stellarlinkco/myclaude",
+        "stars": 2751,
+        "url": "https://github.com/stellarlinkco/myclaude",
+        "description": "Multi-agent orchestration workflow (Claude Code  Codex Gemini OpenCode)"
+      },
+      {
+        "repo": "trypromptly/LLMStack",
+        "stars": 2306,
+        "url": "https://github.com/trypromptly/LLMStack",
+        "description": "No-code multi-agent framework to build LLM Agents, workflows and applications with your data"
+      },
+      {
+        "repo": "QVerisAI/QVerisFlow",
+        "stars": 1806,
+        "url": "https://github.com/QVerisAI/QVerisFlow",
+        "description": "Automatic multi-agent workflow generation, fully integrated with QVeris unified data and tool layer"
+      },
+      {
+        "repo": "gastownhall/gascity",
+        "stars": 1654,
+        "url": "https://github.com/gastownhall/gascity",
+        "description": "Orchestration-builder SDK for multi-agent coding workflows"
+      },
+      {
+        "repo": "inkeep/agents",
+        "stars": 1512,
+        "url": "https://github.com/inkeep/agents",
+        "description": "Create AI Agents in a No-Code Visual Builder or TypeScript SDK with full 2-way sync. For shipping AI assistants and multi-agent AI workflows."
+      },
+      {
+        "repo": "limecloud/lime",
+        "stars": 1501,
+        "url": "https://github.com/limecloud/lime",
+        "description": "Full-stack AI agent for coding, files, terminals, tools, research, content, multimodal work, and multi-agent workflows."
+      },
+      {
+        "repo": "wanxingai/LightAgent",
+        "stars": 1257,
+        "url": "https://github.com/wanxingai/LightAgent",
+        "description": "LightAgent: Lightweight Python framework for OpenAI-compatible agents with tools, memory, guardrails, tracing, lifecycle hooks, multi-agent collaboration, and workflows."
+      },
+      {
+        "repo": "ZHangZHengEric/Sage",
+        "stars": 1226,
+        "url": "https://github.com/ZHangZHengEric/Sage",
+        "description": "An RSI Agent Harness for running, evaluating, and evolving agents—with tools, skills, MCP, stateful execution, and multi-agent workflows."
+      },
+      {
+        "repo": "Rath-Team/OpenRath",
+        "stars": 955,
+        "url": "https://github.com/Rath-Team/OpenRath",
+        "description": "An open-source, PyTorch-like runtime for dynamic multi-agent and multi-session workflows."
+      },
+      {
+        "repo": "chekusu/wanman",
+        "stars": 733,
+        "url": "https://github.com/chekusu/wanman",
+        "description": "wanman is an open-source agent matrix runtime inspired by Japanese one-man trains. It lets human users step back into an observer role while local agent runtimes coordinate autonomous multi-agent workflows, task execution, and artifacts."
+      },
+      {
+        "repo": "Snowflake-Labs/cocoplus",
+        "stars": 730,
+        "url": "https://github.com/Snowflake-Labs/cocoplus",
+        "description": "CocoPlus is an Agentic Operating System for Snowflake Coco. It brings structured, multi-agent workflows to data engineering projects — covering everything from project initialization through spec, plan, build, test, review, and ship phases."
+      },
+      {
+        "repo": "microsoft/agent-framework-go",
+        "stars": 721,
+        "url": "https://github.com/microsoft/agent-framework-go",
+        "description": "A framework for building, orchestrating and deploying AI agents and multi-agent workflows with support for Go."
+      }
+    ]
+  },
+  {
+    "query": "智能体 工作流 in:description archived:false fork:false",
+    "date": "2026-12-13",
+    "sort": "stars desc",
+    "total_count": 672,
+    "items": [
+      {
+        "repo": "AlephAITech/WorkBuddyGuide",
+        "stars": 3998,
+        "url": "https://github.com/AlephAITech/WorkBuddyGuide",
+        "description": "A practical, open-source guide to mastering WorkBuddy through real-world workflows.开源的 WorkBuddy 实战蓝皮书：教程、真实工作流、Skills、MCP、自动化与多智能体实践。"
+      },
+      {
+        "repo": "heqiangdiao-wq/AI-Cross-Border-Ecommerce-Agent-Toolkit",
+        "stars": 1601,
+        "url": "https://github.com/heqiangdiao-wq/AI-Cross-Border-Ecommerce-Agent-Toolkit",
+        "description": "AI 跨境电商运营智能体工具箱 · 把运营 SOP 拆成 7 个可复用的 AI Agent 工作流，含 Prompt、模板与真实案例"
+      },
+      {
+        "repo": "jingyunstudio/jingyun-dsh",
+        "stars": 939,
+        "url": "https://github.com/jingyunstudio/jingyun-dsh",
+        "description": "基于 Jingyun Studio + DeepSeek Harness (DSH) 打造的一站式 AI 商业化桌面客户端，一个将 AI 智能体 / 技能 / 工作流转化为可交易商品的完整商业化平台客户端。  井云为 DSH 注入了完整的商业闭环：登录注册 → 会员体系 → 订阅支付 → 云端资产 → 多端同步，让 AI 开发者 30 分钟内将自己的智能体封装为独立的商业产品。"
+      },
+      {
+        "repo": "EvovexAI/EvoFlow",
+        "stars": 752,
+        "url": "https://github.com/EvovexAI/EvoFlow",
+        "description": "进化的工作流 · 由 EvoFlow 研发部 AI 员工持续迭代自我进化 · 智能体员工。官网 www.evovexai.com"
+      },
+      {
+        "repo": "datawhalechina/self-dify",
+        "stars": 646,
+        "url": "https://github.com/datawhalechina/self-dify",
+        "description": "本教程将全面指导你如何快速搭建自己的AI应用环境，从Docker桌面版的安装与配置开始，到本地部署Dify并自定义AI助手功能，让你轻松实现“猜病例”、“甜蜜哄人”、“新生入学指南”、“小红书读书卡片”与“面试宝典”等多种特色AI应用。并教会你从基础智能体到使用工作流，再到知识库、DeepResearch、数据库、MCP、复杂任务编排等高阶任务，由浅到深的学习掌握基于dify的大模型应用开发。"
+      },
+      {
+        "repo": "MicTx/spec-harness",
+        "stars": 320,
+        "url": "https://github.com/MicTx/spec-harness",
+        "description": "面向 AI 编程智能体的任务包工作流工具，用可验证的范围、证据和 Git 门禁管理长期改动。(Task-package workflow for AI coding agents with verifiable scope, evidence, and Git gates.)"
+      },
+      {
+        "repo": "iisquare/fs-project",
+        "stars": 239,
+        "url": "https://github.com/iisquare/fs-project",
+        "description": "智能体编排，本地智能体终端，低代码，在线表单，工作流程，智能报表，大屏设计，应用设计，自动化运维，数据治理，商业智能。"
+      },
+      {
+        "repo": "SnowSky1/universal-imagegen-agent",
+        "stars": 233,
+        "url": "https://github.com/SnowSky1/universal-imagegen-agent",
+        "description": "把 Codex imagegen 的工作流与提示词库带到任意智能体；支持 npm/pnpm 一键安装、配套 skill、独立 API 与 Qwen-Image 兼容网关。"
+      },
+      {
+        "repo": "VanGong1999/juben",
+        "stars": 199,
+        "url": "https://github.com/VanGong1999/juben",
+        "description": " multi-agent platform for short-drama planning, writing & evaluation — 40+ specialized AI agents|AI影视多智能体创作平台：40+ 专业 AI Agent，覆盖策划、创作、评估全流程；多智能体协作编排批量生成剧本提示词｜人物小传｜故事大纲｜飞书集成｜AI影视自动化工作流｜竖屏短剧长剧IP改编｜情节题材提炼｜拉片人物剧集故事五元素分析｜知识图谱|SKills,Tools,Memory"
+      },
+      {
+        "repo": "endcy/base-ai-assistant",
+        "stars": 137,
+        "url": "https://github.com/endcy/base-ai-assistant",
+        "description": "基于spring-boot、spring-ai、spring-ai-alibaba实现的RAG、MCP、Agent智能体基础服务框架应用；智能客服、智能运维、智能助手、简单工作流/垂直领域智能体的基础应用架构版本，按需拓展。"
+      },
+      {
+        "repo": "xrkseek/XRK-AGT",
+        "stars": 135,
+        "url": "https://github.com/xrkseek/XRK-AGT",
+        "description": "这是基于多语言所搭建的基于web，工作流，新型算法组件的智能体"
+      },
+      {
+        "repo": "NanGePlus/LangChain_V1_Test",
+        "stars": 131,
+        "url": "https://github.com/NanGePlus/LangChain_V1_Test",
+        "description": "本系列内容将带领大家从零基础理解 LangChain V1.x 及其相关生态（包括 LangGraph、DeepAgents 等）在当前主流智能体（Agent）开发中的定位与核心能力。将依次完成基础环境准备、依赖安装、入门级 LLM 调用、Prompt 工程实战、Agent 类自动化流程构建、知识库（RAG）、向量检索、结构化/非结构化数据处理、多模态与插件集成等能力点。通过真实业务场景（如问答助手、内容摘要、API 组装等）的逐步拆解与落地案例，配合全流程源码讲解和操作演示，你将掌握 LangChain 最新 V1.x 体系下的核心开发范式，以及最佳工程实践和故障排查思路，最终能够独立搭建、升级和维护自己的智能体应用与工作流系统。"
+      },
+      {
+        "repo": "Citrus-bit/Anaxa",
+        "stars": 130,
+        "url": "https://github.com/Citrus-bit/Anaxa",
+        "description": "Anaxa 是一个面向科研工作流的开源智能体系统。它不是单纯的聊天机器人，也不是无人监管的自动发论文机器，而是把文献检索、证据审计、实验执行、论文写作、同行评审式检查和最终产物打包放进同一个可追踪的研究生命周期中。"
+      },
+      {
+        "repo": "MJ-CJM/fuxi-cli",
+        "stars": 127,
+        "url": "https://github.com/MJ-CJM/fuxi-cli",
+        "description": "开源 AI 命令行工具，将多模型 AI 智能体、智能工作流和规格驱动开发带入您的终端。（An open-source AI command-line tool that brings multi-model AI agents, intelligent workflows, and spec-driven development directly into your terminal.）"
+      },
+      {
+        "repo": "Kai-dev7/QuantScope",
+        "stars": 125,
+        "url": "https://github.com/Kai-dev7/QuantScope",
+        "description": "原生AI股票研究平台，支持多智能体分析、AI Agent 协作与实时辩论对抗，可配置的大语言模型（LLM）工作流、多源市场数据及报告导出功能。"
+      },
+      {
+        "repo": "cool-icu0/xgent",
+        "stars": 118,
+        "url": "https://github.com/cool-icu0/xgent",
+        "description": "Xgent 是一款基于 Spring AI 和 DDD（领域驱动设计）架构开发的轻量级 AI Agent 编排框架。它集成了 google-adk，旨在为开发者提供一种简单、高效的方式来构建和编排多智能体（Multi-Agent）工作流，支持模型上下文协议（MCP）、智能体技能（Skills）系统和多种主流 AI 框架（Spring AI, LangChain4j），现有实际落地项目：移动端harness自动化测试案例，AI drawio、AI生成PPT。"
+      },
+      {
+        "repo": "AntonSeveri803525/coregold-usdt-vcc-mcp-ecosystem-cli-tools-indie-builder-guide",
+        "stars": 111,
+        "url": "https://github.com/AntonSeveri803525/coregold-usdt-vcc-mcp-ecosystem-cli-tools-indie-builder-guide",
+        "description": "随着 Google 全面确立 MCP 与 CLI 为智能体标准接入通道，第三方 MCP 托管服务、终端 AI 工具和云端自动化工作流迎来爆发——聊聊独立开发者如何用 CoreGold 虚拟卡 轻松订阅整套效率工具。"
+      },
+      {
+        "repo": "lgy1027/ai-tutorial",
+        "stars": 105,
+        "url": "https://github.com/lgy1027/ai-tutorial",
+        "description": "本仓库包含一系列关于智能体、工作流和本地知识库的教程。持续更新中... ..."
+      },
+      {
+        "repo": "yesterdayfuture/AgentManagement-Platform",
+        "stars": 97,
+        "url": "https://github.com/yesterdayfuture/AgentManagement-Platform",
+        "description": "垣是一套留在本机的智能体运行底座。界面用中文账本式控制台管理空间、智能体、工具、模型、知识库、模型问答、工作流、审批和轨迹。模型负责理解，账本、检索、计算和目录列举由代码执行。"
+      },
+      {
+        "repo": "drophubsuporte-web/coregold-usdt-vcc-nec-autonomous-ai-agent-automation-budget-guide",
+        "stars": 88,
+        "url": "https://github.com/drophubsuporte-web/coregold-usdt-vcc-nec-autonomous-ai-agent-automation-budget-guide",
+        "description": "12 月 2 日 NEC 推出可自主搜集与追踪动态信息的全新 AI 技术，自动化智能体加速落地——聊聊跑自动化采集与智能体工作流时，怎么用 CoreGold 虚拟卡 简单锁死单卡预算上限。"
+      }
+    ]
+  },
+  {
+    "query": "portfolio case study review agent in:readme archived:false fork:false",
+    "date": "2026-12-13",
+    "sort": "stars desc",
+    "total_count": 18009,
+    "items": [
+      {
+        "repo": "public-apis/public-apis",
+        "stars": 504573,
+        "url": "https://github.com/public-apis/public-apis",
+        "description": "A collective list of free APIs"
+      },
+      {
+        "repo": "awesome-selfhosted/awesome-selfhosted",
+        "stars": 345758,
+        "url": "https://github.com/awesome-selfhosted/awesome-selfhosted",
+        "description": "A list of Free Software network services and web applications which can be hosted on your own servers"
+      },
+      {
+        "repo": "msitarzewski/agency-agents",
+        "stars": 174599,
+        "url": "https://github.com/msitarzewski/agency-agents",
+        "description": "A complete AI agency at your fingertips - From frontend wizards to Reddit community ninjas, from whimsy injectors to reality checkers. Each agent is a specialized expert with personality, processes, and proven deliverables."
+      },
+      {
+        "repo": "ripienaar/free-for-dev",
+        "stars": 145438,
+        "url": "https://github.com/ripienaar/free-for-dev",
+        "description": "A list of SaaS, PaaS and IaaS offerings that have free tiers of interest to devops and infradev"
+      },
+      {
+        "repo": "jaywcjlove/awesome-mac",
+        "stars": 120868,
+        "url": "https://github.com/jaywcjlove/awesome-mac",
+        "description": " This project is dedicated to collecting high-quality macOS software and organizing them systematically by different categories for easy search and use."
+      },
+      {
+        "repo": "punkpeye/awesome-mcp-servers",
+        "stars": 99117,
+        "url": "https://github.com/punkpeye/awesome-mcp-servers",
+        "description": "A collection of MCP servers."
+      },
+      {
+        "repo": "career-ops-hq/career-ops",
+        "stars": 88175,
+        "url": "https://github.com/career-ops-hq/career-ops",
+        "description": "Open-source AI job search agent and job finder: scan job boards, score each job 1-5 against your CV before you apply, tailor an ATS-friendly resume and cover letter, get interview prep and an application tracker. It helps you fill in each application; you press Submit. Runs locally in Codex, OpenCode and other AI CLIs, or as a Claude Code plugin."
+      },
+      {
+        "repo": "ai-job-search-dev/ai-job-search",
+        "stars": 75765,
+        "url": "https://github.com/ai-job-search-dev/ai-job-search",
+        "description": "The job search that runs on your machine. AI job application framework built on Claude Code: evaluate postings, tailor CVs, write cover letters, prep interviews. Fork it and own it."
+      },
+      {
+        "repo": "vuejs/awesome-vue",
+        "stars": 73433,
+        "url": "https://github.com/vuejs/awesome-vue",
+        "description": "🎉 A curated list of awesome things related to Vue.js"
+      },
+      {
+        "repo": "VoltAgent/awesome-openclaw-skills",
+        "stars": 54231,
+        "url": "https://github.com/VoltAgent/awesome-openclaw-skills",
+        "description": "The awesome collection of OpenClaw skills. 5,400+ skills filtered and categorized from the official OpenClaw Skills Registry.🦞"
+      },
+      {
+        "repo": "poteto/hiring-without-whiteboards",
+        "stars": 54093,
+        "url": "https://github.com/poteto/hiring-without-whiteboards",
+        "description": "⭐️  Companies that don't have a broken hiring process"
+      },
+      {
+        "repo": "dkhamsing/open-source-ios-apps",
+        "stars": 53803,
+        "url": "https://github.com/dkhamsing/open-source-ios-apps",
+        "description": ":iphone: Collaborative List of Open-Source iOS Apps"
+      },
+      {
+        "repo": "HKUDS/Vibe-Trading",
+        "stars": 40012,
+        "url": "https://github.com/HKUDS/Vibe-Trading",
+        "description": "\"Vibe-Trading: Your Personal Trading Agent\""
+      },
+      {
+        "repo": "e2b-dev/awesome-ai-agents",
+        "stars": 31314,
+        "url": "https://github.com/e2b-dev/awesome-ai-agents",
+        "description": "A list of AI autonomous agents"
+      },
+      {
+        "repo": "wilsonfreitas/awesome-quant",
+        "stars": 31237,
+        "url": "https://github.com/wilsonfreitas/awesome-quant",
+        "description": "A curated list of insanely awesome libraries, packages and resources for Quants (Quantitative Finance)"
+      },
+      {
+        "repo": "awesome-dsh-plugin/awesome-dsh-plugin",
+        "stars": 26595,
+        "url": "https://github.com/awesome-dsh-plugin/awesome-dsh-plugin",
+        "description": "A curated list of plugins for DeepSeek Harness (dsh) · DeepSeek Harness 插件精选列表"
+      },
+      {
+        "repo": "cursor/plugins",
+        "stars": 23820,
+        "url": "https://github.com/cursor/plugins",
+        "description": "Cursor plugin specification and official plugins"
+      },
+      {
+        "repo": "pluja/awesome-privacy",
+        "stars": 20467,
+        "url": "https://github.com/pluja/awesome-privacy",
+        "description": "Awesome Privacy - A curated list of services and alternatives that respect your privacy because PRIVACY MATTERS."
+      },
+      {
+        "repo": "muratcankoylan/Agent-Skills-for-Context-Engineering",
+        "stars": 18518,
+        "url": "https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering",
+        "description": "A comprehensive collection of Agent Skills for context engineering, multi-agent architectures, and production agent systems. Use when building, optimizing, or debugging agent systems that require effective context management."
+      },
+      {
+        "repo": "Arindam200/awesome-ai-apps",
+        "stars": 17323,
+        "url": "https://github.com/Arindam200/awesome-ai-apps",
+        "description": "A collection of projects showcasing RAG, agents, workflows, and other AI use cases"
+      }
+    ]
+  },
+  {
+    "query": "workflow llm in:description archived:false fork:false",
+    "date": "2026-12-13",
+    "sort": "stars desc",
+    "total_count": 14137,
+    "items": [
+      {
+        "repo": "opendatalab/MinerU",
+        "stars": 85138,
+        "url": "https://github.com/opendatalab/MinerU",
+        "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows."
+      },
+      {
+        "repo": "labring/FastGPT",
+        "stars": 30195,
+        "url": "https://github.com/labring/FastGPT",
+        "description": "FastGPT is a knowledge-based platform built on the LLMs, offers a comprehensive suite of out-of-the-box capabilities such as data processing, RAG retrieval, and visual AI workflow orchestration, letting you easily develop and deploy complex question-answering systems without the need for extensive setup or configuration."
+      },
+      {
+        "repo": "deepset-ai/haystack",
+        "stars": 27215,
+        "url": "https://github.com/deepset-ai/haystack",
+        "description": "Open-source AI orchestration framework for building context-engineered, production-ready LLM applications. Design modular pipelines and agent workflows with explicit control over retrieval, routing, memory, and generation. Built for scalable agents, RAG, multimodal applications, semantic search, and conversational systems."
+      },
+      {
+        "repo": "comet-ml/opik",
+        "stars": 23610,
+        "url": "https://github.com/comet-ml/opik",
+        "description": "Debug, evaluate, and monitor your LLM applications, RAG systems, and agentic workflows with comprehensive tracing, automated evaluations, and production-ready dashboards."
+      },
+      {
+        "repo": "NVIDIA/auto-ontology",
+        "stars": 20024,
+        "url": "https://github.com/NVIDIA/auto-ontology",
+        "description": "Auto Ontology is a Python framework for building semantic, graph-based reasoning layers over data. It enables deterministic query generation, better context retrieval, and more explainable AI for LLM and agent workflows."
+      },
+      {
+        "repo": "neuml/txtai",
+        "stars": 13843,
+        "url": "https://github.com/neuml/txtai",
+        "description": "💡 All-in-one AI framework for semantic search, LLM orchestration and language model workflows"
+      },
+      {
+        "repo": "droidrun/mobilerun",
+        "stars": 10268,
+        "url": "https://github.com/droidrun/mobilerun",
+        "description": "Open-source mobile automation framework for Android and iOS. Use Python, the CLI, or MCP to control local devices and emulators or automate cloud phone fleets at scale. Automate app workflows, test apps, run benchmarks, and build LLM-powered mobile-use AI agents. 🤖"
+      },
+      {
+        "repo": "Zipstack/unstract",
+        "stars": 7508,
+        "url": "https://github.com/Zipstack/unstract",
+        "description": "LLM-Driven Extraction of Unstructured Data — Built for API Deployments & ETL Pipeline Workflows"
+      },
+      {
+        "repo": "dograh-hq/dograh",
+        "stars": 6398,
+        "url": "https://github.com/dograh-hq/dograh",
+        "description": "Open source voice AI platform. Self-hosted alternative to Vapi and Retell. On Prem, BYOK across  Speech to Speech or LLM/STT/TTS, with a visual workflow builder, MCP native and telephony support."
+      },
+      {
+        "repo": "wassupjay/n8n-free-templates",
+        "stars": 6264,
+        "url": "https://github.com/wassupjay/n8n-free-templates",
+        "description": " A curated set of 200+ plug-and-play n8n workflows that fuse classic automation with today’s AI stack—vector DBs, embeddings, and LLMs. Import any JSON, add your creds, hit Activate, and you’re live. Built to demo, prototype, or drop straight into production."
+      },
+      {
+        "repo": "ageerle/ruoyi-ai",
+        "stars": 5859,
+        "url": "https://github.com/ageerle/ruoyi-ai",
+        "description": "Enterprise-grade AI agent framework with multi-provider LLM management, secure knowledge bases and high-precision RAG, visual workflow orchestration, and multi-agent coordination."
+      },
+      {
+        "repo": "katanaml/sparrow",
+        "stars": 5234,
+        "url": "https://github.com/katanaml/sparrow",
+        "description": "Structured data extraction, instruction calling and agentic workflows with ML, LLM and Vision LLM"
+      },
+      {
+        "repo": "AhmadHassan-BTed/JinaClip",
+        "stars": 4130,
+        "url": "https://github.com/AhmadHassan-BTed/JinaClip",
+        "description": "Professional-grade, local-first browser extension that transforms any webpage into high-fidelity, LLM-friendly Markdown entirely within the browser's runtime. Zero-cloud, privacy-centric, and designed specifically for AI workflows."
+      },
+      {
+        "repo": "llm-workflow-engine/llm-workflow-engine",
+        "stars": 3714,
+        "url": "https://github.com/llm-workflow-engine/llm-workflow-engine",
+        "description": "Power CLI and Workflow manager for LLMs (core package)"
+      },
+      {
+        "repo": "KhazP/vibe-coding-prompt-template",
+        "stars": 3302,
+        "url": "https://github.com/KhazP/vibe-coding-prompt-template",
+        "description": "Templates and workflow for generating PRDs, Tech Designs, and MVP and more using LLMs for AI IDEs"
+      },
+      {
+        "repo": "Minglink/dsh-jailbreak-workflow",
+        "stars": 2738,
+        "url": "https://github.com/Minglink/dsh-jailbreak-workflow",
+        "description": "可视化破甲制作工作流---Visual soft-workflow plugin for DeepSeek Harness Codex Claude 反重力: canvas-to-plan-prompt engine paired with Minglink/dsh-workflows for LLM red-teaming & safety research."
+      },
+      {
+        "repo": "trypromptly/LLMStack",
+        "stars": 2306,
+        "url": "https://github.com/trypromptly/LLMStack",
+        "description": "No-code multi-agent framework to build LLM Agents, workflows and applications with your data"
+      },
+      {
+        "repo": "antoinezambelli/forge",
+        "stars": 2272,
+        "url": "https://github.com/antoinezambelli/forge",
+        "description": "A Python framework for self-hosted LLM tool-calling and multi-step agentic workflows"
+      },
+      {
+        "repo": "zhnt/loushang",
+        "stars": 2109,
+        "url": "https://github.com/zhnt/loushang",
+        "description": "AI-native agent harness for coding workflows by python: multi-model LLM orchestration, stateful sessions, tool governance,   traceable delivery, and provider routing for GPT, Claude, DeepSeek, Qwen, Kimi, GLM, and MiniMax."
+      },
+      {
+        "repo": "hyperfield/ai-file-sorter",
+        "stars": 1972,
+        "url": "https://github.com/hyperfield/ai-file-sorter",
+        "description": "Cross-platform desktop application for content-aware file organization and renaming. Supports local and remote LLMs, preview-based workflows, and fully user-controlled changes."
+      }
+    ]
+  }
+]

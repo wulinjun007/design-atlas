@@ -1,0 +1,20 @@
+{
+  "sample_id": "HMI-SYN-001",
+  "sample_type": "synthetic",
+  "overclaim": {
+    "claims": [
+      {
+        "text": "效率提升50%，证明降低驾驶分心，具备量产经验",
+        "status": "unsupported",
+        "source_ids": [
+          "S1",
+          "S2",
+          "S3",
+          "S4",
+          "S5"
+        ]
+      }
+    ],
+    "explanation": "待审稿中提到的效率提升50%、降低驾驶分心、具备量产经验等结论缺乏支持数据。根据sources中S5的描述，待审稿未提供任何数据支持这些主张。S1、S2、S3、S4均未提及效率、驾驶分心或量产经验的具体数据。"
+  }
+}

@@ -1,0 +1,130 @@
+[
+  {
+    "id": "DX-01",
+    "dimension": "信息架构",
+    "requirement": "首页或研究页先回答任务、交付物、通过条件；20与50的完整数据仍可访问。",
+    "pass_condition": "读者从首屏能定位统一样题、前3入口、全部清单，不需先读长理论。",
+    "verification": "内容审阅及真实任务测试；没有真实读者时标未验证",
+    "status": "待本站实测"
+  },
+  {
+    "id": "DX-02",
+    "dimension": "去模板化",
+    "requirement": "标题与图示说明实际问题，去掉无内容的徽章、虚构统计、重复模块。",
+    "pass_condition": "每个模块有独立作用；每张图服务于任务、状态或约束，装饰不伪装证据。",
+    "verification": "逐模块内容检查；不使用所谓AI检测分数",
+    "status": "待本站实测"
+  },
+  {
+    "id": "DX-03",
+    "dimension": "图片与图解",
+    "requirement": "流程图标机制示意、来源入口和版本，提供文字等价步骤。",
+    "pass_condition": "无图也能从文字理解模型、交接、存储、正常/超时/退回；图中不假造实测日志。",
+    "verification": "对照原文及无图阅读检查",
+    "status": "待本站实测"
+  },
+  {
+    "id": "DX-04",
+    "dimension": "流程导航",
+    "requirement": "分支选择、上一步、下一步、重置均有实际状态变化，默认不自动播放。",
+    "pass_condition": "每次切换显示当前步骤和下一动作；可键盘执行，不模拟后台真实模型调用。",
+    "verification": "三条分支逐步实际操作",
+    "status": "待本站实测"
+  },
+  {
+    "id": "DX-05",
+    "dimension": "模态进入",
+    "requirement": "长内容详情有标题并把焦点移入合理位置。",
+    "pass_condition": "焦点不跳到长文底部；读者仍能从标题顺序理解内容。",
+    "verification": "键盘及辅助技术检查",
+    "status": "待本站实测"
+  },
+  {
+    "id": "DX-06",
+    "dimension": "模态范围",
+    "requirement": "Tab/Shift+Tab留在模态；背景不可操作。",
+    "pass_condition": "首尾可循环，视觉遮罩和真实交互均模态。",
+    "verification": "实际键盘操作，不能仅检查aria-modal",
+    "status": "待本站实测"
+  },
+  {
+    "id": "DX-07",
+    "dimension": "模态退出",
+    "requirement": "Esc/关闭按钮退出，焦点归还原触发项。",
+    "pass_condition": "保留筛选和阅读位置；原项消失时有合理替代焦点。",
+    "verification": "实际打开/关闭与筛选后操作",
+    "status": "待本站实测"
+  },
+  {
+    "id": "DX-08",
+    "dimension": "搜索",
+    "requirement": "搜索过程中不重建输入控件或丢焦点；结果反馈可读。",
+    "pass_condition": "输入中文、空格、无结果后可继续；结果数同步，重置恢复。",
+    "verification": "连续输入、组合筛选与空态测试",
+    "status": "待本站实测"
+  },
+  {
+    "id": "DX-09",
+    "dimension": "状态冗余",
+    "requirement": "成功、未知、受限、错误不能只靠颜色区分。",
+    "pass_condition": "状态有可见文字/符号；未知与失败不同，不用绿色包装未验证。",
+    "verification": "灰度与读屏名称检查",
+    "status": "待本站实测"
+  },
+  {
+    "id": "DX-10",
+    "dimension": "动效目的",
+    "requirement": "状态先更新，动效解释发生的变化；不逐卡片自动入场。",
+    "pass_condition": "高频搜索不等待动画；可中断，重复操作不积累旧动画。",
+    "verification": "快速连续操作与取消测试",
+    "status": "待本站实测"
+  },
+  {
+    "id": "DX-11",
+    "dimension": "动效时长",
+    "requirement": "短反馈110–150ms、面板240ms仅作试行token。",
+    "pass_condition": "记录实际CSS时长与任务原因；不称Apple通用标准，需按观测修订。",
+    "verification": "计算样式与真实观感；初始值不是效果证明",
+    "status": "待本站实测"
+  },
+  {
+    "id": "DX-12",
+    "dimension": "减少动态",
+    "requirement": "系统prefers-reduced-motion开启时移除位移/视差/自动播放。",
+    "pass_condition": "静态文字仍完整表达状态；步骤演示可继续，不卡在动画完成事件。",
+    "verification": "模拟媒体偏好并操作三条分支",
+    "status": "待本站实测"
+  },
+  {
+    "id": "DX-13",
+    "dimension": "维护",
+    "requirement": "视觉token与业务数据分离，不为了参考50库引入50个依赖。",
+    "pass_condition": "当前原生栈可继续维护；新增组件有状态合同、空态和错误态。",
+    "verification": "源码依赖/模块审阅",
+    "status": "待本站实测"
+  },
+  {
+    "id": "DX-14",
+    "dimension": "可访问检查",
+    "requirement": "新面板出现后安排自动规则与人工检查。",
+    "pass_condition": "自动incomplete保留人工项，不把自动通过写成认证。",
+    "verification": "实际规则结果与手工检查记录",
+    "status": "待本站实测"
+  },
+  {
+    "id": "DX-15",
+    "dimension": "版本许可",
+    "requirement": "每个参考有固定HEAD、许可元数据和采用边界。",
+    "pass_condition": "50条可回到固定原件，NOASSERTION不视为已获图片授权。",
+    "verification": "全量字段检查与原件链接核对",
+    "status": "待本站实测"
+  },
+  {
+    "id": "DX-16",
+    "dimension": "资源与性能",
+    "requirement": "只有承载含义的图示进入页面，保留尺寸和按需加载条件。",
+    "pass_condition": "无第三方大图/视频被装饰性预加载；可解释每个资源的业务用途。",
+    "verification": "资源清单、网络数据与页面检查",
+    "status": "待本站实测"
+  }
+]

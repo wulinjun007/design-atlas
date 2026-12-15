@@ -1,0 +1,184 @@
+[
+  {
+    "url": "https://developers.llamaindex.ai/python/llamaagents/workflows/",
+    "status": 200,
+    "final_url": "https://developers.llamaindex.ai/python/llamaagents/workflows/",
+    "checked_date": "2026-12-13",
+    "meaning": "仅HTTP可达；不等于机制实测"
+  },
+  {
+    "url": "https://docs.agno.com/agent-os/background-execution/durable-queue",
+    "status": 200,
+    "final_url": "https://docs.agno.com/agent-os/background-execution/durable-queue",
+    "checked_date": "2026-12-13",
+    "meaning": "仅HTTP可达；不等于机制实测"
+  },
+  {
+    "url": "https://docs.anythingllm.com/installation-desktop/overview",
+    "status": 200,
+    "final_url": "https://docs.anythingllm.com/installation-desktop/overview",
+    "checked_date": "2026-12-13",
+    "meaning": "仅HTTP可达；不等于机制实测"
+  },
+  {
+    "url": "https://docs.crewai.com/en/learn/human-input-on-execution",
+    "status": 200,
+    "final_url": "https://docs.crewai.com/v1.15.52/en/learn/human-input-on-execution",
+    "checked_date": "2026-12-13",
+    "meaning": "仅HTTP可达；不等于机制实测"
+  },
+  {
+    "url": "https://docs.crewai.com/en/learn/llm-connections",
+    "status": 200,
+    "final_url": "https://docs.crewai.com/v1.15.52/en/learn/llm-connections",
+    "checked_date": "2026-12-13",
+    "meaning": "仅HTTP可达；不等于机制实测"
+  },
+  {
+    "url": "https://docs.dify.ai/en/guides/workflow",
+    "status": 200,
+    "final_url": "https://docs.dify.ai/en/cloud/use-dify/build/workflow-chatflow",
+    "checked_date": "2026-12-13",
+    "meaning": "仅HTTP可达；不等于机制实测"
+  },
+  {
+    "url": "https://docs.haystack.deepset.ai/docs/intro",
+    "status": 200,
+    "final_url": "https://docs.haystack.deepset.ai/docs/intro",
+    "checked_date": "2026-12-13",
+    "meaning": "仅HTTP可达；不等于机制实测"
+  },
+  {
+    "url": "https://docs.inkeep.com/get-started/quick-start",
+    "status": 200,
+    "final_url": "https://docs.inkeep.com/get-started/quick-start",
+    "checked_date": "2026-12-13",
+    "meaning": "仅HTTP可达；不等于机制实测"
+  },
+  {
+    "url": "https://docs.langchain.com/oss/python/langgraph/interrupts",
+    "status": 200,
+    "final_url": "https://docs.langchain.com/oss/python/langgraph/interrupts",
+    "checked_date": "2026-12-13",
+    "meaning": "仅HTTP可达；不等于机制实测"
+  },
+  {
+    "url": "https://docs.langchain.com/oss/python/langgraph/persistence",
+    "status": 200,
+    "final_url": "https://docs.langchain.com/oss/python/langgraph/persistence",
+    "checked_date": "2026-12-13",
+    "meaning": "仅HTTP可达；不等于机制实测"
+  },
+  {
+    "url": "https://docs.langflow.org/components-models",
+    "status": 200,
+    "final_url": "https://docs.langflow.org/components-models",
+    "checked_date": "2026-12-13",
+    "meaning": "仅HTTP可达；不等于机制实测"
+  },
+  {
+    "url": "https://docs.langflow.org/concepts-publish",
+    "status": 200,
+    "final_url": "https://docs.langflow.org/concepts-publish",
+    "checked_date": "2026-12-13",
+    "meaning": "仅HTTP可达；不等于机制实测"
+  },
+  {
+    "url": "https://docs.letta.com/letta-code/cli",
+    "status": 200,
+    "final_url": "https://docs.letta.com/platform/cli",
+    "checked_date": "2026-12-13",
+    "meaning": "仅HTTP可达；不等于机制实测"
+  },
+  {
+    "url": "https://docs.letta.com/letta-code/subagents",
+    "status": 200,
+    "final_url": "https://docs.letta.com/configuration/subagents",
+    "checked_date": "2026-12-13",
+    "meaning": "仅HTTP可达；不等于机制实测"
+  },
+  {
+    "url": "https://docs.n8n.io/build/flow-logic/wait.md",
+    "status": 200,
+    "final_url": "https://docs.n8n.io/build/flow-logic/wait.md",
+    "checked_date": "2026-12-13",
+    "meaning": "仅HTTP可达；不等于机制实测"
+  },
+  {
+    "url": "https://docs.n8n.io/deploy/host-n8n/deploy-with-the-ai-starter-kit.md",
+    "status": 200,
+    "final_url": "https://docs.n8n.io/deploy/host-n8n/deploy-with-the-ai-starter-kit.md",
+    "checked_date": "2026-12-13",
+    "meaning": "仅HTTP可达；不等于机制实测"
+  },
+  {
+    "url": "https://docs.openhands.dev/",
+    "status": 200,
+    "final_url": "https://docs.openhands.dev/overview/introduction",
+    "checked_date": "2026-12-13",
+    "meaning": "仅HTTP可达；不等于机制实测"
+  },
+  {
+    "url": "https://docs.openwebui.com/getting-started/",
+    "status": 200,
+    "final_url": "https://docs.openwebui.com/getting-started/",
+    "checked_date": "2026-12-13",
+    "meaning": "仅HTTP可达；不等于机制实测"
+  },
+  {
+    "url": "https://docs.sim.ai/platform/self-hosting/docker",
+    "status": 200,
+    "final_url": "https://docs.sim.ai/platform/self-hosting/docker",
+    "checked_date": "2026-12-13",
+    "meaning": "仅HTTP可达；不等于机制实测"
+  },
+  {
+    "url": "https://huggingface.co/docs/smolagents",
+    "status": 200,
+    "final_url": "https://huggingface.co/docs/smolagents/index",
+    "checked_date": "2026-12-13",
+    "meaning": "仅HTTP可达；不等于机制实测"
+  },
+  {
+    "url": "https://mastra.ai/docs/workflows/suspend-and-resume",
+    "status": 200,
+    "final_url": "https://mastra.ai/docs/workflows/suspend-and-resume",
+    "checked_date": "2026-12-13",
+    "meaning": "仅HTTP可达；不等于机制实测"
+  },
+  {
+    "url": "https://openai.github.io/openai-agents-python/handoffs/",
+    "status": 200,
+    "final_url": "https://openai.github.io/openai-agents-python/handoffs/",
+    "checked_date": "2026-12-13",
+    "meaning": "仅HTTP可达；不等于机制实测"
+  },
+  {
+    "url": "https://openai.github.io/openai-agents-python/human_in_the_loop/",
+    "status": 200,
+    "final_url": "https://openai.github.io/openai-agents-python/human_in_the_loop/",
+    "checked_date": "2026-12-13",
+    "meaning": "仅HTTP可达；不等于机制实测"
+  },
+  {
+    "url": "https://pydantic.dev/docs/ai/harness/step-persistence/",
+    "status": 200,
+    "final_url": "https://pydantic.dev/docs/ai/harness/step-persistence/",
+    "checked_date": "2026-12-13",
+    "meaning": "仅HTTP可达；不等于机制实测"
+  },
+  {
+    "url": "https://pydantic.dev/docs/ai/models/ollama/",
+    "status": 200,
+    "final_url": "https://pydantic.dev/docs/ai/models/ollama/",
+    "checked_date": "2026-12-13",
+    "meaning": "仅HTTP可达；不等于机制实测"
+  },
+  {
+    "url": "https://www.activepieces.com/docs/install/overview",
+    "status": 200,
+    "final_url": "https://www.activepieces.com/docs/install/overview",
+    "checked_date": "2026-12-13",
+    "meaning": "仅HTTP可达；不等于机制实测"
+  }
+]

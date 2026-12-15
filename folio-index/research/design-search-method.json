@@ -1,0 +1,77 @@
+{
+  "title": "Folio Index V2设计规范/组件/动效参考50",
+  "date": "2026-12-13",
+  "timezone": "Asia/Shanghai",
+  "scope": "公开、未归档、非fork的仓库；5组每组Star降序第一页50条，合并去重229条候选；从中以本站阅读任务选择50。",
+  "queries": [
+    {
+      "id": "AX",
+      "query": "topic:accessibility archived:false fork:false",
+      "date": "2026-12-13",
+      "method": "GitHub REST Search repositories, stars desc, page1 per_page50",
+      "total_count": 27250,
+      "search_url": "https://github.com/search?q=topic%3Aaccessibility+archived%3Afalse+fork%3Afalse&type=repositories&s=stars&o=desc"
+    },
+    {
+      "id": "CL",
+      "query": "topic:component-library archived:false fork:false",
+      "date": "2026-12-13",
+      "method": "GitHub REST Search repositories, stars desc, page1 per_page50",
+      "total_count": 3528,
+      "search_url": "https://github.com/search?q=topic%3Acomponent-library+archived%3Afalse+fork%3Afalse&type=repositories&s=stars&o=desc"
+    },
+    {
+      "id": "DS",
+      "query": "topic:design-system archived:false fork:false",
+      "date": "2026-12-13",
+      "method": "GitHub REST Search repositories, stars desc, page1 per_page50",
+      "total_count": 10598,
+      "search_url": "https://github.com/search?q=topic%3Adesign-system+archived%3Afalse+fork%3Afalse&type=repositories&s=stars&o=desc"
+    },
+    {
+      "id": "MO",
+      "query": "topic:animation language:TypeScript archived:false fork:false",
+      "date": "2026-12-13",
+      "method": "GitHub REST Search repositories, stars desc, page1 per_page50",
+      "total_count": 3159,
+      "search_url": "https://github.com/search?q=topic%3Aanimation+language%3ATypeScript+archived%3Afalse+fork%3Afalse&type=repositories&s=stars&o=desc"
+    },
+    {
+      "id": "ZH",
+      "query": "设计系统 in:description archived:false fork:false",
+      "date": "2026-12-13",
+      "method": "GitHub REST Search repositories, stars desc, page1 per_page50",
+      "total_count": 43143,
+      "search_url": "https://github.com/search?q=%E8%AE%BE%E8%AE%A1%E7%B3%BB%E7%BB%9F+in%3Adescription+archived%3Afalse+fork%3Afalse&type=repositories&s=stars&o=desc"
+    }
+  ],
+  "unique_candidate_count": 229,
+  "selected_count": 50,
+  "selection_method": [
+    "先选择与当前资料阅读站关键行为直接相关：模态焦点、筛选反馈、文字图示、减少动态和可维护token。",
+    "覆盖交互原语、设计系统、组件、动效、自动检查等机制；同机制跨技术栈保留少量对照并逐条写不直接采用的理由。",
+    "排序为本任务阅读优先级：先关键行为与可访问性，再视觉token，再跨框架对照与动效。此顺序由研究者判断，不是全球客观前50、不是Star质量分。",
+    "每条查询最新default branch的HEAD并以SHA固定README原件。未安装或运行50个仓库，证据等级统一为源码或文档可见。"
+  ],
+  "initial_query_refinement": "design-system in:name,description混入大量分布式系统与面试资料，因此正式池改用topic；中文描述检索仍保留噪声，明确不自动纳入。",
+  "exclusions_summary": [
+    "分布式系统/面试题/Java商城等与UI机制无直接关系的高Star项未纳入。",
+    "安全工具、通用Agent、下载器、原生移动专用或3D引擎等不作为本站首要设计规范。",
+    "未进入50不等于质量差；未对全部未选仓库逐一语义评估。"
+  ],
+  "biases": [
+    "英语与GitHub公开代码偏差；商业闭源设计系统、中文非GitHub原件、实际用户读写需求不被热度代表。",
+    "选入某框架只是对照其机制，不表示建议重构现有原生技术栈。",
+    "README许可检测为元数据，NOASSERTION或未识别需实际核对LICENSE及第三方素材权利。",
+    "本次未进行真实读者审美评审，不能声称客观去除AI生成痕迹。"
+  ],
+  "data_files": [
+    "design-50.json",
+    "design-discovery-top20.json",
+    "design-benchmarks.md"
+  ],
+  "local_only": [
+    "design-local/*.md（第三方完整原文存证，不纳入公开网站）",
+    "design-candidate-pool.json（宽候选池，非最终推荐）"
+  ]
+}

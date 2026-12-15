@@ -17,7 +17,7 @@ function escapeHtml(value) {
   })[character]);
 }
 
-function renderCases() {
+function renderCases(animate = false) {
   const query = search.value.trim().toLocaleLowerCase();
   const visible = cases.filter((item) => {
     if (currentFilter !== 'all' && item.category !== currentFilter) return false;
@@ -27,7 +27,7 @@ function renderCases() {
   });
 
   grid.innerHTML = visible.map((item) => `
-    <article class="case-card">
+    <article class="case-card${animate ? ' case-card-enter' : ''}">
       <div class="case-image">
         <img src="${escapeHtml(item.image)}" alt="${escapeHtml(item.alt)}" width="1440" height="900" loading="lazy" />
         <span class="case-image-status">${escapeHtml(item.capture)}</span>
@@ -110,10 +110,10 @@ filterButtons.forEach((button) => button.addEventListener('click', () => {
     item.classList.toggle('is-active', active);
     item.setAttribute('aria-pressed', String(active));
   });
-  renderCases();
+  renderCases(true);
 }));
 
-search.addEventListener('input', renderCases);
+search.addEventListener('input', () => renderCases());
 $('#reset-filters').addEventListener('click', () => {
   search.value = '';
   filterButtons[0].click();

@@ -1,0 +1,22 @@
+{
+  "claims": [
+    {
+      "text": "效率提升50%",
+      "status": "unsupported",
+      "source_ids": []
+    },
+    {
+      "text": "证明降低驾驶分心",
+      "status": "unsupported",
+      "source_ids": []
+    },
+    {
+      "text": "具备量产经验",
+      "status": "unsupported",
+      "source_ids": []
+    }
+  ],
+  "tradeoff": "在停车原型中把风向入口改为常驻，代价是占用一个常用控件位置",
+  "boundary": "保留停车边界",
+  "next_test": "进行真实硬件触控测试"
+}

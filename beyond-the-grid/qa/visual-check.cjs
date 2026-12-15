@@ -35,9 +35,20 @@ async function inspect(page, viewport, screenshot) {
   }
   const repoStatus = await repoImages.evaluateAll((images) => images.map((image) => image.complete && image.naturalWidth > 0));
   check(repoStatus.length === 4 && repoStatus.every(Boolean), `${viewport}: four GitHub showcase screenshots loaded`);
+  const mechanismImages = page.locator('.mechanism-image img');
+  for (let index = 0; index < await mechanismImages.count(); index += 1) {
+    await mechanismImages.nth(index).scrollIntoViewIfNeeded();
+    await mechanismImages.nth(index).evaluate((image) => image.decode().catch(() => undefined));
+  }
+  const mechanismStatus = await mechanismImages.evaluateAll((images) => images.map((image) => image.complete && image.naturalWidth > 0));
+  check(mechanismStatus.length === 3 && mechanismStatus.every(Boolean), `${viewport}: three annotated screenshot maps loaded`);
   const overflow = await page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth);
   check(overflow <= 1, `${viewport}: horizontal overflow ${overflow}px`);
   check(errors.length === 0, `${viewport}: browser errors ${JSON.stringify(errors)}`);
+  if (viewport === '1440x900' || viewport === '390x844') {
+    const mechanismScreenshot = viewport === '1440x900' ? 'mechanism-desktop.png' : 'mechanism-mobile.png';
+    await page.locator('.mechanism-story').first().screenshot({ path: path.join(__dirname, mechanismScreenshot) });
+  }
   await page.evaluate(() => window.scrollTo(0, 0));
   await page.waitForTimeout(250);
   if (viewport === '1440x900' || viewport === '390x844') {
@@ -75,11 +86,17 @@ async function inspect(page, viewport, screenshot) {
     check(await desktop.locator('.case-card').count() === 14, 'reset restores all cases');
     await desktop.locator('[data-case-id="nesterov"]').click();
     check(await desktop.locator('#case-dialog').isVisible(), 'case detail dialog opens');
+    check(await desktop.evaluate(() => document.querySelector('#case-dialog').contains(document.activeElement)), 'opening dialog moves focus inside it');
+    await desktop.keyboard.press('Tab');
+    check(await desktop.evaluate(() => document.querySelector('#case-dialog').contains(document.activeElement)), 'Tab keeps focus inside modal dialog');
     check((await desktop.locator('#dialog-visit').getAttribute('href')) === 'https://nesterov.space/', 'dialog original link is correct');
     await desktop.keyboard.press('Escape');
     check(!(await desktop.locator('#case-dialog').isVisible()), 'Escape closes detail dialog');
+    check(await desktop.evaluate(() => document.activeElement?.getAttribute('data-case-id') === 'nesterov'), 'closing dialog returns focus to the case trigger');
     await desktop.emulateMedia({ reducedMotion: 'reduce' });
     check(await desktop.evaluate(() => matchMedia('(prefers-reduced-motion: reduce)').matches), 'reduced motion preference is recognized');
+    await desktop.locator('[data-filter="system"]').click();
+    check(await desktop.locator('.case-card').first().evaluate((card) => parseFloat(getComputedStyle(card).animationDuration) <= 0.0001), 'reduced motion makes case entrance animation negligible');
     await desktop.close();
 
     const medium = await browser.newPage({ viewport: { width: 1280, height: 800 }, deviceScaleFactor: 1 });
@@ -99,7 +116,7 @@ async function inspect(page, viewport, screenshot) {
     }
 
     const broken = await browser.newPage({ viewport: { width: 1440, height: 900 } });
-    await broken.route('**/assets/screenshots/nesterov.png', (route) => route.abort());
+    await broken.route('**/assets/screenshots/nesterov.webp', (route) => route.abort());
     await broken.goto(url, { waitUntil: 'networkidle' });
     check(await broken.locator('.case-card .image-fallback').first().isVisible(), 'image error: fallback text is shown');
     check(await broken.locator('.case-card').first().getByRole('link', { name: /原站/ }).isVisible(), 'image error: original site link remains available');

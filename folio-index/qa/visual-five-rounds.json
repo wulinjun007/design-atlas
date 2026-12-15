@@ -1,0 +1,137 @@
+{
+  "date": "2026-12-13",
+  "authorization": "用户最新附件新增第九项，重新开启视觉修订；完成后重新冻结性能分析",
+  "rounds": [
+    {
+      "round": 1,
+      "changes": "把泛化口号改为具体任务与产物；首页/工作流/方法页说明读者下一步",
+      "github_reference": "carbon-design-system/carbon；GOV.UK服务设计手册",
+      "checks": [
+        "3页h1仍唯一",
+        "原431数据及app.js未变",
+        "按钮仍对应真实动作"
+      ],
+      "root_files_sha256": {
+        "design.html": "e0048519bc878c6950c1ca25ac08898e00fe96b14bff077e0d6a04e8ced90b9b",
+        "index.html": "f8baa40df7a69bf187609d3f75f02ccef6b01882937f247d2183142168c9585a",
+        "guide.html": "12b14e332337f71eb6573a9caafe741775ab832700214ef559f23d14403ce82f",
+        "design.js": "0b7b1308cc2ddb08d8cb013190f4e622c5e50c6c7b98f0e94969d699d1126054",
+        "guide.js": "042be5b49cd44ca255f3db4f819d84b8bd36e1f00410df33e65a5f85afd0556d",
+        "performance.html": "f6da0356f639b8256f6c3089751fbb50866d7a28e5cf8cad7ce39aed24c45b34",
+        "v2.js": "29a2ffc383d13cbab52be86e97a3e42c3ac331b6beed2166f0aba1c98f1776b2",
+        "performance.js": "0cbacc42fd029189b790febff63b1f3994e3115c901538711783e20edb4ef53f",
+        "workbench.html": "7688181e04b8c72d8e0d994378118ee9ee5b6cb93ab14ff5ff8d5c2bce721fc4",
+        "style.css": "727d6cc71a45cb0a174dbe35291b981295699b0dacdd57b5e8b13a9e928c4e46",
+        "workbench.js": "966b995b988d88c9cbe8cb93cf3d9ef80aa966d7a1fa45a95a0eb689c3ff90d3",
+        "app.js": "cb995880a4ed8f816f122a59f91d42774dcaffcada25eb0926bc404c4d5a2d50",
+        "workbench.css": "6e6155b2f6d1b2cfb76f9286c6acf66be0b1068e8dc98b75f905d73055f9c19a"
+      },
+      "review_level": "内部实现与静态/DOM检查；未进行真实读者审美盲评"
+    },
+    {
+      "round": 2,
+      "changes": "增加与合成样题原始主张/实际恢复日志关联的两张原创数据图，附完整文字解释与放大入口",
+      "github_reference": "dequelabs/axe-core；Carbon内容层级",
+      "checks": [
+        "2张PNG均1600×900且有alt/figcaption",
+        "不存在第三方截图复制",
+        "图中0重复/1写入对应实际日志"
+      ],
+      "root_files_sha256": {
+        "design.html": "e0048519bc878c6950c1ca25ac08898e00fe96b14bff077e0d6a04e8ced90b9b",
+        "index.html": "f8baa40df7a69bf187609d3f75f02ccef6b01882937f247d2183142168c9585a",
+        "guide.html": "4edeead81103cc691cbd12cd758d2814f7f1d4ba93610af1952115b2e2941d5a",
+        "design.js": "0b7b1308cc2ddb08d8cb013190f4e622c5e50c6c7b98f0e94969d699d1126054",
+        "guide.js": "042be5b49cd44ca255f3db4f819d84b8bd36e1f00410df33e65a5f85afd0556d",
+        "performance.html": "f6da0356f639b8256f6c3089751fbb50866d7a28e5cf8cad7ce39aed24c45b34",
+        "v2.js": "29a2ffc383d13cbab52be86e97a3e42c3ac331b6beed2166f0aba1c98f1776b2",
+        "performance.js": "0cbacc42fd029189b790febff63b1f3994e3115c901538711783e20edb4ef53f",
+        "workbench.html": "7373ebffff7fcce89ff1176a7564bcde0fd9a5e80ee77c3134252287a47382df",
+        "style.css": "727d6cc71a45cb0a174dbe35291b981295699b0dacdd57b5e8b13a9e928c4e46",
+        "workbench.js": "966b995b988d88c9cbe8cb93cf3d9ef80aa966d7a1fa45a95a0eb689c3ff90d3",
+        "app.js": "cb995880a4ed8f816f122a59f91d42774dcaffcada25eb0926bc404c4d5a2d50",
+        "workbench.css": "e2b22ccb32ce58801d8667ccd85abb27fdc997034ca8c5da9877817c0a720b7b"
+      },
+      "review_level": "内部实现与静态/DOM检查；未进行真实读者审美盲评"
+    },
+    {
+      "round": 3,
+      "changes": "加入20秒有中文字幕的原创机制视频；手动播放、零自动播放、preload none、可下载和文字等价版",
+      "github_reference": "motiondivision/motion；Carbon生产性动效",
+      "checks": [
+        "ffprobe:1280×720、20秒、480帧、无音轨",
+        "HTML无autoplay，视频不模拟真实UI",
+        "VTT四段与三路径说明一致"
+      ],
+      "root_files_sha256": {
+        "design.html": "e0048519bc878c6950c1ca25ac08898e00fe96b14bff077e0d6a04e8ced90b9b",
+        "index.html": "f8baa40df7a69bf187609d3f75f02ccef6b01882937f247d2183142168c9585a",
+        "guide.html": "4edeead81103cc691cbd12cd758d2814f7f1d4ba93610af1952115b2e2941d5a",
+        "design.js": "0b7b1308cc2ddb08d8cb013190f4e622c5e50c6c7b98f0e94969d699d1126054",
+        "guide.js": "042be5b49cd44ca255f3db4f819d84b8bd36e1f00410df33e65a5f85afd0556d",
+        "performance.html": "f6da0356f639b8256f6c3089751fbb50866d7a28e5cf8cad7ce39aed24c45b34",
+        "v2.js": "29a2ffc383d13cbab52be86e97a3e42c3ac331b6beed2166f0aba1c98f1776b2",
+        "performance.js": "0cbacc42fd029189b790febff63b1f3994e3115c901538711783e20edb4ef53f",
+        "workbench.html": "8f8b361bbbff95034505aefdcd24a7b7467c276b516e8199b092dab9c58cc4c8",
+        "style.css": "727d6cc71a45cb0a174dbe35291b981295699b0dacdd57b5e8b13a9e928c4e46",
+        "workbench.js": "966b995b988d88c9cbe8cb93cf3d9ef80aa966d7a1fa45a95a0eb689c3ff90d3",
+        "app.js": "cb995880a4ed8f816f122a59f91d42774dcaffcada25eb0926bc404c4d5a2d50",
+        "workbench.css": "83113aa8d687e1742d2683baf9d30055c89a623b8a7690314a96f54783d45a52"
+      },
+      "review_level": "内部实现与静态/DOM检查；未进行真实读者审美盲评"
+    },
+    {
+      "round": 4,
+      "changes": "用实际生成的四文件交付包图替换装饰性3D纸张；缩短首页行长；设计页标题指向状态/焦点/动效",
+      "github_reference": "Radix原语分离外观与状态；React Spectrum内容层级",
+      "checks": [
+        "交付图四个文件真实存在，大小由文件计算",
+        "首页标题每行不超过6字左右，降低小屏换行风险",
+        "媒体标注合成任务与实际产物，不冒充真实经历"
+      ],
+      "root_files_sha256": {
+        "design.html": "fb127cd71ab4553262bad43bfa2028ccc09b01e0a13d2192aef1440e10c71af8",
+        "index.html": "736305c7e77cb14781b7f1c83372876c7fcc62a0abc9bb7977ffaebc4ec0f02c",
+        "guide.html": "4edeead81103cc691cbd12cd758d2814f7f1d4ba93610af1952115b2e2941d5a",
+        "design.js": "0b7b1308cc2ddb08d8cb013190f4e622c5e50c6c7b98f0e94969d699d1126054",
+        "guide.js": "042be5b49cd44ca255f3db4f819d84b8bd36e1f00410df33e65a5f85afd0556d",
+        "performance.html": "f6da0356f639b8256f6c3089751fbb50866d7a28e5cf8cad7ce39aed24c45b34",
+        "v2.js": "29a2ffc383d13cbab52be86e97a3e42c3ac331b6beed2166f0aba1c98f1776b2",
+        "performance.js": "0cbacc42fd029189b790febff63b1f3994e3115c901538711783e20edb4ef53f",
+        "workbench.html": "b9767b6baaa2af6bc8c39a1996bf0bdbb9f0a6ab0f282988b59c1f0bb6c73099",
+        "style.css": "727d6cc71a45cb0a174dbe35291b981295699b0dacdd57b5e8b13a9e928c4e46",
+        "workbench.js": "966b995b988d88c9cbe8cb93cf3d9ef80aa966d7a1fa45a95a0eb689c3ff90d3",
+        "app.js": "cb995880a4ed8f816f122a59f91d42774dcaffcada25eb0926bc404c4d5a2d50",
+        "workbench.css": "84f761b683e5fb1919de20fb79c567d1fecd71edd3b0aa99200a479669a21117"
+      },
+      "review_level": "内部实现与静态/DOM检查；未进行真实读者审美盲评"
+    },
+    {
+      "round": 5,
+      "changes": "默认显示优先试跑3项，完整20项按需展开且搜索全量；添加手机专用纵图、原图放大与媒体文字替代",
+      "github_reference": "Radix Dialog；React Aria；axe-core；Motion reduced motion",
+      "checks": [
+        "所有20条仍可达，搜索不缩小候选池",
+        "手机图900×1300，附完整文字等价说明",
+        "原生视频controls/VTT/无autoplay/preload none保留"
+      ],
+      "root_files_sha256": {
+        "design.html": "fb127cd71ab4553262bad43bfa2028ccc09b01e0a13d2192aef1440e10c71af8",
+        "index.html": "736305c7e77cb14781b7f1c83372876c7fcc62a0abc9bb7977ffaebc4ec0f02c",
+        "guide.html": "a04e795f26e3dc9155170cf9d0a72050ef2a9deabdf5f3198ab65622dafefa1a",
+        "design.js": "0b7b1308cc2ddb08d8cb013190f4e622c5e50c6c7b98f0e94969d699d1126054",
+        "guide.js": "042be5b49cd44ca255f3db4f819d84b8bd36e1f00410df33e65a5f85afd0556d",
+        "performance.html": "f6da0356f639b8256f6c3089751fbb50866d7a28e5cf8cad7ce39aed24c45b34",
+        "v2.js": "29a2ffc383d13cbab52be86e97a3e42c3ac331b6beed2166f0aba1c98f1776b2",
+        "performance.js": "0cbacc42fd029189b790febff63b1f3994e3115c901538711783e20edb4ef53f",
+        "workbench.html": "d314ae003b73bf0de590eda950445b7dffa7ed9d05411cc5caa1304755056723",
+        "style.css": "727d6cc71a45cb0a174dbe35291b981295699b0dacdd57b5e8b13a9e928c4e46",
+        "workbench.js": "f3c388b6192cc27ed5ec5a95041feab0cfacf4af8679a47b832c6c00ef001e39",
+        "app.js": "cb995880a4ed8f816f122a59f91d42774dcaffcada25eb0926bc404c4d5a2d50",
+        "workbench.css": "42ee7a2436ced454e2613d3af88d50c6c43216fff7f32d6cecdfb3e3a0c77722"
+      },
+      "review_level": "内部实现与静态/DOM检查；未进行真实读者审美盲评"
+    }
+  ],
+  "human_perception": "没有真实读者盲评，不能声称绝无AI感；仅证明可观察的去模板化改动与内部检查"
+}

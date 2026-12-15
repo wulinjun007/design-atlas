@@ -1,0 +1,1396 @@
+[
+  {
+    "id": "DS-01",
+    "rank": 1,
+    "repo": "radix-ui/primitives",
+    "title": "radix-ui/primitives",
+    "url": "https://github.com/radix-ui/primitives",
+    "stars": 19783,
+    "category": "交互原语",
+    "commit": "a45c1dfac45c50e0ccfb0a1f6c3b7dae16e82ef1",
+    "version": "a45c1dfac45c50e0ccfb0a1f6c3b7dae16e82ef1",
+    "sourceurl": "https://github.com/radix-ui/primitives/blob/a45c1dfac45c50e0ccfb0a1f6c3b7dae16e82ef1/README.md",
+    "commit_date": "2026-12-11T21:37:47Z",
+    "source_readme_sha": "1c9ac6cbfea839808d9bd0390389b09ffafb82d2",
+    "use": "保留Dialog标题、模态焦点范围、Esc关闭与关闭后回到触发项；对应案例详情。",
+    "boundary": "只借状态契约；当前原生dialog无需为此引入React。",
+    "license": "MIT",
+    "checked_date": "2026-12-13",
+    "evidence_level": "源码或文档可见",
+    "runtime_tested": false,
+    "discovered_by": [
+      {
+        "query": "topic:component-library archived:false fork:false",
+        "rank": 6
+      },
+      {
+        "query": "topic:accessibility archived:false fork:false",
+        "rank": 7
+      }
+    ],
+    "inspection_error": null
+  },
+  {
+    "id": "DS-02",
+    "rank": 2,
+    "repo": "adobe/react-spectrum",
+    "title": "adobe/react-spectrum",
+    "url": "https://github.com/adobe/react-spectrum",
+    "stars": 16134,
+    "category": "交互原语",
+    "commit": "0a1095a6a976069c521c96e0fab5d1ee3ec27e35",
+    "version": "0a1095a6a976069c521c96e0fab5d1ee3ec27e35",
+    "sourceurl": "https://github.com/adobe/react-spectrum/blob/0a1095a6a976069c521c96e0fab5d1ee3ec27e35/README.md",
+    "commit_date": "2026-12-11T21:27:16Z",
+    "source_readme_sha": "3e165434ad64dd3444f69ad8690151eb2ba0f151",
+    "use": "借FocusScope的contain/restoreFocus/autoFocus检查工作流详情与长文弹层；焦点不是仅加描边。",
+    "boundary": "原生Web可自行实现相同可观察行为；不直接搬React API或Spectrum视觉。",
+    "license": "Apache-2.0",
+    "checked_date": "2026-12-13",
+    "evidence_level": "源码或文档可见",
+    "runtime_tested": false,
+    "discovered_by": [
+      {
+        "query": "topic:accessibility archived:false fork:false",
+        "rank": 8
+      }
+    ],
+    "inspection_error": null
+  },
+  {
+    "id": "DS-03",
+    "rank": 3,
+    "repo": "dequelabs/axe-core",
+    "title": "dequelabs/axe-core",
+    "url": "https://github.com/dequelabs/axe-core",
+    "stars": 8015,
+    "category": "无障碍检查",
+    "commit": "6890d81f92f698fd384f967827ac65a9413af196",
+    "version": "6890d81f92f698fd384f967827ac65a9413af196",
+    "sourceurl": "https://github.com/dequelabs/axe-core/blob/6890d81f92f698fd384f967827ac65a9413af196/README.md",
+    "commit_date": "2026-12-11T16:47:33Z",
+    "source_readme_sha": "6fcd5b28ecbfd57677a6fe331bf3b2a0f76f4f03",
+    "use": "每次揭示新面板后运行规则；把incomplete保留给人工检查，不把自动规则通过当认证。",
+    "boundary": "规则扫描不能判断学习价值、文案或所有辅助技术行为；本任务只研究未运行本库。",
+    "license": "MPL-2.0",
+    "checked_date": "2026-12-13",
+    "evidence_level": "源码或文档可见",
+    "runtime_tested": false,
+    "discovered_by": [
+      {
+        "query": "topic:accessibility archived:false fork:false",
+        "rank": 23
+      }
+    ],
+    "inspection_error": null
+  },
+  {
+    "id": "DS-04",
+    "rank": 4,
+    "repo": "carbon-design-system/carbon",
+    "title": "carbon-design-system/carbon",
+    "url": "https://github.com/carbon-design-system/carbon",
+    "stars": 9691,
+    "category": "设计系统",
+    "commit": "12aca42f07552e103fb8923144773aeadcf937bd",
+    "version": "12aca42f07552e103fb8923144773aeadcf937bd",
+    "sourceurl": "https://github.com/carbon-design-system/carbon/blob/12aca42f07552e103fb8923144773aeadcf937bd/README.md",
+    "commit_date": "2026-12-11T15:38:22Z",
+    "source_readme_sha": "f8db2b80a8e14257ce61715822b141d81049f3ad",
+    "use": "把资料浏览与工作流演示分层；动效分生产性与表达性，仅让重要状态变化吸引注意。",
+    "boundary": "IBM品牌网格、工业产品模式和动效数值需按本站任务调整。",
+    "license": "Apache-2.0",
+    "checked_date": "2026-12-13",
+    "evidence_level": "源码或文档可见",
+    "runtime_tested": false,
+    "discovered_by": [
+      {
+        "query": "topic:design-system archived:false fork:false",
+        "rank": 17
+      }
+    ],
+    "inspection_error": null
+  },
+  {
+    "id": "DS-05",
+    "rank": 5,
+    "repo": "motiondivision/motion",
+    "title": "motiondivision/motion",
+    "url": "https://github.com/motiondivision/motion",
+    "stars": 36345,
+    "category": "动效",
+    "commit": "e8b778f696cc243e930c4030bce1367a9849ed44",
+    "version": "e8b778f696cc243e930c4030bce1367a9849ed44",
+    "sourceurl": "https://github.com/motiondivision/motion/blob/e8b778f696cc243e930c4030bce1367a9849ed44/README.md",
+    "commit_date": "2026-12-11T13:47:48Z",
+    "source_readme_sha": "1c19548c80ea401121f5b1a462f8fd4b4fc350b3",
+    "use": "减少动态设置开启时移除位移、视差与自动播放；保留不会干扰任务的状态反馈。",
+    "boundary": "不需要为了少量CSS过渡装入完整运行库；其付费Motion+不在范围。",
+    "license": "MIT",
+    "checked_date": "2026-12-13",
+    "evidence_level": "源码或文档可见",
+    "runtime_tested": false,
+    "discovered_by": [
+      {
+        "query": "topic:animation language:TypeScript archived:false fork:false",
+        "rank": 2
+      }
+    ],
+    "inspection_error": null
+  },
+  {
+    "id": "DS-06",
+    "rank": 6,
+    "repo": "tailwindlabs/headlessui",
+    "title": "tailwindlabs/headlessui",
+    "url": "https://github.com/tailwindlabs/headlessui",
+    "stars": 28863,
+    "category": "交互原语",
+    "commit": "eea57cf46fd6767ed1059012f7073b88eb159fba",
+    "version": "eea57cf46fd6767ed1059012f7073b88eb159fba",
+    "sourceurl": "https://github.com/tailwindlabs/headlessui/blob/eea57cf46fd6767ed1059012f7073b88eb159fba/README.md",
+    "commit_date": "2026-04-13T16:12:23Z",
+    "source_readme_sha": "4d8575d7370dd619d6ad6008a67eb9f07baa9290",
+    "use": "用组件状态与语义拆开外观；筛选器、披露、列表框保持键盘路径和可见选中状态。",
+    "boundary": "Headless并非自动免测，现有原生select通常更简单可靠。",
+    "license": "MIT",
+    "checked_date": "2026-12-13",
+    "evidence_level": "源码或文档可见",
+    "runtime_tested": false,
+    "discovered_by": [
+      {
+        "query": "topic:accessibility archived:false fork:false",
+        "rank": 5
+      }
+    ],
+    "inspection_error": null
+  },
+  {
+    "id": "DS-07",
+    "rank": 7,
+    "repo": "ariakit/ariakit",
+    "title": "ariakit/ariakit",
+    "url": "https://github.com/ariakit/ariakit",
+    "stars": 8686,
+    "category": "交互原语",
+    "commit": "cb1d5727a98bd30829fded8d1e37059debd21312",
+    "version": "cb1d5727a98bd30829fded8d1e37059debd21312",
+    "sourceurl": "https://github.com/ariakit/ariakit/blob/cb1d5727a98bd30829fded8d1e37059debd21312/readme.md",
+    "commit_date": "2026-12-13T02:19:52Z",
+    "source_readme_sha": "27df6a82ae1f0d3ff28ca544e4a0336435f71520",
+    "use": "研究组合组件的焦点管理、键盘和可组合状态，用于多条件筛选及详情导航。",
+    "boundary": "组合键及复合控件复杂度不能照搬到仅有几个筛选项的页面。",
+    "license": "未识别",
+    "checked_date": "2026-12-13",
+    "evidence_level": "源码或文档可见",
+    "runtime_tested": false,
+    "discovered_by": [
+      {
+        "query": "topic:accessibility archived:false fork:false",
+        "rank": 21
+      }
+    ],
+    "inspection_error": null
+  },
+  {
+    "id": "DS-08",
+    "rank": 8,
+    "repo": "mui/base-ui",
+    "title": "mui/base-ui",
+    "url": "https://github.com/mui/base-ui",
+    "stars": 11629,
+    "category": "交互原语",
+    "commit": "19b7d18e0f9c7eade1a13db9e14c1a0ac218af6d",
+    "version": "19b7d18e0f9c7eade1a13db9e14c1a0ac218af6d",
+    "sourceurl": "https://github.com/mui/base-ui/blob/19b7d18e0f9c7eade1a13db9e14c1a0ac218af6d/README.md",
+    "commit_date": "2026-12-11T10:08:43Z",
+    "source_readme_sha": "0d1b437535f2ee5b41763e78fe6daa6eeb79c338",
+    "use": "借无样式组件的状态、可访问性和组合边界，视觉token独立于业务数据。",
+    "boundary": "未验证本站运行时兼容；不凭库承诺代替集成测试。",
+    "license": "MIT",
+    "checked_date": "2026-12-13",
+    "evidence_level": "源码或文档可见",
+    "runtime_tested": false,
+    "discovered_by": [
+      {
+        "query": "topic:design-system archived:false fork:false",
+        "rank": 13
+      },
+      {
+        "query": "topic:accessibility archived:false fork:false",
+        "rank": 14
+      }
+    ],
+    "inspection_error": null
+  },
+  {
+    "id": "DS-09",
+    "rank": 9,
+    "repo": "chakra-ui/ark",
+    "title": "chakra-ui/ark",
+    "url": "https://github.com/chakra-ui/ark",
+    "stars": 5510,
+    "category": "交互原语",
+    "commit": "8ba3f39d38cc5dfcd9b0b7c0f0135911d0e8e215",
+    "version": "8ba3f39d38cc5dfcd9b0b7c0f0135911d0e8e215",
+    "sourceurl": "https://github.com/chakra-ui/ark/blob/8ba3f39d38cc5dfcd9b0b7c0f0135911d0e8e215/README.md",
+    "commit_date": "2026-12-10T18:14:07Z",
+    "source_readme_sha": "7cb66d8bc5b6a47db151574695973dfd62c776c6",
+    "use": "以状态机约定菜单、标签、弹层与控件事件；失败和禁用状态可显式检查。",
+    "boundary": "跨框架封装比当前原生页面复杂；先移植状态契约。",
+    "license": "MIT",
+    "checked_date": "2026-12-13",
+    "evidence_level": "源码或文档可见",
+    "runtime_tested": false,
+    "discovered_by": [
+      {
+        "query": "topic:design-system archived:false fork:false",
+        "rank": 32
+      }
+    ],
+    "inspection_error": null
+  },
+  {
+    "id": "DS-10",
+    "rank": 10,
+    "repo": "chakra-ui/zag",
+    "title": "chakra-ui/zag",
+    "url": "https://github.com/chakra-ui/zag",
+    "stars": 5312,
+    "category": "交互原语",
+    "commit": "cb6943c3a85bd9148fadc80b589ae78d33bd8065",
+    "version": "cb6943c3a85bd9148fadc80b589ae78d33bd8065",
+    "sourceurl": "https://github.com/chakra-ui/zag/blob/cb6943c3a85bd9148fadc80b589ae78d33bd8065/README.md",
+    "commit_date": "2026-12-12T15:12:07Z",
+    "source_readme_sha": "0f0c7977be6d662094d05922fb9e04955c0ab660",
+    "use": "将打开、处理中、错误、完成写成显式状态与转换，防止多智能体演示停在假完成。",
+    "boundary": "库管理UI交互状态，不自动实现模型调用、幂等或任务恢复。",
+    "license": "MIT",
+    "checked_date": "2026-12-13",
+    "evidence_level": "源码或文档可见",
+    "runtime_tested": false,
+    "discovered_by": [
+      {
+        "query": "topic:accessibility archived:false fork:false",
+        "rank": 32
+      }
+    ],
+    "inspection_error": null
+  },
+  {
+    "id": "DS-11",
+    "rank": 11,
+    "repo": "micromodal/Micromodal",
+    "title": "micromodal/Micromodal",
+    "url": "https://github.com/micromodal/Micromodal",
+    "stars": 3659,
+    "category": "交互原语",
+    "commit": "0a46e81fca52a332a70d1b7d399d8fce47504a04",
+    "version": "0a46e81fca52a332a70d1b7d399d8fce47504a04",
+    "sourceurl": "https://github.com/micromodal/Micromodal/blob/0a46e81fca52a332a70d1b7d399d8fce47504a04/README.md",
+    "commit_date": "2026-06-04T03:20:04Z",
+    "source_readme_sha": "673abb482f2bebc99cfc9a59ab69f06716d84f26",
+    "use": "以轻量原生弹窗机制核对焦点陷阱、ARIA、Esc及滚动锁；作为原生实现对照。",
+    "boundary": "不能与现有dialog重复叠加；本任务不直接安装。",
+    "license": "MIT",
+    "checked_date": "2026-12-13",
+    "evidence_level": "源码或文档可见",
+    "runtime_tested": false,
+    "discovered_by": [
+      {
+        "query": "topic:accessibility archived:false fork:false",
+        "rank": 42
+      }
+    ],
+    "inspection_error": null
+  },
+  {
+    "id": "DS-12",
+    "rank": 12,
+    "repo": "a11yproject/a11yproject.com",
+    "title": "a11yproject/a11yproject.com",
+    "url": "https://github.com/a11yproject/a11yproject.com",
+    "stars": 3915,
+    "category": "无障碍检查",
+    "commit": "db739f2bdb7cbfcde2f63a6a205b5a3c697c5434",
+    "version": "db739f2bdb7cbfcde2f63a6a205b5a3c697c5434",
+    "sourceurl": "https://github.com/a11yproject/a11yproject.com/blob/db739f2bdb7cbfcde2f63a6a205b5a3c697c5434/README.md",
+    "commit_date": "2026-11-09T01:19:39Z",
+    "source_readme_sha": "5fa69b64c954f5f5bef8ae424dbb2c524f244a4b",
+    "use": "把键盘、语义、颜色和动画拆成可复核清单，再安排人工检查。",
+    "boundary": "社区实践指南不是认证机构，不能当作完整标准正文。",
+    "license": "Apache-2.0",
+    "checked_date": "2026-12-13",
+    "evidence_level": "源码或文档可见",
+    "runtime_tested": false,
+    "discovered_by": [
+      {
+        "query": "topic:accessibility archived:false fork:false",
+        "rank": 37
+      }
+    ],
+    "inspection_error": null
+  },
+  {
+    "id": "DS-13",
+    "rank": 13,
+    "repo": "pa11y/pa11y",
+    "title": "pa11y/pa11y",
+    "url": "https://github.com/pa11y/pa11y",
+    "stars": 4615,
+    "category": "无障碍检查",
+    "commit": "5c3b4182f752cd145849f5b0fafd5cbbaa4f3da6",
+    "version": "5c3b4182f752cd145849f5b0fafd5cbbaa4f3da6",
+    "sourceurl": "https://github.com/pa11y/pa11y/blob/5c3b4182f752cd145849f5b0fafd5cbbaa4f3da6/README.md",
+    "commit_date": "2026-11-01T23:26:42Z",
+    "source_readme_sha": "5bf7b41f8d0251ce85f2c894701322e2635855e8",
+    "use": "把页面扫描作为可重复脚本入口，保存问题选择器和规则结果。",
+    "boundary": "自动扫描仍需浏览器和人工判断；不会证明全部WCAG符合。",
+    "license": "LGPL-3.0",
+    "checked_date": "2026-12-13",
+    "evidence_level": "源码或文档可见",
+    "runtime_tested": false,
+    "discovered_by": [
+      {
+        "query": "topic:accessibility archived:false fork:false",
+        "rank": 34
+      }
+    ],
+    "inspection_error": null
+  },
+  {
+    "id": "DS-14",
+    "rank": 14,
+    "repo": "jsx-eslint/eslint-plugin-jsx-a11y",
+    "title": "jsx-eslint/eslint-plugin-jsx-a11y",
+    "url": "https://github.com/jsx-eslint/eslint-plugin-jsx-a11y",
+    "stars": 3634,
+    "category": "无障碍检查",
+    "commit": "8f75961d965e47afb88854d324bd32fafde7acfe",
+    "version": "8f75961d965e47afb88854d324bd32fafde7acfe",
+    "sourceurl": "https://github.com/jsx-eslint/eslint-plugin-jsx-a11y/blob/8f75961d965e47afb88854d324bd32fafde7acfe/README.md",
+    "commit_date": "2026-01-04T01:16:43Z",
+    "source_readme_sha": "8ef81d5a54453e8e035a170668ec5f47eb91b082",
+    "use": "若未来引入JSX，在提交前发现缺alt、错误角色等静态问题。",
+    "boundary": "当前原生HTML不直接适用JSX规则；保留为迁移条件而非立即依赖。",
+    "license": "MIT",
+    "checked_date": "2026-12-13",
+    "evidence_level": "源码或文档可见",
+    "runtime_tested": false,
+    "discovered_by": [
+      {
+        "query": "topic:accessibility archived:false fork:false",
+        "rank": 43
+      }
+    ],
+    "inspection_error": null
+  },
+  {
+    "id": "DS-15",
+    "rank": 15,
+    "repo": "primer/react",
+    "title": "primer/react",
+    "url": "https://github.com/primer/react",
+    "stars": 3954,
+    "category": "设计系统",
+    "commit": "345948f1e56c2292e15a545b778a1e7cc8337083",
+    "version": "345948f1e56c2292e15a545b778a1e7cc8337083",
+    "sourceurl": "https://github.com/primer/react/blob/345948f1e56c2292e15a545b778a1e7cc8337083/README.md",
+    "commit_date": "2026-12-11T19:39:16Z",
+    "source_readme_sha": "946a3d98763008ec2976204de5f3540ab024d90e",
+    "use": "借数据密集界面的动作层次、详情、列表与按钮语义，保持一处主动作。",
+    "boundary": "GitHub工作方式不是作品集站的用户目标，不能照搬全部导航。",
+    "license": "MIT",
+    "checked_date": "2026-12-13",
+    "evidence_level": "源码或文档可见",
+    "runtime_tested": false,
+    "discovered_by": [
+      {
+        "query": "topic:design-system archived:false fork:false",
+        "rank": 43
+      },
+      {
+        "query": "topic:component-library archived:false fork:false",
+        "rank": 31
+      }
+    ],
+    "inspection_error": null
+  },
+  {
+    "id": "DS-16",
+    "rank": 16,
+    "repo": "primer/css",
+    "title": "primer/css",
+    "url": "https://github.com/primer/css",
+    "stars": 13068,
+    "category": "设计系统",
+    "commit": "267137cfb1b574abeab0b3d151ca70588640c0b5",
+    "version": "267137cfb1b574abeab0b3d151ca70588640c0b5",
+    "sourceurl": "https://github.com/primer/css/blob/267137cfb1b574abeab0b3d151ca70588640c0b5/README.md",
+    "commit_date": "2026-12-12T03:25:17Z",
+    "source_readme_sha": "d518d1a09f3ba8cce9a5c13347c0e3dc1f5e3a55",
+    "use": "统一间距、排版、border与状态token，减少每个模块自造样式。",
+    "boundary": "不整体移植GitHub品牌；只参考稳定token和文档化。",
+    "license": "MIT",
+    "checked_date": "2026-12-13",
+    "evidence_level": "源码或文档可见",
+    "runtime_tested": false,
+    "discovered_by": [
+      {
+        "query": "topic:design-system archived:false fork:false",
+        "rank": 10
+      }
+    ],
+    "inspection_error": null
+  },
+  {
+    "id": "DS-17",
+    "rank": 17,
+    "repo": "pinterest/gestalt",
+    "title": "pinterest/gestalt",
+    "url": "https://github.com/pinterest/gestalt",
+    "stars": 4388,
+    "category": "设计系统",
+    "commit": "7c1f32cb621ac75edfad1d549c0306348bcc64ec",
+    "version": "7c1f32cb621ac75edfad1d549c0306348bcc64ec",
+    "sourceurl": "https://github.com/pinterest/gestalt/blob/7c1f32cb621ac75edfad1d549c0306348bcc64ec/README.md",
+    "commit_date": "2026-10-05T18:41:34Z",
+    "source_readme_sha": "18febd85c6f0730db774bbea916365d29ad4894f",
+    "use": "从信息卡片的明确标题、动作与视觉资源规则提炼图片说明和收藏状态。",
+    "boundary": "图片瀑布流不适合需要比较证据的长清单；不复制其品牌布局。",
+    "license": "Apache-2.0",
+    "checked_date": "2026-12-13",
+    "evidence_level": "源码或文档可见",
+    "runtime_tested": false,
+    "discovered_by": [
+      {
+        "query": "topic:design-system archived:false fork:false",
+        "rank": 39
+      }
+    ],
+    "inspection_error": null
+  },
+  {
+    "id": "DS-18",
+    "rank": 18,
+    "repo": "elastic/eui",
+    "title": "elastic/eui",
+    "url": "https://github.com/elastic/eui",
+    "stars": 6389,
+    "category": "设计系统",
+    "commit": "9524f197fb1cf1def1bbe6ddb4bfa66d136a8f18",
+    "version": "9524f197fb1cf1def1bbe6ddb4bfa66d136a8f18",
+    "sourceurl": "https://github.com/elastic/eui/blob/9524f197fb1cf1def1bbe6ddb4bfa66d136a8f18/README.md",
+    "commit_date": "2026-12-11T23:29:57Z",
+    "source_readme_sha": "ec5f04beb9e84f6f7efe4800e7928d70ed3cba86",
+    "use": "借搜索、筛选、结果反馈与信息密度管理，避免大卡片挤占证据阅读空间。",
+    "boundary": "企业管理台复杂性和大运行时不适合小型静态站。",
+    "license": "NOASSERTION",
+    "checked_date": "2026-12-13",
+    "evidence_level": "源码或文档可见",
+    "runtime_tested": false,
+    "discovered_by": [
+      {
+        "query": "topic:design-system archived:false fork:false",
+        "rank": 25
+      }
+    ],
+    "inspection_error": null
+  },
+  {
+    "id": "DS-19",
+    "rank": 19,
+    "repo": "mui/material-ui",
+    "title": "mui/material-ui",
+    "url": "https://github.com/mui/material-ui",
+    "stars": 99484,
+    "category": "组件库",
+    "commit": "80a244c2b8961d996240b64d9c846ac48b2a3839",
+    "version": "80a244c2b8961d996240b64d9c846ac48b2a3839",
+    "sourceurl": "https://github.com/mui/material-ui/blob/80a244c2b8961d996240b64d9c846ac48b2a3839/README.md",
+    "commit_date": "2026-12-12T12:13:19Z",
+    "source_readme_sha": "1f8bbeb08757fe16022073765837af875c903fcd",
+    "use": "对照表单标注、空状态、反馈与按钮层级，检查所有控件有名字且可操作。",
+    "boundary": "Material视觉语言与Apple风格不同；不复制组件皮肤。",
+    "license": "MIT",
+    "checked_date": "2026-12-13",
+    "evidence_level": "源码或文档可见",
+    "runtime_tested": false,
+    "discovered_by": [
+      {
+        "query": "topic:design-system archived:false fork:false",
+        "rank": 4
+      }
+    ],
+    "inspection_error": null
+  },
+  {
+    "id": "DS-20",
+    "rank": 20,
+    "repo": "chakra-ui/chakra-ui",
+    "title": "chakra-ui/chakra-ui",
+    "url": "https://github.com/chakra-ui/chakra-ui",
+    "stars": 40796,
+    "category": "组件库",
+    "commit": "293136e2a890547e88bb65cf7b3edac71842dd07",
+    "version": "293136e2a890547e88bb65cf7b3edac71842dd07",
+    "sourceurl": "https://github.com/chakra-ui/chakra-ui/blob/293136e2a890547e88bb65cf7b3edac71842dd07/README.md",
+    "commit_date": "2026-12-13T09:34:12Z",
+    "source_readme_sha": "693a61a6a94bab0eea0e7e1a5adae42e1e85b896",
+    "use": "将颜色、尺寸、间距、disabled/loading统一为可复用设计token和状态。",
+    "boundary": "React依赖与默认视觉非本站需求；先抽规则再考虑采用。",
+    "license": "MIT",
+    "checked_date": "2026-12-13",
+    "evidence_level": "源码或文档可见",
+    "runtime_tested": false,
+    "discovered_by": [
+      {
+        "query": "topic:design-system archived:false fork:false",
+        "rank": 6
+      }
+    ],
+    "inspection_error": null
+  },
+  {
+    "id": "DS-21",
+    "rank": 21,
+    "repo": "radix-ui/themes",
+    "title": "radix-ui/themes",
+    "url": "https://github.com/radix-ui/themes",
+    "stars": 8925,
+    "category": "设计系统",
+    "commit": "1faff10ac26ae17f09944d418c6949b93fc6b566",
+    "version": "1faff10ac26ae17f09944d418c6949b93fc6b566",
+    "sourceurl": "https://github.com/radix-ui/themes/blob/1faff10ac26ae17f09944d418c6949b93fc6b566/README.md",
+    "commit_date": "2026-04-11T18:39:08Z",
+    "source_readme_sha": "38b190705ecf09bd3a7aa04915a9e2a9c1c7b6ef",
+    "use": "研究比例、色阶、排版和分组的一致性；以少量token控制全文节奏。",
+    "boundary": "主题组件与Primitives重叠，本任务不同时安装两套系统。",
+    "license": "MIT",
+    "checked_date": "2026-12-13",
+    "evidence_level": "源码或文档可见",
+    "runtime_tested": false,
+    "discovered_by": [
+      {
+        "query": "topic:component-library archived:false fork:false",
+        "rank": 16
+      },
+      {
+        "query": "topic:accessibility archived:false fork:false",
+        "rank": 20
+      }
+    ],
+    "inspection_error": null
+  },
+  {
+    "id": "DS-22",
+    "rank": 22,
+    "repo": "heroui-inc/heroui",
+    "title": "heroui-inc/heroui",
+    "url": "https://github.com/heroui-inc/heroui",
+    "stars": 31423,
+    "category": "组件库",
+    "commit": "6c75c9c64d93325548f2c2affa98aa404bceba37",
+    "version": "6c75c9c64d93325548f2c2affa98aa404bceba37",
+    "sourceurl": "https://github.com/heroui-inc/heroui/blob/6c75c9c64d93325548f2c2affa98aa404bceba37/README.md",
+    "commit_date": "2026-12-08T16:54:58Z",
+    "source_readme_sha": "bdd8eadaa0a7254c9f51aa37782ba1a109011a80",
+    "use": "借可访问交互和主题边界，对照资料筛选、分页、加载及错误状态。",
+    "boundary": "默认动效和圆角较多，需按阅读任务删减；不把演示当本站实测。",
+    "license": "Apache-2.0",
+    "checked_date": "2026-12-13",
+    "evidence_level": "源码或文档可见",
+    "runtime_tested": false,
+    "discovered_by": [
+      {
+        "query": "topic:component-library archived:false fork:false",
+        "rank": 3
+      }
+    ],
+    "inspection_error": null
+  },
+  {
+    "id": "DS-23",
+    "rank": 23,
+    "repo": "uber/baseweb",
+    "title": "uber/baseweb",
+    "url": "https://github.com/uber/baseweb",
+    "stars": 9046,
+    "category": "设计系统",
+    "commit": "ed21081e33f7db2770922b4e04d16dcf5bbdfa85",
+    "version": "ed21081e33f7db2770922b4e04d16dcf5bbdfa85",
+    "sourceurl": "https://github.com/uber/baseweb/blob/ed21081e33f7db2770922b4e04d16dcf5bbdfa85/README.md",
+    "commit_date": "2026-09-25T20:47:47Z",
+    "source_readme_sha": "f8816b8e64d65618832c8fd97c1f3efc39377ded",
+    "use": "借组件覆盖范围、状态说明与主题覆盖策略，检查长尾错误和恢复态。",
+    "boundary": "企业多平台需求超出本静态站，不引入整套运行时。",
+    "license": "MIT",
+    "checked_date": "2026-12-13",
+    "evidence_level": "源码或文档可见",
+    "runtime_tested": false,
+    "discovered_by": [
+      {
+        "query": "topic:component-library archived:false fork:false",
+        "rank": 14
+      }
+    ],
+    "inspection_error": null
+  },
+  {
+    "id": "DS-24",
+    "rank": 24,
+    "repo": "segmentio/evergreen",
+    "title": "segmentio/evergreen",
+    "url": "https://github.com/segmentio/evergreen",
+    "stars": 12428,
+    "category": "设计系统",
+    "commit": "9b774aee2d794f6cf2f73a054bd33066ca5898a9",
+    "version": "9b774aee2d794f6cf2f73a054bd33066ca5898a9",
+    "sourceurl": "https://github.com/segmentio/evergreen/blob/9b774aee2d794f6cf2f73a054bd33066ca5898a9/README.md",
+    "commit_date": "2025-06-11T04:53:16Z",
+    "source_readme_sha": "251319da644eaff399926755134d9cab33a5fbef",
+    "use": "研究管理型界面的中性色、层级和密度，清楚区分主动作与附属信息。",
+    "boundary": "维护活动与当前框架兼容须复核，不能因旧口碑直接推荐安装。",
+    "license": "MIT",
+    "checked_date": "2026-12-13",
+    "evidence_level": "源码或文档可见",
+    "runtime_tested": false,
+    "discovered_by": [
+      {
+        "query": "topic:component-library archived:false fork:false",
+        "rank": 10
+      }
+    ],
+    "inspection_error": null
+  },
+  {
+    "id": "DS-25",
+    "rank": 25,
+    "repo": "grommet/grommet",
+    "title": "grommet/grommet",
+    "url": "https://github.com/grommet/grommet",
+    "stars": 8350,
+    "category": "组件库",
+    "commit": "7d3e2c990fdb24eaaa0b6400e55bde8591a2d343",
+    "version": "7d3e2c990fdb24eaaa0b6400e55bde8591a2d343",
+    "sourceurl": "https://github.com/grommet/grommet/blob/7d3e2c990fdb24eaaa0b6400e55bde8591a2d343/README.md",
+    "commit_date": "2026-12-11T20:39:03Z",
+    "source_readme_sha": "5e5a255f33b2ec1b5e36ed797b741ac9269f44a0",
+    "use": "借响应式布局与语义化分区，把桌面多列在手机降为单列阅读。",
+    "boundary": "组件库的响应式宣称不替代中文、长标题和真实尺寸测试。",
+    "license": "Apache-2.0",
+    "checked_date": "2026-12-13",
+    "evidence_level": "源码或文档可见",
+    "runtime_tested": false,
+    "discovered_by": [
+      {
+        "query": "topic:design-system archived:false fork:false",
+        "rank": 20
+      }
+    ],
+    "inspection_error": null
+  },
+  {
+    "id": "DS-26",
+    "rank": 26,
+    "repo": "system-ui/theme-ui",
+    "title": "system-ui/theme-ui",
+    "url": "https://github.com/system-ui/theme-ui",
+    "stars": 5411,
+    "category": "设计系统",
+    "commit": "bc87592449bdd43312b363753c077dcd8cb05b30",
+    "version": "bc87592449bdd43312b363753c077dcd8cb05b30",
+    "sourceurl": "https://github.com/system-ui/theme-ui/blob/bc87592449bdd43312b363753c077dcd8cb05b30/README.md",
+    "commit_date": "2026-03-05T20:29:44Z",
+    "source_readme_sha": "3ff119ffeef8ece1d7927901ef821312badeb247",
+    "use": "把样式token与组件用途分离，保证颜色与排版修改可集中维护。",
+    "boundary": "CSS-in-JS体系不是当前原生实现的必要依赖。",
+    "license": "MIT",
+    "checked_date": "2026-12-13",
+    "evidence_level": "源码或文档可见",
+    "runtime_tested": false,
+    "discovered_by": [
+      {
+        "query": "topic:design-system archived:false fork:false",
+        "rank": 33
+      }
+    ],
+    "inspection_error": null
+  },
+  {
+    "id": "DS-27",
+    "rank": 27,
+    "repo": "rebassjs/rebass",
+    "title": "rebassjs/rebass",
+    "url": "https://github.com/rebassjs/rebass",
+    "stars": 7896,
+    "category": "组件库",
+    "commit": "31726a00fc81371b5cde9eb35fd01cabc5a21a58",
+    "version": "31726a00fc81371b5cde9eb35fd01cabc5a21a58",
+    "sourceurl": "https://github.com/rebassjs/rebass/blob/31726a00fc81371b5cde9eb35fd01cabc5a21a58/README.md",
+    "commit_date": "2021-08-03T19:54:17Z",
+    "source_readme_sha": "9ade679e915a621e421d5f12174b4fe9bba90562",
+    "use": "借少量基础布局组件的约束，减少一次性装饰型模块。",
+    "boundary": "以历史模式作参考，维护与依赖兼容未实测，不建议盲装。",
+    "license": "MIT",
+    "checked_date": "2026-12-13",
+    "evidence_level": "源码或文档可见",
+    "runtime_tested": false,
+    "discovered_by": [
+      {
+        "query": "topic:design-system archived:false fork:false",
+        "rank": 22
+      }
+    ],
+    "inspection_error": null
+  },
+  {
+    "id": "DS-28",
+    "rank": 28,
+    "repo": "chakra-ui/panda",
+    "title": "chakra-ui/panda",
+    "url": "https://github.com/chakra-ui/panda",
+    "stars": 6273,
+    "category": "设计工程",
+    "commit": "2774400aad1713ffd961870b5b6f3a2377df9ecf",
+    "version": "2774400aad1713ffd961870b5b6f3a2377df9ecf",
+    "sourceurl": "https://github.com/chakra-ui/panda/blob/2774400aad1713ffd961870b5b6f3a2377df9ecf/README.md",
+    "commit_date": "2026-12-10T15:16:36Z",
+    "source_readme_sha": "885a60271d6c3c801dda9d5baefe326b29617bc4",
+    "use": "参考编译期token、recipe与变体组织，保留可审阅的样式边界。",
+    "boundary": "当前CSS规模小，构建系统可能增加维护成本；不因此重构技术栈。",
+    "license": "MIT",
+    "checked_date": "2026-12-13",
+    "evidence_level": "源码或文档可见",
+    "runtime_tested": false,
+    "discovered_by": [
+      {
+        "query": "topic:design-system archived:false fork:false",
+        "rank": 27
+      }
+    ],
+    "inspection_error": null
+  },
+  {
+    "id": "DS-29",
+    "rank": 29,
+    "repo": "microsoft/fast",
+    "title": "microsoft/fast",
+    "url": "https://github.com/microsoft/fast",
+    "stars": 9698,
+    "category": "设计工程",
+    "commit": "1480c003f55a8035d4f06c6e47252b7ca3318107",
+    "version": "1480c003f55a8035d4f06c6e47252b7ca3318107",
+    "sourceurl": "https://github.com/microsoft/fast/blob/1480c003f55a8035d4f06c6e47252b7ca3318107/README.md",
+    "commit_date": "2026-12-13T04:50:40Z",
+    "source_readme_sha": "9e99889ae9bd9bf223eac2e81cf5e815ed564a6a",
+    "use": "借Web Components和设计token的分离方式，未来模块化时保留平台语义。",
+    "boundary": "自定义元素/SSR/辅助技术组合需验证；不机械取代原生控件。",
+    "license": "NOASSERTION",
+    "checked_date": "2026-12-13",
+    "evidence_level": "源码或文档可见",
+    "runtime_tested": false,
+    "discovered_by": [
+      {
+        "query": "topic:component-library archived:false fork:false",
+        "rank": 13
+      }
+    ],
+    "inspection_error": null
+  },
+  {
+    "id": "DS-30",
+    "rank": 30,
+    "repo": "material-components/material-web",
+    "title": "material-components/material-web",
+    "url": "https://github.com/material-components/material-web",
+    "stars": 11537,
+    "category": "设计系统",
+    "commit": "cb209f390b93fbcdcf00935d061255b6796ad1a7",
+    "version": "cb209f390b93fbcdcf00935d061255b6796ad1a7",
+    "sourceurl": "https://github.com/material-components/material-web/blob/cb209f390b93fbcdcf00935d061255b6796ad1a7/README.md",
+    "commit_date": "2026-12-11T21:17:58Z",
+    "source_readme_sha": "ae849e78acf2228e9a575ade2a06a3910f6e802c",
+    "use": "研究焦点、触控目标与组件状态的标准化记录方法。",
+    "boundary": "Material样式不等于Apple风格；维护状态和采用建议以当前原文为准。",
+    "license": "Apache-2.0",
+    "checked_date": "2026-12-13",
+    "evidence_level": "源码或文档可见",
+    "runtime_tested": false,
+    "discovered_by": [
+      {
+        "query": "topic:design-system archived:false fork:false",
+        "rank": 14
+      }
+    ],
+    "inspection_error": null
+  },
+  {
+    "id": "DS-31",
+    "rank": 31,
+    "repo": "element-plus/element-plus",
+    "title": "element-plus/element-plus",
+    "url": "https://github.com/element-plus/element-plus",
+    "stars": 27906,
+    "category": "组件库",
+    "commit": "d9eb29fc7efc91dcbb1be22923c18fe41c19797a",
+    "version": "d9eb29fc7efc91dcbb1be22923c18fe41c19797a",
+    "sourceurl": "https://github.com/element-plus/element-plus/blob/d9eb29fc7efc91dcbb1be22923c18fe41c19797a/README.md",
+    "commit_date": "2026-12-12T12:09:00Z",
+    "source_readme_sha": "5477a44f89ccfb071a0b992abe1a8a88044714bd",
+    "use": "对照中文表单、表格、分页与空态，检查中文本地化和长文宽度。",
+    "boundary": "Vue依赖对当前原生站无直接必要；不为了组件数量而引入。",
+    "license": "MIT",
+    "checked_date": "2026-12-13",
+    "evidence_level": "源码或文档可见",
+    "runtime_tested": false,
+    "discovered_by": [
+      {
+        "query": "topic:component-library archived:false fork:false",
+        "rank": 5
+      }
+    ],
+    "inspection_error": null
+  },
+  {
+    "id": "DS-32",
+    "rank": 32,
+    "repo": "tusen-ai/naive-ui",
+    "title": "tusen-ai/naive-ui",
+    "url": "https://github.com/tusen-ai/naive-ui",
+    "stars": 18645,
+    "category": "组件库",
+    "commit": "ce8dc4d8b8b394fbbc7d9f00c2a02c77d8124ecc",
+    "version": "ce8dc4d8b8b394fbbc7d9f00c2a02c77d8124ecc",
+    "sourceurl": "https://github.com/tusen-ai/naive-ui/blob/ce8dc4d8b8b394fbbc7d9f00c2a02c77d8124ecc/README.md",
+    "commit_date": "2026-11-14T09:47:30Z",
+    "source_readme_sha": "d47a32be489987f982ff1f48e3e2e9748527c1f3",
+    "use": "借筛选、数据展示、消息反馈和主题可配置的模块边界。",
+    "boundary": "Vue响应式运行时与本站不一致，参考状态而非直接拼装。",
+    "license": "MIT",
+    "checked_date": "2026-12-13",
+    "evidence_level": "源码或文档可见",
+    "runtime_tested": false,
+    "discovered_by": [
+      {
+        "query": "topic:component-library archived:false fork:false",
+        "rank": 7
+      }
+    ],
+    "inspection_error": null
+  },
+  {
+    "id": "DS-33",
+    "rank": 33,
+    "repo": "DouyinFE/semi-design",
+    "title": "DouyinFE/semi-design",
+    "url": "https://github.com/DouyinFE/semi-design",
+    "stars": 10714,
+    "category": "设计系统",
+    "commit": "7db305200a2b0fd2b20f0559819f2fa55631e2ba",
+    "version": "7db305200a2b0fd2b20f0559819f2fa55631e2ba",
+    "sourceurl": "https://github.com/DouyinFE/semi-design/blob/7db305200a2b0fd2b20f0559819f2fa55631e2ba/README.md",
+    "commit_date": "2026-11-24T03:56:09Z",
+    "source_readme_sha": "ede571a3a7474e28a9654abb62e7c9321f42ed7d",
+    "use": "借设计token、组件/设计稿一致性和设计到代码的状态映射。",
+    "boundary": "NOASSERTION等许可检测需看实际LICENSE；不复制字节品牌与素材。",
+    "license": "NOASSERTION",
+    "checked_date": "2026-12-13",
+    "evidence_level": "源码或文档可见",
+    "runtime_tested": false,
+    "discovered_by": [
+      {
+        "query": "topic:design-system archived:false fork:false",
+        "rank": 15
+      }
+    ],
+    "inspection_error": null
+  },
+  {
+    "id": "DS-34",
+    "rank": 34,
+    "repo": "arco-design/arco-design",
+    "title": "arco-design/arco-design",
+    "url": "https://github.com/arco-design/arco-design",
+    "stars": 5789,
+    "category": "设计系统",
+    "commit": "ad263bd20b441e09a13e8221a45c29d86a194d75",
+    "version": "ad263bd20b441e09a13e8221a45c29d86a194d75",
+    "sourceurl": "https://github.com/arco-design/arco-design/blob/ad263bd20b441e09a13e8221a45c29d86a194d75/README.md",
+    "commit_date": "2026-11-26T09:47:18Z",
+    "source_readme_sha": "56ac853a01246a77100e321e8c55bdc8cd0f45b7",
+    "use": "研究中文B端场景的搜索、筛选、表格和设计token说明。",
+    "boundary": "密集B端表单与资料阅读不同，需保留内容优先而非控件优先。",
+    "license": "MIT",
+    "checked_date": "2026-12-13",
+    "evidence_level": "源码或文档可见",
+    "runtime_tested": false,
+    "discovered_by": [
+      {
+        "query": "topic:design-system archived:false fork:false",
+        "rank": 31
+      },
+      {
+        "query": "topic:component-library archived:false fork:false",
+        "rank": 22
+      }
+    ],
+    "inspection_error": null
+  },
+  {
+    "id": "DS-35",
+    "rank": 35,
+    "repo": "themesberg/flowbite",
+    "title": "themesberg/flowbite",
+    "url": "https://github.com/themesberg/flowbite",
+    "stars": 9415,
+    "category": "组件库",
+    "commit": "86ac513fc4a7d11926692f13cad82dc68d4b90b9",
+    "version": "86ac513fc4a7d11926692f13cad82dc68d4b90b9",
+    "sourceurl": "https://github.com/themesberg/flowbite/blob/86ac513fc4a7d11926692f13cad82dc68d4b90b9/README.md",
+    "commit_date": "2026-12-05T13:09:43Z",
+    "source_readme_sha": "40aadd2d7f99c3b8dc40f12a8e3e2d3d90273267",
+    "use": "对照静态页面中的导航、下拉、分页和提示结构，保证真实可操作。",
+    "boundary": "大量现成视觉组件容易产生模板感，不能整套套皮。",
+    "license": "MIT",
+    "checked_date": "2026-12-13",
+    "evidence_level": "源码或文档可见",
+    "runtime_tested": false,
+    "discovered_by": [
+      {
+        "query": "topic:design-system archived:false fork:false",
+        "rank": 18
+      }
+    ],
+    "inspection_error": null
+  },
+  {
+    "id": "DS-36",
+    "rank": 36,
+    "repo": "saadeghi/daisyui",
+    "title": "saadeghi/daisyui",
+    "url": "https://github.com/saadeghi/daisyui",
+    "stars": 43192,
+    "category": "组件库",
+    "commit": "6b542047b900ec4c5a864c8397afc7486883b8be",
+    "version": "6b542047b900ec4c5a864c8397afc7486883b8be",
+    "sourceurl": "https://github.com/saadeghi/daisyui/blob/6b542047b900ec4c5a864c8397afc7486883b8be/README.md",
+    "commit_date": "2026-12-10T20:21:53Z",
+    "source_readme_sha": "cad466e72e9b47ab39d75f34ac0c130a4d44fdc4",
+    "use": "把常见控件状态收敛成少量CSS类，减少局部样式漂移。",
+    "boundary": "预设主题不自动满足内容与品牌；本站不整体换Tailwind体系。",
+    "license": "MIT",
+    "checked_date": "2026-12-13",
+    "evidence_level": "源码或文档可见",
+    "runtime_tested": false,
+    "discovered_by": [
+      {
+        "query": "topic:design-system archived:false fork:false",
+        "rank": 5
+      },
+      {
+        "query": "topic:component-library archived:false fork:false",
+        "rank": 2
+      }
+    ],
+    "inspection_error": null
+  },
+  {
+    "id": "DS-37",
+    "rank": 37,
+    "repo": "markmead/hyperui",
+    "title": "markmead/hyperui",
+    "url": "https://github.com/markmead/hyperui",
+    "stars": 12294,
+    "category": "组件库",
+    "commit": "01d8d6d95a86c2a854d1cec2818bdfd5890b2380",
+    "version": "01d8d6d95a86c2a854d1cec2818bdfd5890b2380",
+    "sourceurl": "https://github.com/markmead/hyperui/blob/01d8d6d95a86c2a854d1cec2818bdfd5890b2380/README.md",
+    "commit_date": "2026-12-01T19:13:28Z",
+    "source_readme_sha": "52425b82808ae7864dd0dc4b4d1956a2a0dad26f",
+    "use": "以独立HTML组件观察间距、布局与触控命中区域。",
+    "boundary": "营销页组件不适合证据数据台，不直接复制整页构图。",
+    "license": "MIT",
+    "checked_date": "2026-12-13",
+    "evidence_level": "源码或文档可见",
+    "runtime_tested": false,
+    "discovered_by": [
+      {
+        "query": "topic:design-system archived:false fork:false",
+        "rank": 11
+      },
+      {
+        "query": "topic:accessibility archived:false fork:false",
+        "rank": 11
+      }
+    ],
+    "inspection_error": null
+  },
+  {
+    "id": "DS-38",
+    "rank": 38,
+    "repo": "unovue/reka-ui",
+    "title": "unovue/reka-ui",
+    "url": "https://github.com/unovue/reka-ui",
+    "stars": 7005,
+    "category": "交互原语",
+    "commit": "cd80fa2cce08164deaabf4779f9be163dce2397f",
+    "version": "cd80fa2cce08164deaabf4779f9be163dce2397f",
+    "sourceurl": "https://github.com/unovue/reka-ui/blob/cd80fa2cce08164deaabf4779f9be163dce2397f/README.md",
+    "commit_date": "2026-12-07T06:24:43Z",
+    "source_readme_sha": "1f62b831b68fe1413559d4e7ab5047cafcde60aa",
+    "use": "参考Vue下无样式原语的焦点和组合行为，验证机制与框架无关。",
+    "boundary": "与本站原生实现框架不同；只取可观察验收合同。",
+    "license": "MIT",
+    "checked_date": "2026-12-13",
+    "evidence_level": "源码或文档可见",
+    "runtime_tested": false,
+    "discovered_by": [
+      {
+        "query": "topic:design-system archived:false fork:false",
+        "rank": 24
+      },
+      {
+        "query": "topic:component-library archived:false fork:false",
+        "rank": 19
+      },
+      {
+        "query": "topic:accessibility archived:false fork:false",
+        "rank": 25
+      }
+    ],
+    "inspection_error": null
+  },
+  {
+    "id": "DS-39",
+    "rank": 39,
+    "repo": "unovue/shadcn-vue",
+    "title": "unovue/shadcn-vue",
+    "url": "https://github.com/unovue/shadcn-vue",
+    "stars": 10901,
+    "category": "组件库",
+    "commit": "834601f3d2dc8ac892d6a6966e00f1711051c706",
+    "version": "834601f3d2dc8ac892d6a6966e00f1711051c706",
+    "sourceurl": "https://github.com/unovue/shadcn-vue/blob/834601f3d2dc8ac892d6a6966e00f1711051c706/README.md",
+    "commit_date": "2026-12-11T03:19:17Z",
+    "source_readme_sha": "bb69eccebd900127cb96346364d1e4ef809a4ab1",
+    "use": "借组件源码可读与可维护的采用方式；记录改动，不只截图抄外观。",
+    "boundary": "生成/复制组件仍由维护者负责更新，不等于免维护。",
+    "license": "MIT",
+    "checked_date": "2026-12-13",
+    "evidence_level": "源码或文档可见",
+    "runtime_tested": false,
+    "discovered_by": [
+      {
+        "query": "topic:component-library archived:false fork:false",
+        "rank": 11
+      }
+    ],
+    "inspection_error": null
+  },
+  {
+    "id": "DS-40",
+    "rank": 40,
+    "repo": "huntabyte/bits-ui",
+    "title": "huntabyte/bits-ui",
+    "url": "https://github.com/huntabyte/bits-ui",
+    "stars": 3709,
+    "category": "交互原语",
+    "commit": "da8074e20189f0aa49a03f3541fe013fc0979682",
+    "version": "da8074e20189f0aa49a03f3541fe013fc0979682",
+    "sourceurl": "https://github.com/huntabyte/bits-ui/blob/da8074e20189f0aa49a03f3541fe013fc0979682/README.md",
+    "commit_date": "2026-12-12T16:04:29Z",
+    "source_readme_sha": "a91860837eb898b0f776ad9f23c2b405fa46e489",
+    "use": "研究无样式原语的组合契约，关注键盘、焦点和状态关联。",
+    "boundary": "Svelte方案不直接安装到静态站，避免多框架混用。",
+    "license": "MIT",
+    "checked_date": "2026-12-13",
+    "evidence_level": "源码或文档可见",
+    "runtime_tested": false,
+    "discovered_by": [
+      {
+        "query": "topic:component-library archived:false fork:false",
+        "rank": 34
+      }
+    ],
+    "inspection_error": null
+  },
+  {
+    "id": "DS-41",
+    "rank": 41,
+    "repo": "skeletonlabs/skeleton",
+    "title": "skeletonlabs/skeleton",
+    "url": "https://github.com/skeletonlabs/skeleton",
+    "stars": 6100,
+    "category": "设计系统",
+    "commit": "61e36f2a9d05f948fd8a1b3b708d7734d5440336",
+    "version": "61e36f2a9d05f948fd8a1b3b708d7734d5440336",
+    "sourceurl": "https://github.com/skeletonlabs/skeleton/blob/61e36f2a9d05f948fd8a1b3b708d7734d5440336/README.md",
+    "commit_date": "2026-12-09T10:46:35Z",
+    "source_readme_sha": "e66ea50f1c7601259b28ae17dc32520e4481fcae",
+    "use": "借主题、排版和自适应规则，减少不同页型各用一套视觉语言。",
+    "boundary": "Svelte/Tailwind依赖和主题皮肤不自动提升判断价值。",
+    "license": "MIT",
+    "checked_date": "2026-12-13",
+    "evidence_level": "源码或文档可见",
+    "runtime_tested": false,
+    "discovered_by": [
+      {
+        "query": "topic:design-system archived:false fork:false",
+        "rank": 29
+      },
+      {
+        "query": "topic:accessibility archived:false fork:false",
+        "rank": 27
+      }
+    ],
+    "inspection_error": null
+  },
+  {
+    "id": "DS-42",
+    "rank": 42,
+    "repo": "bootstrap-vue/bootstrap-vue",
+    "title": "bootstrap-vue/bootstrap-vue",
+    "url": "https://github.com/bootstrap-vue/bootstrap-vue",
+    "stars": 14398,
+    "category": "组件库",
+    "commit": "9a246f45fc813f161df291fc7d6197febf8afaf4",
+    "version": "9a246f45fc813f161df291fc7d6197febf8afaf4",
+    "sourceurl": "https://github.com/bootstrap-vue/bootstrap-vue/blob/9a246f45fc813f161df291fc7d6197febf8afaf4/README.md",
+    "commit_date": "2025-11-13T12:52:41Z",
+    "source_readme_sha": "619a5069060d1ec5862c1dbac9670b26c68e439a",
+    "use": "作为迁移反例检查表格、表单与文档入口如何长期维护。",
+    "boundary": "历史Vue兼容和项目维护风险较高；仅文档对照，不建议新站直接采用。",
+    "license": "MIT",
+    "checked_date": "2026-12-13",
+    "evidence_level": "源码或文档可见",
+    "runtime_tested": false,
+    "discovered_by": [
+      {
+        "query": "topic:component-library archived:false fork:false",
+        "rank": 8
+      },
+      {
+        "query": "topic:accessibility archived:false fork:false",
+        "rank": 9
+      }
+    ],
+    "inspection_error": null
+  },
+  {
+    "id": "DS-43",
+    "rank": 43,
+    "repo": "Semantic-Org/Semantic-UI-React",
+    "title": "Semantic-Org/Semantic-UI-React",
+    "url": "https://github.com/Semantic-Org/Semantic-UI-React",
+    "stars": 13187,
+    "category": "组件库",
+    "commit": "e0a42b5480eda8cb7346f7b4cf32ac1b852791d9",
+    "version": "e0a42b5480eda8cb7346f7b4cf32ac1b852791d9",
+    "sourceurl": "https://github.com/Semantic-Org/Semantic-UI-React/blob/e0a42b5480eda8cb7346f7b4cf32ac1b852791d9/README.md",
+    "commit_date": "2024-11-22T09:09:59Z",
+    "source_readme_sha": "1f3d44e72f574829588a4191af69e6589f75bf35",
+    "use": "借语义命名与控件状态组织，明确按钮真实执行动作。",
+    "boundary": "历史设计语言与依赖维护需核对；不为熟悉感迁移旧技术。",
+    "license": "MIT",
+    "checked_date": "2026-12-13",
+    "evidence_level": "源码或文档可见",
+    "runtime_tested": false,
+    "discovered_by": [
+      {
+        "query": "topic:component-library archived:false fork:false",
+        "rank": 9
+      }
+    ],
+    "inspection_error": null
+  },
+  {
+    "id": "DS-44",
+    "rank": 44,
+    "repo": "MudBlazor/MudBlazor",
+    "title": "MudBlazor/MudBlazor",
+    "url": "https://github.com/MudBlazor/MudBlazor",
+    "stars": 10686,
+    "category": "组件库",
+    "commit": "291f8ae7e6f8b9de2a3ad034dd614193aae29d7e",
+    "version": "291f8ae7e6f8b9de2a3ad034dd614193aae29d7e",
+    "sourceurl": "https://github.com/MudBlazor/MudBlazor/blob/291f8ae7e6f8b9de2a3ad034dd614193aae29d7e/README.md",
+    "commit_date": "2026-12-13T02:21:19Z",
+    "source_readme_sha": "a00bcd5b86a2c971dc5f50590175ec965c47b93c",
+    "use": "比较另一技术栈的表单状态、错误反馈和可访问说明。",
+    "boundary": "Blazor/C#与本站架构不同；仅作机制边界对照，不直接复用。",
+    "license": "MIT",
+    "checked_date": "2026-12-13",
+    "evidence_level": "源码或文档可见",
+    "runtime_tested": false,
+    "discovered_by": [
+      {
+        "query": "topic:component-library archived:false fork:false",
+        "rank": 12
+      }
+    ],
+    "inspection_error": null
+  },
+  {
+    "id": "DS-45",
+    "rank": 45,
+    "repo": "formkit/auto-animate",
+    "title": "formkit/auto-animate",
+    "url": "https://github.com/formkit/auto-animate",
+    "stars": 14013,
+    "category": "动效",
+    "commit": "cdaef5660220f562770f84fec6733a13b97438e8",
+    "version": "cdaef5660220f562770f84fec6733a13b97438e8",
+    "sourceurl": "https://github.com/formkit/auto-animate/blob/cdaef5660220f562770f84fec6733a13b97438e8/README.md",
+    "commit_date": "2026-11-24T06:07:22Z",
+    "source_readme_sha": "b92e17e0ad086588b4fa461ec8149fe7593cdaed",
+    "use": "列表增删排序时保持空间连续性，让用户看懂刚发生的变化。",
+    "boundary": "结果多、频繁搜索或减少动态时应关闭；不逐卡片自动入场。",
+    "license": "MIT",
+    "checked_date": "2026-12-13",
+    "evidence_level": "源码或文档可见",
+    "runtime_tested": false,
+    "discovered_by": [
+      {
+        "query": "topic:animation language:TypeScript archived:false fork:false",
+        "rank": 7
+      }
+    ],
+    "inspection_error": null
+  },
+  {
+    "id": "DS-46",
+    "rank": 46,
+    "repo": "barvian/number-flow",
+    "title": "barvian/number-flow",
+    "url": "https://github.com/barvian/number-flow",
+    "stars": 7886,
+    "category": "动效",
+    "commit": "c5906cf35c86583e756a6b91e043291c10b416e0",
+    "version": "c5906cf35c86583e756a6b91e043291c10b416e0",
+    "sourceurl": "https://github.com/barvian/number-flow/blob/c5906cf35c86583e756a6b91e043291c10b416e0/README.md",
+    "commit_date": "2026-09-20T13:51:55Z",
+    "source_readme_sha": "1b279856bb7deefb904bd2ca321970b2f0727450",
+    "use": "仅在任务进度或数量变化有意义时平滑数字状态，提供最终静态值。",
+    "boundary": "动画可能误导真实进度；研究记录数不需要表演式滚动。",
+    "license": "MIT",
+    "checked_date": "2026-12-13",
+    "evidence_level": "源码或文档可见",
+    "runtime_tested": false,
+    "discovered_by": [
+      {
+        "query": "topic:animation language:TypeScript archived:false fork:false",
+        "rank": 13
+      }
+    ],
+    "inspection_error": null
+  },
+  {
+    "id": "DS-47",
+    "rank": 47,
+    "repo": "tweenjs/tween.js",
+    "title": "tweenjs/tween.js",
+    "url": "https://github.com/tweenjs/tween.js",
+    "stars": 10181,
+    "category": "动效",
+    "commit": "09f2a635d7021d4f0c6be50a182ebc5be79ee2ba",
+    "version": "09f2a635d7021d4f0c6be50a182ebc5be79ee2ba",
+    "sourceurl": "https://github.com/tweenjs/tween.js/blob/09f2a635d7021d4f0c6be50a182ebc5be79ee2ba/README.md",
+    "commit_date": "2026-11-17T18:51:33Z",
+    "source_readme_sha": "030e17838009b779ce44f3e97c6ab1cfae780e55",
+    "use": "显式记录开始、更新、完成与取消，避免超时后旧动效还覆盖新状态。",
+    "boundary": "插值库不等于无障碍或业务状态机，少量交互可用CSS。",
+    "license": "NOASSERTION",
+    "checked_date": "2026-12-13",
+    "evidence_level": "源码或文档可见",
+    "runtime_tested": false,
+    "discovered_by": [
+      {
+        "query": "topic:animation language:TypeScript archived:false fork:false",
+        "rank": 12
+      }
+    ],
+    "inspection_error": null
+  },
+  {
+    "id": "DS-48",
+    "rank": 48,
+    "repo": "ibelick/motion-primitives",
+    "title": "ibelick/motion-primitives",
+    "url": "https://github.com/ibelick/motion-primitives",
+    "stars": 7194,
+    "category": "动效",
+    "commit": "120f64f6ca60348e251f929e9c81f11ccbe45eda",
+    "version": "120f64f6ca60348e251f929e9c81f11ccbe45eda",
+    "sourceurl": "https://github.com/ibelick/motion-primitives/blob/120f64f6ca60348e251f929e9c81f11ccbe45eda/README.md",
+    "commit_date": "2026-09-28T13:32:06Z",
+    "source_readme_sha": "cbbeeee210f70418daf10ae495452b33ae08c044",
+    "use": "把动效做成可复用小机制，优先反馈展开、确认和状态切换。",
+    "boundary": "视觉demo可能很强但不适合长清单；不复制文字扭动和持续炫技。",
+    "license": "MIT",
+    "checked_date": "2026-12-13",
+    "evidence_level": "源码或文档可见",
+    "runtime_tested": false,
+    "discovered_by": [
+      {
+        "query": "topic:animation language:TypeScript archived:false fork:false",
+        "rank": 14
+      }
+    ],
+    "inspection_error": null
+  },
+  {
+    "id": "DS-49",
+    "rank": 49,
+    "repo": "barbajs/barba",
+    "title": "barbajs/barba",
+    "url": "https://github.com/barbajs/barba",
+    "stars": 13021,
+    "category": "动效",
+    "commit": "a7c99a5557be92b7844f9eeee94b292f282bf9a7",
+    "version": "a7c99a5557be92b7844f9eeee94b292f282bf9a7",
+    "sourceurl": "https://github.com/barbajs/barba/blob/a7c99a5557be92b7844f9eeee94b292f282bf9a7/README.md",
+    "commit_date": "2024-08-12T11:17:12Z",
+    "source_readme_sha": "f4f292384eee310ff737e7a0712f9ae862adc9b7",
+    "use": "研究页面切换的生命周期、清理与返回行为，防止事件重复绑定。",
+    "boundary": "静态单页无需为转场引入路由框架；不能延迟任务到达。",
+    "license": "MIT",
+    "checked_date": "2026-12-13",
+    "evidence_level": "源码或文档可见",
+    "runtime_tested": false,
+    "discovered_by": [
+      {
+        "query": "topic:animation language:TypeScript archived:false fork:false",
+        "rank": 9
+      }
+    ],
+    "inspection_error": null
+  },
+  {
+    "id": "DS-50",
+    "rank": 50,
+    "repo": "swup/swup",
+    "title": "swup/swup",
+    "url": "https://github.com/swup/swup",
+    "stars": 5268,
+    "category": "动效",
+    "commit": "7b1d4c597b41c5944d341b60b472fcea5c1de643",
+    "version": "7b1d4c597b41c5944d341b60b472fcea5c1de643",
+    "sourceurl": "https://github.com/swup/swup/blob/7b1d4c597b41c5944d341b60b472fcea5c1de643/README.md",
+    "commit_date": "2026-11-03T19:38:03Z",
+    "source_readme_sha": "c71fa6d53e425cb0b7c583d99f09bff4f137e9c1",
+    "use": "把内容替换、加载失败和历史导航纳入转场契约，保留可恢复路径。",
+    "boundary": "站点当前无需页面转场引擎，若无业务收益就不引入。",
+    "license": "MIT",
+    "checked_date": "2026-12-13",
+    "evidence_level": "源码或文档可见",
+    "runtime_tested": false,
+    "discovered_by": [
+      {
+        "query": "topic:animation language:TypeScript archived:false fork:false",
+        "rank": 18
+      }
+    ],
+    "inspection_error": null
+  }
+]

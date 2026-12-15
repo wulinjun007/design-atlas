@@ -4,6 +4,16 @@
   "renderedEvidence": [
     {
       "viewport": "1440x900",
+      "artifact": "mechanism-desktop.png",
+      "observation": "Nesterov 实拍图与两个编号、内容映射和来源链接并排显示；另外两组拆图在整页桌面截图中可见。"
+    },
+    {
+      "viewport": "390x844",
+      "artifact": "mechanism-mobile.png",
+      "observation": "Nesterov 拆图区在手机上先展示原图及编号，再依次展示解释、路径和来源；文字没有被图片遮住。"
+    },
+    {
+      "viewport": "1440x900",
       "artifact": "desktop-1440.png",
       "observation": "桌面三列案例、双列仓库；14 张案例图与 4 张仓库官网图在浏览器中解码成功，无横向溢出或脚本错误。"
     },
@@ -30,11 +40,11 @@
   ],
   "accessibility": {
     "status": "pass",
-    "evidence": "QA 脚本确认图片有 alt；键盘 Enter 可切换筛选且 aria-pressed 更新；Escape 可关闭原生 dialog；模拟 reduced-motion 时媒体查询生效。此记录不宣称整站 WCAG 认证。"
+    "evidence": "QA 脚本确认图片有 alt；键盘 Enter 可切换筛选且 aria-pressed 更新；原生 dialog 打开后焦点进入、Tab 保持在内部、Escape 关闭后焦点返回触发器；模拟 reduced-motion 时入场动效时长几乎为零。此记录不宣称整站 WCAG 认证。"
   },
   "responsive": {
     "status": "pass",
-    "evidence": "Playwright Chromium 在 1440、1280、390、360、320 CSS px 五个宽度实际渲染并保存整页截图；44 项检查通过，每个视口 document 滚动宽度未超出客户区。"
+    "evidence": "Playwright Chromium 在 1440、1280、390、360、320 CSS px 五个宽度实际渲染并保存整页截图；53 项检查通过，每个视口 document 滚动宽度未超出客户区。另在 720 CSS px 截图复核了约 200% 放大时的折行。"
   },
   "contentStates": {
     "loading": {

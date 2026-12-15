@@ -1,0 +1,17 @@
+{
+  "engine": "pydantic",
+  "scenario": "normal",
+  "sample": "HMI-SYN-001",
+  "synthetic": true,
+  "local_model": "qwen3:4b",
+  "remote_model": "未调用：凭证未配置",
+  "human_edits": "none；return场景为脚本注入的审阅退回，不是真实读者",
+  "input_sha256": "4fd662e02ad810b60f8e8ee0b1875ecf0f43af99f2f6440e327cac4c872c16da",
+  "scope": "局部机制试跑；不证明业务价值或端到端生产可靠性",
+  "adapter_revision": "v2: 原生schema约束来源ID；4096上下文；顺序运行；no_think",
+  "runner_sha256": "ff9ac2c543a6524bdacccb60fb5bc8aabba0bb50c9f15a77b1a21eaddef93b3b",
+  "status": "实测受限",
+  "error": "ModelTimeoutError: Request timed out.",
+  "elapsed_s": 182.179,
+  "calls": []
+}

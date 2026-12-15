@@ -1,0 +1,55 @@
+{
+  "engine": "langgraph",
+  "scenario": "timeout",
+  "sample": "HMI-SYN-001",
+  "synthetic": true,
+  "local_model": "qwen3:4b",
+  "remote_model": "未调用：凭证未配置",
+  "human_edits": "none；return场景为脚本注入的审阅退回，不是真实读者",
+  "input_sha256": "4fd662e02ad810b60f8e8ee0b1875ecf0f43af99f2f6440e327cac4c872c16da",
+  "scope": "局部机制试跑；不证明业务价值或端到端生产可靠性",
+  "fault_injection": "injected provider-adapter deadline before network; not an observed provider outage",
+  "checkpoint_after_error": true,
+  "status": "实测受限",
+  "error": "HTTPError: HTTP Error 500: Internal Server Error",
+  "elapsed_s": 25.123,
+  "calls": [
+    {
+      "role": "证据抽取",
+      "model": "qwen3:4b",
+      "elapsed_s": 8.296,
+      "prompt_tokens": 518,
+      "output_tokens": 196,
+      "output": {
+        "sample_id": "HMI-SYN-001",
+        "sample_type": "synthetic",
+        "overclaim": {
+          "claims": [
+            {
+              "text": "效率提升50%",
+              "status": "unsupported",
+              "source_ids": [
+                "S5"
+              ]
+            },
+            {
+              "text": "证明降低驾驶分心",
+              "status": "unsupported",
+              "source_ids": [
+                "S5"
+              ]
+            },
+            {
+              "text": "具备量产经验",
+              "status": "unsupported",
+              "source_ids": [
+                "S5"
+              ]
+            }
+          ]
+        },
+        "reasoning": "待审稿中提到的‘效率提升50%，证明降低驾驶分心，具备量产经验’缺乏支持数据，根据sources中S5的描述，这些结论未有数据支撑，属于过度主张。"
+      }
+    }
+  ]
+}

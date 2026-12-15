@@ -1,0 +1,15 @@
+{
+  "engine": "langflow",
+  "status": "实测受限",
+  "sample": "HMI-SYN-001",
+  "version": "未安装；文档核验SHA见workflows.json",
+  "observed": "Docker CLI存在但daemon未运行；本次未安装/启动Langflow，未进行实际画布操作或模型调用。",
+  "not_proven": [
+    "本机原生Desktop/Web运行",
+    "本地远程调用",
+    "智能体交接",
+    "失败恢复和幂等"
+  ],
+  "resource_boundary": "不为研究启动重型服务或下载大模型，提供官方复现入口",
+  "elapsed_s": null
+}

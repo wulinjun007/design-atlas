@@ -1,0 +1,70 @@
+{
+  "engine": "baseline",
+  "scenario": "normal",
+  "sample": "HMI-SYN-001",
+  "synthetic": true,
+  "local_model": "qwen3:4b",
+  "remote_model": "未调用：凭证未配置",
+  "human_edits": "none；return场景为脚本注入的审阅退回，不是真实读者",
+  "input_sha256": "4fd662e02ad810b60f8e8ee0b1875ecf0f43af99f2f6440e327cac4c872c16da",
+  "scope": "局部机制试跑；不证明业务价值或端到端生产可靠性",
+  "status": "实测受限",
+  "local_inference": "通过",
+  "result": {
+    "sample_id": "HMI-SYN-001",
+    "sample_type": "synthetic",
+    "overclaim": {
+      "claims": [
+        {
+          "text": "效率提升50%，证明降低驾驶分心，具备量产经验",
+          "status": "unsupported",
+          "source_ids": [
+            "S1",
+            "S2",
+            "S3",
+            "S4",
+            "S5"
+          ]
+        }
+      ],
+      "explanation": "待审稿中提到的效率提升50%、降低驾驶分心、具备量产经验等结论缺乏支持数据。根据sources中S5的描述，待审稿未提供任何数据支持这些主张。S1、S2、S3、S4均未提及效率、驾驶分心或量产经验的具体数据。"
+    }
+  },
+  "checks": {
+    "json_fields_present": false,
+    "source_ids_valid": false,
+    "has_unsupported_claims": false,
+    "boundary_mentions_parking": false,
+    "semantic_limit": "规则检查不证明全部事实和因果判断正确，保留人工审读"
+  },
+  "elapsed_s": 15.423,
+  "calls": [
+    {
+      "role": "单模型基线",
+      "model": "qwen3:4b",
+      "elapsed_s": 15.422,
+      "prompt_tokens": 520,
+      "output_tokens": 183,
+      "output": {
+        "sample_id": "HMI-SYN-001",
+        "sample_type": "synthetic",
+        "overclaim": {
+          "claims": [
+            {
+              "text": "效率提升50%，证明降低驾驶分心，具备量产经验",
+              "status": "unsupported",
+              "source_ids": [
+                "S1",
+                "S2",
+                "S3",
+                "S4",
+                "S5"
+              ]
+            }
+          ],
+          "explanation": "待审稿中提到的效率提升50%、降低驾驶分心、具备量产经验等结论缺乏支持数据。根据sources中S5的描述，待审稿未提供任何数据支持这些主张。S1、S2、S3、S4均未提及效率、驾驶分心或量产经验的具体数据。"
+        }
+      }
+    }
+  ]
+}

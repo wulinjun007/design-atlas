@@ -1,0 +1,38 @@
+{
+  "date": "2026-12-13",
+  "sample": "HMI-SYN-001",
+  "source_ids": "S1-S5，来源ID指主张出处，不自动等于证明该主张正确",
+  "model": "qwen3:4b",
+  "remote": "未配置凭证，未验证",
+  "comparison_limit": "同一合成样本，但v1/v2修改schema、提示与上下文；单次冷暖启动不同，不能把时长差归因框架或推断业务收益。",
+  "entries": [
+    {
+      "title": "单模型基线",
+      "status": "实测受限 · 格式未通过",
+      "elapsed_s": 15.423,
+      "finding": "识别了三项过度主张，但没有返回约定顶层字段；语义识别与可交接格式分开。",
+      "evidence": "trials/results/baseline-normal/trial.json"
+    },
+    {
+      "title": "LangGraph",
+      "status": "本地编排通过 · 远程未验证",
+      "elapsed_s": 41.961,
+      "finding": "v2故障注入后保留抽取，恢复至人工检查点并导出；已完成状态再次恢复，模型重复调用0，最终写入1次。退回修订另跑12.034秒。",
+      "evidence": "trials/results/langgraph-timeout-v2/trial.json"
+    },
+    {
+      "title": "Langflow",
+      "status": "实测受限 · 服务未运行",
+      "elapsed_s": null,
+      "finding": "未安装/启动画布；启动入口与样题配置可复现，不能标集成成功。",
+      "evidence": "trials/results/langflow-limited/trial.json"
+    },
+    {
+      "title": "PydanticAI",
+      "status": "实测受限 · 引用仍需校验",
+      "elapsed_s": 123.132,
+      "finding": "v1类型化JSON通过但来源为空；v2增加约束后182.179秒超时。空来源也暴露初版契约未区分出处与支持，不能只归因模型。",
+      "evidence": "trials/results/pydantic-normal/trial.json"
+    }
+  ]
+}
