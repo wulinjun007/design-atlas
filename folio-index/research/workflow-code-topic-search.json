@@ -1,0 +1,522 @@
+[
+  {
+    "kind": "code",
+    "query": "repo:langchain-ai/langgraph interrupt",
+    "date": "2026-12-13",
+    "ranking": "GitHub code relevance",
+    "total_count": 131,
+    "items": [
+      {
+        "name": "libs/sdk-py/langgraph_sdk/schema.py",
+        "url": "https://github.com/langchain-ai/langgraph/blob/288f4046d72b2af31b1c5a9b3b8f5ce6a97ed0db/libs/sdk-py/langgraph_sdk/schema.py",
+        "stars": null
+      },
+      {
+        "name": "libs/prebuilt/langgraph/prebuilt/interrupt.py",
+        "url": "https://github.com/langchain-ai/langgraph/blob/288f4046d72b2af31b1c5a9b3b8f5ce6a97ed0db/libs/prebuilt/langgraph/prebuilt/interrupt.py",
+        "stars": null
+      },
+      {
+        "name": "libs/prebuilt/README.md",
+        "url": "https://github.com/langchain-ai/langgraph/blob/288f4046d72b2af31b1c5a9b3b8f5ce6a97ed0db/libs/prebuilt/README.md",
+        "stars": null
+      },
+      {
+        "name": "libs/sdk-py/MIGRATION.md",
+        "url": "https://github.com/langchain-ai/langgraph/blob/288f4046d72b2af31b1c5a9b3b8f5ce6a97ed0db/libs/sdk-py/MIGRATION.md",
+        "stars": null
+      },
+      {
+        "name": "libs/sdk-py/CHANGELOG.md",
+        "url": "https://github.com/langchain-ai/langgraph/blob/288f4046d72b2af31b1c5a9b3b8f5ce6a97ed0db/libs/sdk-py/CHANGELOG.md",
+        "stars": null
+      },
+      {
+        "name": "AGENTS.md",
+        "url": "https://github.com/langchain-ai/langgraph/blob/288f4046d72b2af31b1c5a9b3b8f5ce6a97ed0db/AGENTS.md",
+        "stars": null
+      },
+      {
+        "name": "libs/sdk-py/README.md",
+        "url": "https://github.com/langchain-ai/langgraph/blob/288f4046d72b2af31b1c5a9b3b8f5ce6a97ed0db/libs/sdk-py/README.md",
+        "stars": null
+      },
+      {
+        "name": "libs/langgraph/langgraph/errors.py",
+        "url": "https://github.com/langchain-ai/langgraph/blob/288f4046d72b2af31b1c5a9b3b8f5ce6a97ed0db/libs/langgraph/langgraph/errors.py",
+        "stars": null
+      },
+      {
+        "name": "libs/langgraph/langgraph/constants.py",
+        "url": "https://github.com/langchain-ai/langgraph/blob/288f4046d72b2af31b1c5a9b3b8f5ce6a97ed0db/libs/langgraph/langgraph/constants.py",
+        "stars": null
+      },
+      {
+        "name": "libs/langgraph/langgraph/callbacks.py",
+        "url": "https://github.com/langchain-ai/langgraph/blob/288f4046d72b2af31b1c5a9b3b8f5ce6a97ed0db/libs/langgraph/langgraph/callbacks.py",
+        "stars": null
+      },
+      {
+        "name": "libs/langgraph/langgraph/pregel/debug.py",
+        "url": "https://github.com/langchain-ai/langgraph/blob/288f4046d72b2af31b1c5a9b3b8f5ce6a97ed0db/libs/langgraph/langgraph/pregel/debug.py",
+        "stars": null
+      },
+      {
+        "name": "libs/langgraph/langgraph/pregel/_draw.py",
+        "url": "https://github.com/langchain-ai/langgraph/blob/288f4046d72b2af31b1c5a9b3b8f5ce6a97ed0db/libs/langgraph/langgraph/pregel/_draw.py",
+        "stars": null
+      },
+      {
+        "name": "libs/cli/langgraph_cli/exec.py",
+        "url": "https://github.com/langchain-ai/langgraph/blob/288f4046d72b2af31b1c5a9b3b8f5ce6a97ed0db/libs/cli/langgraph_cli/exec.py",
+        "stars": null
+      },
+      {
+        "name": "libs/sdk-py/integration/scripts/_common.py",
+        "url": "https://github.com/langchain-ai/langgraph/blob/288f4046d72b2af31b1c5a9b3b8f5ce6a97ed0db/libs/sdk-py/integration/scripts/_common.py",
+        "stars": null
+      },
+      {
+        "name": "libs/langgraph/langgraph/pregel/protocol.py",
+        "url": "https://github.com/langchain-ai/langgraph/blob/288f4046d72b2af31b1c5a9b3b8f5ce6a97ed0db/libs/langgraph/langgraph/pregel/protocol.py",
+        "stars": null
+      },
+      {
+        "name": "libs/langgraph/langgraph/pregel/_validate.py",
+        "url": "https://github.com/langchain-ai/langgraph/blob/288f4046d72b2af31b1c5a9b3b8f5ce6a97ed0db/libs/langgraph/langgraph/pregel/_validate.py",
+        "stars": null
+      },
+      {
+        "name": "libs/sdk-py/langgraph_sdk/_sync/cron.py",
+        "url": "https://github.com/langchain-ai/langgraph/blob/288f4046d72b2af31b1c5a9b3b8f5ce6a97ed0db/libs/sdk-py/langgraph_sdk/_sync/cron.py",
+        "stars": null
+      },
+      {
+        "name": "libs/sdk-py/langgraph_sdk/_async/cron.py",
+        "url": "https://github.com/langchain-ai/langgraph/blob/288f4046d72b2af31b1c5a9b3b8f5ce6a97ed0db/libs/sdk-py/langgraph_sdk/_async/cron.py",
+        "stars": null
+      },
+      {
+        "name": "libs/langgraph/langgraph/pregel/_task_status.py",
+        "url": "https://github.com/langchain-ai/langgraph/blob/288f4046d72b2af31b1c5a9b3b8f5ce6a97ed0db/libs/langgraph/langgraph/pregel/_task_status.py",
+        "stars": null
+      },
+      {
+        "name": "libs/langgraph/langgraph/_internal/_constants.py",
+        "url": "https://github.com/langchain-ai/langgraph/blob/288f4046d72b2af31b1c5a9b3b8f5ce6a97ed0db/libs/langgraph/langgraph/_internal/_constants.py",
+        "stars": null
+      }
+    ]
+  },
+  {
+    "kind": "code",
+    "query": "repo:pydantic/pydantic-ai OllamaProvider",
+    "date": "2026-12-13",
+    "ranking": "GitHub code relevance",
+    "total_count": 21,
+    "items": [
+      {
+        "name": "pydantic_ai_slim/pydantic_ai/providers/ollama.py",
+        "url": "https://github.com/pydantic/pydantic-ai/blob/a710693104df41d7b9ba1459b243667735b9641b/pydantic_ai_slim/pydantic_ai/providers/ollama.py",
+        "stars": null
+      },
+      {
+        "name": "docs/models/ollama.md",
+        "url": "https://github.com/pydantic/pydantic-ai/blob/a710693104df41d7b9ba1459b243667735b9641b/docs/models/ollama.md",
+        "stars": null
+      },
+      {
+        "name": "docs/api/providers.md",
+        "url": "https://github.com/pydantic/pydantic-ai/blob/a710693104df41d7b9ba1459b243667735b9641b/docs/api/providers.md",
+        "stars": null
+      },
+      {
+        "name": "docs/embeddings.md",
+        "url": "https://github.com/pydantic/pydantic-ai/blob/a710693104df41d7b9ba1459b243667735b9641b/docs/embeddings.md",
+        "stars": null
+      },
+      {
+        "name": "docs/changelog.md",
+        "url": "https://github.com/pydantic/pydantic-ai/blob/a710693104df41d7b9ba1459b243667735b9641b/docs/changelog.md",
+        "stars": null
+      },
+      {
+        "name": "pydantic_ai_slim/pydantic_ai/models/ollama.py",
+        "url": "https://github.com/pydantic/pydantic-ai/blob/a710693104df41d7b9ba1459b243667735b9641b/pydantic_ai_slim/pydantic_ai/models/ollama.py",
+        "stars": null
+      },
+      {
+        "name": "pydantic_ai_slim/pydantic_ai/providers/__init__.py",
+        "url": "https://github.com/pydantic/pydantic-ai/blob/a710693104df41d7b9ba1459b243667735b9641b/pydantic_ai_slim/pydantic_ai/providers/__init__.py",
+        "stars": null
+      },
+      {
+        "name": "pydantic_ai_slim/pydantic_ai/agent/_spec_providers.py",
+        "url": "https://github.com/pydantic/pydantic-ai/blob/a710693104df41d7b9ba1459b243667735b9641b/pydantic_ai_slim/pydantic_ai/agent/_spec_providers.py",
+        "stars": null
+      },
+      {
+        "name": "tests/models/test_ollama.py",
+        "url": "https://github.com/pydantic/pydantic-ai/blob/a710693104df41d7b9ba1459b243667735b9641b/tests/models/test_ollama.py",
+        "stars": null
+      },
+      {
+        "name": "tests/providers/test_ollama.py",
+        "url": "https://github.com/pydantic/pydantic-ai/blob/a710693104df41d7b9ba1459b243667735b9641b/tests/providers/test_ollama.py",
+        "stars": null
+      },
+      {
+        "name": "tests/models/test_openai_chat_finish_reason.py",
+        "url": "https://github.com/pydantic/pydantic-ai/blob/a710693104df41d7b9ba1459b243667735b9641b/tests/models/test_openai_chat_finish_reason.py",
+        "stars": null
+      },
+      {
+        "name": "tests/providers/test_provider_names.py",
+        "url": "https://github.com/pydantic/pydantic-ai/blob/a710693104df41d7b9ba1459b243667735b9641b/tests/providers/test_provider_names.py",
+        "stars": null
+      },
+      {
+        "name": "tests/test_thinking.py",
+        "url": "https://github.com/pydantic/pydantic-ai/blob/a710693104df41d7b9ba1459b243667735b9641b/tests/test_thinking.py",
+        "stars": null
+      },
+      {
+        "name": "tests/test_special_tokens.py",
+        "url": "https://github.com/pydantic/pydantic-ai/blob/a710693104df41d7b9ba1459b243667735b9641b/tests/test_special_tokens.py",
+        "stars": null
+      },
+      {
+        "name": "tests/test_unreadable_tool_files.py",
+        "url": "https://github.com/pydantic/pydantic-ai/blob/a710693104df41d7b9ba1459b243667735b9641b/tests/test_unreadable_tool_files.py",
+        "stars": null
+      },
+      {
+        "name": "tests/models/test_github_copilot.py",
+        "url": "https://github.com/pydantic/pydantic-ai/blob/a710693104df41d7b9ba1459b243667735b9641b/tests/models/test_github_copilot.py",
+        "stars": null
+      },
+      {
+        "name": "tests/providers/test_openai_compatible_http_clients.py",
+        "url": "https://github.com/pydantic/pydantic-ai/blob/a710693104df41d7b9ba1459b243667735b9641b/tests/providers/test_openai_compatible_http_clients.py",
+        "stars": null
+      },
+      {
+        "name": "tests/models/test_error_categories.py",
+        "url": "https://github.com/pydantic/pydantic-ai/blob/a710693104df41d7b9ba1459b243667735b9641b/tests/models/test_error_categories.py",
+        "stars": null
+      },
+      {
+        "name": "tests/profiles/test_resolution_matrix.py",
+        "url": "https://github.com/pydantic/pydantic-ai/blob/a710693104df41d7b9ba1459b243667735b9641b/tests/profiles/test_resolution_matrix.py",
+        "stars": null
+      },
+      {
+        "name": "tests/models/test_openai_computer_use.py",
+        "url": "https://github.com/pydantic/pydantic-ai/blob/a710693104df41d7b9ba1459b243667735b9641b/tests/models/test_openai_computer_use.py",
+        "stars": null
+      }
+    ]
+  },
+  {
+    "kind": "code",
+    "query": "repo:langflow-ai/langflow Ollama",
+    "date": "2026-12-13",
+    "ranking": "GitHub code relevance",
+    "total_count": 217,
+    "items": [
+      {
+        "name": "src/frontend/src/icons/lazyIconImports.ts",
+        "url": "https://github.com/langflow-ai/langflow/blob/cd11f71272941a78ba40f7139026988d90a47eaf/src/frontend/src/icons/lazyIconImports.ts",
+        "stars": null
+      },
+      {
+        "name": "src/lfx/src/lfx/base/models/ollama_constants.py",
+        "url": "https://github.com/langflow-ai/langflow/blob/cd11f71272941a78ba40f7139026988d90a47eaf/src/lfx/src/lfx/base/models/ollama_constants.py",
+        "stars": null
+      },
+      {
+        "name": "docs/docs/Components/bundles-ollama.mdx",
+        "url": "https://github.com/langflow-ai/langflow/blob/cd11f71272941a78ba40f7139026988d90a47eaf/docs/docs/Components/bundles-ollama.mdx",
+        "stars": null
+      },
+      {
+        "name": "src/bundles/ollama/README.md",
+        "url": "https://github.com/langflow-ai/langflow/blob/cd11f71272941a78ba40f7139026988d90a47eaf/src/bundles/ollama/README.md",
+        "stars": null
+      },
+      {
+        "name": "src/frontend/src/icons/Ollama/index.tsx",
+        "url": "https://github.com/langflow-ai/langflow/blob/cd11f71272941a78ba40f7139026988d90a47eaf/src/frontend/src/icons/Ollama/index.tsx",
+        "stars": null
+      },
+      {
+        "name": "src/lfx/src/lfx/components/ollama/__init__.py",
+        "url": "https://github.com/langflow-ai/langflow/blob/cd11f71272941a78ba40f7139026988d90a47eaf/src/lfx/src/lfx/components/ollama/__init__.py",
+        "stars": null
+      },
+      {
+        "name": "src/bundles/ollama/src/lfx_ollama/components/ollama/ollama.py",
+        "url": "https://github.com/langflow-ai/langflow/blob/cd11f71272941a78ba40f7139026988d90a47eaf/src/bundles/ollama/src/lfx_ollama/components/ollama/ollama.py",
+        "stars": null
+      },
+      {
+        "name": "src/bundles/ollama/src/lfx_ollama/__init__.py",
+        "url": "https://github.com/langflow-ai/langflow/blob/cd11f71272941a78ba40f7139026988d90a47eaf/src/bundles/ollama/src/lfx_ollama/__init__.py",
+        "stars": null
+      },
+      {
+        "name": "src/bundles/ollama/src/lfx_ollama/components/ollama/ollama_embeddings.py",
+        "url": "https://github.com/langflow-ai/langflow/blob/cd11f71272941a78ba40f7139026988d90a47eaf/src/bundles/ollama/src/lfx_ollama/components/ollama/ollama_embeddings.py",
+        "stars": null
+      },
+      {
+        "name": "docs/versioned_docs/version-1.11.0/Components/bundles-ollama.mdx",
+        "url": "https://github.com/langflow-ai/langflow/blob/cd11f71272941a78ba40f7139026988d90a47eaf/docs/versioned_docs/version-1.11.0/Components/bundles-ollama.mdx",
+        "stars": null
+      },
+      {
+        "name": "docs/versioned_docs/version-1.10.0/Components/bundles-ollama.mdx",
+        "url": "https://github.com/langflow-ai/langflow/blob/cd11f71272941a78ba40f7139026988d90a47eaf/docs/versioned_docs/version-1.10.0/Components/bundles-ollama.mdx",
+        "stars": null
+      },
+      {
+        "name": "docs/versioned_docs/version-1.13.0/Components/bundles-ollama.mdx",
+        "url": "https://github.com/langflow-ai/langflow/blob/cd11f71272941a78ba40f7139026988d90a47eaf/docs/versioned_docs/version-1.13.0/Components/bundles-ollama.mdx",
+        "stars": null
+      },
+      {
+        "name": "docs/versioned_docs/version-1.12.0/Components/bundles-ollama.mdx",
+        "url": "https://github.com/langflow-ai/langflow/blob/cd11f71272941a78ba40f7139026988d90a47eaf/docs/versioned_docs/version-1.12.0/Components/bundles-ollama.mdx",
+        "stars": null
+      },
+      {
+        "name": "docs/versioned_docs/version-1.14.0/Components/bundles-ollama.mdx",
+        "url": "https://github.com/langflow-ai/langflow/blob/cd11f71272941a78ba40f7139026988d90a47eaf/docs/versioned_docs/version-1.14.0/Components/bundles-ollama.mdx",
+        "stars": null
+      },
+      {
+        "name": "src/bundles/ollama/src/lfx_ollama/components/ollama/__init__.py",
+        "url": "https://github.com/langflow-ai/langflow/blob/cd11f71272941a78ba40f7139026988d90a47eaf/src/bundles/ollama/src/lfx_ollama/components/ollama/__init__.py",
+        "stars": null
+      },
+      {
+        "name": "src/bundles/ollama/src/lfx_ollama/components/__init__.py",
+        "url": "https://github.com/langflow-ai/langflow/blob/cd11f71272941a78ba40f7139026988d90a47eaf/src/bundles/ollama/src/lfx_ollama/components/__init__.py",
+        "stars": null
+      },
+      {
+        "name": "src/bundles/ollama/pyproject.toml",
+        "url": "https://github.com/langflow-ai/langflow/blob/cd11f71272941a78ba40f7139026988d90a47eaf/src/bundles/ollama/pyproject.toml",
+        "stars": null
+      },
+      {
+        "name": "src/bundles/ollama/src/lfx_ollama/extension.json",
+        "url": "https://github.com/langflow-ai/langflow/blob/cd11f71272941a78ba40f7139026988d90a47eaf/src/bundles/ollama/src/lfx_ollama/extension.json",
+        "stars": null
+      },
+      {
+        "name": "src/frontend/src/icons/Ollama/Ollama.jsx",
+        "url": "https://github.com/langflow-ai/langflow/blob/cd11f71272941a78ba40f7139026988d90a47eaf/src/frontend/src/icons/Ollama/Ollama.jsx",
+        "stars": null
+      },
+      {
+        "name": "scripts/ci/frozen_component_dirs.txt",
+        "url": "https://github.com/langflow-ai/langflow/blob/cd11f71272941a78ba40f7139026988d90a47eaf/scripts/ci/frozen_component_dirs.txt",
+        "stars": null
+      }
+    ]
+  },
+  {
+    "kind": "code",
+    "query": "repo:agno-agi/agno Idempotency-Key",
+    "date": "2026-12-13",
+    "ranking": "GitHub code relevance",
+    "total_count": 15,
+    "items": [
+      {
+        "name": "libs/agno/agno/os/routers/agents/sandbox.py",
+        "url": "https://github.com/agno-agi/agno/blob/e699dd45f12f5f54b4570b9571e353c45611db53/libs/agno/agno/os/routers/agents/sandbox.py",
+        "stars": null
+      },
+      {
+        "name": "libs/agno/agno/os/utils.py",
+        "url": "https://github.com/agno-agi/agno/blob/e699dd45f12f5f54b4570b9571e353c45611db53/libs/agno/agno/os/utils.py",
+        "stars": null
+      },
+      {
+        "name": "libs/agno/agno/os/job_queue.py",
+        "url": "https://github.com/agno-agi/agno/blob/e699dd45f12f5f54b4570b9571e353c45611db53/libs/agno/agno/os/job_queue.py",
+        "stars": null
+      },
+      {
+        "name": "cookbook/frameworks/sandbox/docker/README.md",
+        "url": "https://github.com/agno-agi/agno/blob/e699dd45f12f5f54b4570b9571e353c45611db53/cookbook/frameworks/sandbox/docker/README.md",
+        "stars": null
+      },
+      {
+        "name": "libs/agno/agno/db/redis/redis.py",
+        "url": "https://github.com/agno-agi/agno/blob/e699dd45f12f5f54b4570b9571e353c45611db53/libs/agno/agno/db/redis/redis.py",
+        "stars": null
+      },
+      {
+        "name": "cookbook/05_agent_os/background_tasks/durable_queue.py",
+        "url": "https://github.com/agno-agi/agno/blob/e699dd45f12f5f54b4570b9571e353c45611db53/cookbook/05_agent_os/background_tasks/durable_queue.py",
+        "stars": null
+      },
+      {
+        "name": "libs/agno/agno/os/routers/teams/router.py",
+        "url": "https://github.com/agno-agi/agno/blob/e699dd45f12f5f54b4570b9571e353c45611db53/libs/agno/agno/os/routers/teams/router.py",
+        "stars": null
+      },
+      {
+        "name": "cookbook/frameworks/reliability/verify.py",
+        "url": "https://github.com/agno-agi/agno/blob/e699dd45f12f5f54b4570b9571e353c45611db53/cookbook/frameworks/reliability/verify.py",
+        "stars": null
+      },
+      {
+        "name": "libs/agno/agno/os/routers/agents/router.py",
+        "url": "https://github.com/agno-agi/agno/blob/e699dd45f12f5f54b4570b9571e353c45611db53/libs/agno/agno/os/routers/agents/router.py",
+        "stars": null
+      },
+      {
+        "name": "libs/agno/agno/os/routers/workflows/router.py",
+        "url": "https://github.com/agno-agi/agno/blob/e699dd45f12f5f54b4570b9571e353c45611db53/libs/agno/agno/os/routers/workflows/router.py",
+        "stars": null
+      },
+      {
+        "name": "libs/agno/tests/unit/os/test_idempotency_component_scope.py",
+        "url": "https://github.com/agno-agi/agno/blob/e699dd45f12f5f54b4570b9571e353c45611db53/libs/agno/tests/unit/os/test_idempotency_component_scope.py",
+        "stars": null
+      },
+      {
+        "name": "cookbook/05_agent_os/background_tasks/TEST_LOG.md",
+        "url": "https://github.com/agno-agi/agno/blob/e699dd45f12f5f54b4570b9571e353c45611db53/cookbook/05_agent_os/background_tasks/TEST_LOG.md",
+        "stars": null
+      },
+      {
+        "name": "libs/agno/tests/integration/sandbox/test_agentos.py",
+        "url": "https://github.com/agno-agi/agno/blob/e699dd45f12f5f54b4570b9571e353c45611db53/libs/agno/tests/integration/sandbox/test_agentos.py",
+        "stars": null
+      },
+      {
+        "name": "libs/agno/tests/unit/os/test_queue_db_components.py",
+        "url": "https://github.com/agno-agi/agno/blob/e699dd45f12f5f54b4570b9571e353c45611db53/libs/agno/tests/unit/os/test_queue_db_components.py",
+        "stars": null
+      },
+      {
+        "name": "libs/agno/tests/unit/os/test_acceptance_truthfulness.py",
+        "url": "https://github.com/agno-agi/agno/blob/e699dd45f12f5f54b4570b9571e353c45611db53/libs/agno/tests/unit/os/test_acceptance_truthfulness.py",
+        "stars": null
+      }
+    ]
+  },
+  {
+    "kind": "repositories",
+    "query": "topic:agent-framework archived:false fork:false",
+    "date": "2026-12-13",
+    "ranking": "stars desc",
+    "total_count": 3845,
+    "items": [
+      {
+        "name": "HKUDS/nanobot",
+        "url": "https://github.com/HKUDS/nanobot",
+        "stars": 50732
+      },
+      {
+        "name": "666ghj/BettaFish",
+        "url": "https://github.com/666ghj/BettaFish",
+        "stars": 42906
+      },
+      {
+        "name": "conductor-oss/conductor",
+        "url": "https://github.com/conductor-oss/conductor",
+        "stars": 32580
+      },
+      {
+        "name": "deepset-ai/haystack",
+        "url": "https://github.com/deepset-ai/haystack",
+        "stars": 27215
+      },
+      {
+        "name": "NirDiamant/agents-towards-production",
+        "url": "https://github.com/NirDiamant/agents-towards-production",
+        "stars": 22070
+      },
+      {
+        "name": "pydantic/pydantic-ai",
+        "url": "https://github.com/pydantic/pydantic-ai",
+        "stars": 21672
+      },
+      {
+        "name": "rocketride-org/rocketride-server",
+        "url": "https://github.com/rocketride-org/rocketride-server",
+        "stars": 19878
+      },
+      {
+        "name": "eigent-ai/eigent",
+        "url": "https://github.com/eigent-ai/eigent",
+        "stars": 16006
+      },
+      {
+        "name": "omnigent-ai/omnigent",
+        "url": "https://github.com/omnigent-ai/omnigent",
+        "stars": 11774
+      },
+      {
+        "name": "aden-hive/hive",
+        "url": "https://github.com/aden-hive/hive",
+        "stars": 11219
+      },
+      {
+        "name": "strands-agents/harness-sdk",
+        "url": "https://github.com/strands-agents/harness-sdk",
+        "stars": 9468
+      },
+      {
+        "name": "EvoMap/evolver",
+        "url": "https://github.com/EvoMap/evolver",
+        "stars": 8766
+      },
+      {
+        "name": "MiroMindAI/MiroThinker",
+        "url": "https://github.com/MiroMindAI/MiroThinker",
+        "stars": 8465
+      },
+      {
+        "name": "Upsonic/Upsonic",
+        "url": "https://github.com/Upsonic/Upsonic",
+        "stars": 7976
+      },
+      {
+        "name": "BuilderIO/agent-native",
+        "url": "https://github.com/BuilderIO/agent-native",
+        "stars": 7876
+      },
+      {
+        "name": "open-multi-agent/open-multi-agent",
+        "url": "https://github.com/open-multi-agent/open-multi-agent",
+        "stars": 7109
+      },
+      {
+        "name": "microsoft/agent-governance-toolkit",
+        "url": "https://github.com/microsoft/agent-governance-toolkit",
+        "stars": 6655
+      },
+      {
+        "name": "agentscope-ai/agentscope-java",
+        "url": "https://github.com/agentscope-ai/agentscope-java",
+        "stars": 6644
+      },
+      {
+        "name": "crestalnetwork/intentkit",
+        "url": "https://github.com/crestalnetwork/intentkit",
+        "stars": 6510
+      },
+      {
+        "name": "didilili/ai-agents-from-zero",
+        "url": "https://github.com/didilili/ai-agents-from-zero",
+        "stars": 6387
+      }
+    ]
+  }
+]

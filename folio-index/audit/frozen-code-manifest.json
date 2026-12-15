@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-13",
+  "freeze_stage": "用户新增第九项授权的五轮视觉修订完成后，重新冻结；此后只做分析数据与文档，不优化代码",
+  "scope": "5 HTML + 6 JS + 2 CSS =13功能代码文件；每项SHA256校验",
+  "files": {
+    "design.html": "fb127cd71ab4553262bad43bfa2028ccc09b01e0a13d2192aef1440e10c71af8",
+    "index.html": "736305c7e77cb14781b7f1c83372876c7fcc62a0abc9bb7977ffaebc4ec0f02c",
+    "guide.html": "a04e795f26e3dc9155170cf9d0a72050ef2a9deabdf5f3198ab65622dafefa1a",
+    "design.js": "0b7b1308cc2ddb08d8cb013190f4e622c5e50c6c7b98f0e94969d699d1126054",
+    "guide.js": "042be5b49cd44ca255f3db4f819d84b8bd36e1f00410df33e65a5f85afd0556d",
+    "performance.html": "f6da0356f639b8256f6c3089751fbb50866d7a28e5cf8cad7ce39aed24c45b34",
+    "v2.js": "29a2ffc383d13cbab52be86e97a3e42c3ac331b6beed2166f0aba1c98f1776b2",
+    "performance.js": "0cbacc42fd029189b790febff63b1f3994e3115c901538711783e20edb4ef53f",
+    "workbench.html": "d314ae003b73bf0de590eda950445b7dffa7ed9d05411cc5caa1304755056723",
+    "style.css": "727d6cc71a45cb0a174dbe35291b981295699b0dacdd57b5e8b13a9e928c4e46",
+    "workbench.js": "f3c388b6192cc27ed5ec5a95041feab0cfacf4af8679a47b832c6c00ef001e39",
+    "app.js": "cb995880a4ed8f816f122a59f91d42774dcaffcada25eb0926bc404c4d5a2d50",
+    "workbench.css": "42ee7a2436ced454e2613d3af88d50c6c43216fff7f32d6cecdfb3e3a0c77722"
+  },
+  "root_hash": "99210db65d814dc6a8cdf007547c0674f3054cd54961fe0b088ecf41af5c007d",
+  "browser_limit": "Chrome工具profile占用；最终视觉/手机原生渲染与原生焦点未验证；内部图像检查与DOM结果分别留证"
+}

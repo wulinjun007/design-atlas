@@ -1,0 +1,591 @@
+{
+  "date": "2026-12-13",
+  "stage": "post-visual-final",
+  "target": "从检索到一份通过证据检查改进包的端到端能力",
+  "status": "最终视觉代码的只读局部复测；非真实浏览器性能或端到端100倍验证",
+  "environment": {
+    "platform": "darwin",
+    "os_release": "25.5.0",
+    "architecture": "arm64",
+    "node": "v22.12.0",
+    "jsdom": "28.1.0",
+    "processes": 1,
+    "javascript_execution_threads": 1,
+    "v8_single_threaded": true,
+    "node_heap_budget_mib": 256,
+    "uv_threadpool_size": "1",
+    "no_new_dependencies": true,
+    "no_model_calls": true,
+    "network_calls": 0,
+    "rss_bytes": 243597312,
+    "peak_rss_kib": 237888
+  },
+  "baseline": {
+    "file": "runtime-benchmarks-pre-visual.json",
+    "root_hash": "21ae8b210942cf4162d8527645ec8c0e84c9153a820e1f7b3ff781b18bb222b4",
+    "data": {
+      "actual_portfolio_records": 431,
+      "workflow_records": 20,
+      "synthetic_records": 43100,
+      "source_utf8_bytes": 654038,
+      "workflow_utf8_bytes": 142578
+    },
+    "measurements": [
+      {
+        "name": "json_parse_actual_431",
+        "scope": "实际654k左右UTF8源的已读字符串JSON.parse；不包含磁盘/网络，不是完整冷启动",
+        "repetitions": 201,
+        "warmup": 20,
+        "first_observed_ms": 0.7255420000000008,
+        "median_ms": 0.6657920000000104,
+        "p95_ms": 0.8650829999999985,
+        "min_ms": 0.6409170000000017,
+        "max_ms": 1.1865409999999912,
+        "expected_count": 431
+      },
+      {
+        "name": "search_actual_431_game_controller",
+        "scope": "原app.js matches→sorted→slice；DOM读取为属性stub，不包含DOM解析/布局/绘制",
+        "repetitions": 201,
+        "warmup": 20,
+        "first_observed_ms": 0.5840419999999824,
+        "median_ms": 0.3439170000000047,
+        "p95_ms": 0.4165840000000003,
+        "min_ms": 0.33345900000000483,
+        "max_ms": 0.5411670000000015,
+        "expected_count": 2
+      },
+      {
+        "name": "search_actual_431_empty",
+        "scope": "原app.js全部431匹配、全量排序后取24；不是新优化实现",
+        "repetitions": 201,
+        "warmup": 20,
+        "first_observed_ms": 6.865000000000009,
+        "median_ms": 0.6338750000000459,
+        "p95_ms": 0.6934590000000185,
+        "min_ms": 0.6256250000000136,
+        "max_ms": 0.9287919999999872,
+        "expected_count": 24
+      },
+      {
+        "name": "experimental_cached_search_431_game_controller",
+        "scope": "仅审计进程的预索引替代假设，不是已部署代码；缓存构建成本不包含本项",
+        "repetitions": 201,
+        "warmup": 20,
+        "first_observed_ms": 0.12104199999998855,
+        "median_ms": 0.007749999999987267,
+        "p95_ms": 0.008167000000071312,
+        "min_ms": 0.0074169999999185166,
+        "max_ms": 0.078125,
+        "expected_count": 2
+      },
+      {
+        "name": "experimental_cached_search_431_empty",
+        "scope": "仅审计替代假设；保持完整排序与24条输出，不跳过功能",
+        "repetitions": 201,
+        "warmup": 20,
+        "first_observed_ms": 0.06787499999995816,
+        "median_ms": 0.02904200000000401,
+        "p95_ms": 0.034333999999944353,
+        "min_ms": 0.02779099999997925,
+        "max_ms": 0.21820900000000165,
+        "expected_count": 24
+      },
+      {
+        "name": "search_synthetic_43100_controller",
+        "scope": "100倍合成重复条目，非新增个人站；浅拷贝共享原文本，低估真实独特数据内存。只是负载扩张，不是100倍提速",
+        "repetitions": 51,
+        "warmup": 5,
+        "first_observed_ms": 53.37883399999998,
+        "median_ms": 42.28491699999995,
+        "p95_ms": 72.48970800000006,
+        "min_ms": 34.77212499999996,
+        "max_ms": 98.25362500000028,
+        "expected_count": 24
+      },
+      {
+        "name": "jsdom_actual_home_render_431_24rows",
+        "scope": "原app.js render，JSDOM实际innerHTML解析/属性更新，24行；无CSS布局/绘制/原生焦点/INP",
+        "repetitions": 51,
+        "warmup": 5,
+        "first_observed_ms": 105.81020800000033,
+        "median_ms": 27.199624999999287,
+        "p95_ms": 51.310209000000214,
+        "min_ms": 14.616666000000805,
+        "max_ms": 59.686499999999796,
+        "expected_count": 24
+      },
+      {
+        "name": "svg_actual_20_workflow_strings",
+        "scope": "原v2.js svg函数，20张中文机制图，仅字符串构造，无DOM与绘制",
+        "repetitions": 201,
+        "warmup": 20,
+        "first_observed_ms": 12.686999999999898,
+        "median_ms": 0.20833300000049348,
+        "p95_ms": 2.9204170000002705,
+        "min_ms": 0.07549999999991996,
+        "max_ms": 29.103000000000065,
+        "expected_count": null
+      },
+      {
+        "name": "jsdom_actual_20_workflow_rows_svg",
+        "scope": "原workbench.js renderRows与v2.svg，20项全部重建，JSDOM解析，无真实浏览器渲染",
+        "repetitions": 31,
+        "warmup": 3,
+        "first_observed_ms": 507.5508750000008,
+        "median_ms": 23.11583299999984,
+        "p95_ms": 64.08220799999981,
+        "min_ms": 8.894667000000481,
+        "max_ms": 91.12795900000037,
+        "expected_count": 20
+      }
+    ]
+  },
+  "data": {
+    "actual_portfolio_records": 431,
+    "workflow_records": 20,
+    "synthetic_records": 43100,
+    "source_utf8_bytes": 654038,
+    "workflow_utf8_bytes": 142578
+  },
+  "measurements": [
+    {
+      "name": "json_parse_actual_431",
+      "scope": "实际654k左右UTF8源的已读字符串JSON.parse；不包含磁盘/网络，不是完整冷启动",
+      "repetitions": 201,
+      "warmup": 20,
+      "first_observed_ms": 0.7255420000000008,
+      "median_ms": 0.6657920000000104,
+      "p95_ms": 0.8650829999999985,
+      "min_ms": 0.6409170000000017,
+      "max_ms": 1.1865409999999912,
+      "expected_count": 431,
+      "stage": "carried-pre-visual-kernel",
+      "carry_reason": "已测app.js/v2.js SHA256与最终冻结清单相同；不重测未改CPU内核"
+    },
+    {
+      "name": "search_actual_431_game_controller",
+      "scope": "原app.js matches→sorted→slice；DOM读取为属性stub，不包含DOM解析/布局/绘制",
+      "repetitions": 201,
+      "warmup": 20,
+      "first_observed_ms": 0.5840419999999824,
+      "median_ms": 0.3439170000000047,
+      "p95_ms": 0.4165840000000003,
+      "min_ms": 0.33345900000000483,
+      "max_ms": 0.5411670000000015,
+      "expected_count": 2,
+      "stage": "carried-pre-visual-kernel",
+      "carry_reason": "已测app.js/v2.js SHA256与最终冻结清单相同；不重测未改CPU内核"
+    },
+    {
+      "name": "search_actual_431_empty",
+      "scope": "原app.js全部431匹配、全量排序后取24；不是新优化实现",
+      "repetitions": 201,
+      "warmup": 20,
+      "first_observed_ms": 6.865000000000009,
+      "median_ms": 0.6338750000000459,
+      "p95_ms": 0.6934590000000185,
+      "min_ms": 0.6256250000000136,
+      "max_ms": 0.9287919999999872,
+      "expected_count": 24,
+      "stage": "carried-pre-visual-kernel",
+      "carry_reason": "已测app.js/v2.js SHA256与最终冻结清单相同；不重测未改CPU内核"
+    },
+    {
+      "name": "experimental_cached_search_431_game_controller",
+      "scope": "仅审计进程的预索引替代假设，不是已部署代码；缓存构建成本不包含本项",
+      "repetitions": 201,
+      "warmup": 20,
+      "first_observed_ms": 0.12104199999998855,
+      "median_ms": 0.007749999999987267,
+      "p95_ms": 0.008167000000071312,
+      "min_ms": 0.0074169999999185166,
+      "max_ms": 0.078125,
+      "expected_count": 2,
+      "stage": "carried-pre-visual-kernel",
+      "carry_reason": "已测app.js/v2.js SHA256与最终冻结清单相同；不重测未改CPU内核"
+    },
+    {
+      "name": "experimental_cached_search_431_empty",
+      "scope": "仅审计替代假设；保持完整排序与24条输出，不跳过功能",
+      "repetitions": 201,
+      "warmup": 20,
+      "first_observed_ms": 0.06787499999995816,
+      "median_ms": 0.02904200000000401,
+      "p95_ms": 0.034333999999944353,
+      "min_ms": 0.02779099999997925,
+      "max_ms": 0.21820900000000165,
+      "expected_count": 24,
+      "stage": "carried-pre-visual-kernel",
+      "carry_reason": "已测app.js/v2.js SHA256与最终冻结清单相同；不重测未改CPU内核"
+    },
+    {
+      "name": "search_synthetic_43100_controller",
+      "scope": "100倍合成重复条目，非新增个人站；浅拷贝共享原文本，低估真实独特数据内存。只是负载扩张，不是100倍提速",
+      "repetitions": 51,
+      "warmup": 5,
+      "first_observed_ms": 53.37883399999998,
+      "median_ms": 42.28491699999995,
+      "p95_ms": 72.48970800000006,
+      "min_ms": 34.77212499999996,
+      "max_ms": 98.25362500000028,
+      "expected_count": 24,
+      "stage": "carried-pre-visual-kernel",
+      "carry_reason": "已测app.js/v2.js SHA256与最终冻结清单相同；不重测未改CPU内核"
+    },
+    {
+      "name": "svg_actual_20_workflow_strings",
+      "scope": "原v2.js svg函数，20张中文机制图，仅字符串构造，无DOM与绘制",
+      "repetitions": 201,
+      "warmup": 20,
+      "first_observed_ms": 12.686999999999898,
+      "median_ms": 0.20833300000049348,
+      "p95_ms": 2.9204170000002705,
+      "min_ms": 0.07549999999991996,
+      "max_ms": 29.103000000000065,
+      "expected_count": null,
+      "stage": "carried-pre-visual-kernel",
+      "carry_reason": "已测app.js/v2.js SHA256与最终冻结清单相同；不重测未改CPU内核"
+    },
+    {
+      "name": "jsdom_actual_home_render_431_24rows",
+      "scope": "最终index HTML + 未变原app.js render，JSDOM解析24行；无layout/paint/图片解码/INP",
+      "repetitions": 31,
+      "warmup": 5,
+      "first_observed_ms": 83.35312499999998,
+      "median_ms": 11.741667000000007,
+      "p95_ms": 27.389499999999998,
+      "min_ms": 8.458790999999792,
+      "max_ms": 35.618292,
+      "expected_count": 24,
+      "stage": "post-visual-final"
+    },
+    {
+      "name": "jsdom_final_default_3_workflow_rows_svg",
+      "scope": "五轮修订后的默认3项，JSDOM实际DOM解析；少展示的工作量，不是同任务100倍提升",
+      "repetitions": 31,
+      "warmup": 5,
+      "first_observed_ms": 4.17775000000006,
+      "median_ms": 2.0984159999998155,
+      "p95_ms": 7.637665999999854,
+      "min_ms": 1.1491249999999127,
+      "max_ms": 9.658625000000029,
+      "expected_count": 3,
+      "stage": "post-visual-final"
+    },
+    {
+      "name": "jsdom_actual_20_workflow_rows_svg",
+      "scope": "最终HTML/JS展开20项，保持原基线全量任务作比较；JSDOM无真实绘制",
+      "repetitions": 31,
+      "warmup": 5,
+      "first_observed_ms": 18.870541000000003,
+      "median_ms": 14.525166000000127,
+      "p95_ms": 25.111916000000065,
+      "min_ms": 9.148166000000174,
+      "max_ms": 29.00737499999991,
+      "expected_count": 20,
+      "stage": "post-visual-final"
+    }
+  ],
+  "functional_checks": {
+    "default_rows": 3,
+    "expand_rows": 20,
+    "collapse_rows": 3,
+    "search_all20": {
+      "query": "open-webui",
+      "matches": 1,
+      "found_outside_default_top3": true
+    }
+  },
+  "media": {
+    "type": "原创数据图与无音轨机制视频，非截图/录屏",
+    "total_bytes": 756760,
+    "png_bytes": 575642,
+    "mp4_bytes": 180265,
+    "text_bytes": 853,
+    "video_metadata": {
+      "width": 1280,
+      "height": 720,
+      "fps": 24,
+      "duration_s": 20,
+      "audio": false
+    },
+    "files": [
+      {
+        "path": "media/recovery-transcript.md",
+        "bytes": 402,
+        "sha256": "37fb0eff8ce1a18930b750dd6b843d96f3808060acd31abbd651e2b4b0c56577",
+        "image": null
+      },
+      {
+        "path": "media/recovery-path.png",
+        "bytes": 96455,
+        "sha256": "b067d16ba408c912cd82759bc23ce3f8f39644e83ec9da74c85015113bbfecb0",
+        "image": {
+          "width": 1600,
+          "height": 900,
+          "rgba_decoded_bytes_estimate": 5760000,
+          "note": "按RGBA像素数估计，不是浏览器实际内存测量"
+        }
+      },
+      {
+        "path": "media/recovery-path-mobile.png",
+        "bytes": 89703,
+        "sha256": "2f7234b69e41ea674b828242a203564ba9ac276cbbe52caecbc58d4f02d252f1",
+        "image": {
+          "width": 900,
+          "height": 1300,
+          "rgba_decoded_bytes_estimate": 4680000,
+          "note": "按RGBA像素数估计，不是浏览器实际内存测量"
+        }
+      },
+      {
+        "path": "media/recovery-replay.vtt",
+        "bytes": 451,
+        "sha256": "33d0dd3868b3a162724a7ca99099cd50933dce3554be086e85e9589227c53a36",
+        "image": null
+      },
+      {
+        "path": "media/recovery-poster.png",
+        "bytes": 71039,
+        "sha256": "9d157330695fed3e3c01f9949b6239877665ecddf493db434d467170e5b7bc9d",
+        "image": {
+          "width": 1280,
+          "height": 720,
+          "rgba_decoded_bytes_estimate": 3686400,
+          "note": "按RGBA像素数估计，不是浏览器实际内存测量"
+        }
+      },
+      {
+        "path": "media/evidence-map-mobile.png",
+        "bytes": 108716,
+        "sha256": "47fbf60421459f1790f82a67710f948959a845d7f940a76de6ae5d372c23760d",
+        "image": {
+          "width": 900,
+          "height": 1300,
+          "rgba_decoded_bytes_estimate": 4680000,
+          "note": "按RGBA像素数估计，不是浏览器实际内存测量"
+        }
+      },
+      {
+        "path": "media/deliverable-preview.png",
+        "bytes": 75429,
+        "sha256": "2a7d01620cd22dc4d08d7ba10724150c68a08a2c10a4837b6b69c79ea3b68a16",
+        "image": {
+          "width": 1000,
+          "height": 900,
+          "rgba_decoded_bytes_estimate": 3600000,
+          "note": "按RGBA像素数估计，不是浏览器实际内存测量"
+        }
+      },
+      {
+        "path": "media/recovery-replay.mp4",
+        "bytes": 180265,
+        "sha256": "79e64d225b824198329e24c9163b284af70c4f479f01bdc4b82c52c365031899",
+        "image": null
+      },
+      {
+        "path": "media/evidence-map.png",
+        "bytes": 134300,
+        "sha256": "689aefa4de0558f84c99e1600154ffb906ba2db973390e1ab5813c896beca896",
+        "image": {
+          "width": 1600,
+          "height": 900,
+          "rgba_decoded_bytes_estimate": 5760000,
+          "note": "按RGBA像素数估计，不是浏览器实际内存测量"
+        }
+      }
+    ],
+    "references": [
+      {
+        "page": "guide.html",
+        "tag": "source",
+        "source": "media/recovery-path-mobile.png",
+        "loading": null,
+        "decoding": null,
+        "preload": null,
+        "autoplay": false,
+        "poster": null,
+        "width": "900",
+        "height": "1300",
+        "media": "(max-width:540px)",
+        "inside_closed_details": false
+      },
+      {
+        "page": "guide.html",
+        "tag": "img",
+        "source": "media/recovery-path.png",
+        "loading": "lazy",
+        "decoding": "async",
+        "preload": null,
+        "autoplay": false,
+        "poster": null,
+        "width": "1600",
+        "height": "900",
+        "media": null,
+        "inside_closed_details": false
+      },
+      {
+        "page": "workbench.html",
+        "tag": "img",
+        "source": "media/deliverable-preview.png",
+        "loading": null,
+        "decoding": "async",
+        "preload": null,
+        "autoplay": false,
+        "poster": null,
+        "width": "1000",
+        "height": "900",
+        "media": null,
+        "inside_closed_details": false
+      },
+      {
+        "page": "workbench.html",
+        "tag": "source",
+        "source": "media/evidence-map-mobile.png",
+        "loading": null,
+        "decoding": null,
+        "preload": null,
+        "autoplay": false,
+        "poster": null,
+        "width": "900",
+        "height": "1300",
+        "media": "(max-width:540px)",
+        "inside_closed_details": false
+      },
+      {
+        "page": "workbench.html",
+        "tag": "img",
+        "source": "media/evidence-map.png",
+        "loading": "lazy",
+        "decoding": "async",
+        "preload": null,
+        "autoplay": false,
+        "poster": null,
+        "width": "1600",
+        "height": "900",
+        "media": null,
+        "inside_closed_details": false
+      },
+      {
+        "page": "workbench.html",
+        "tag": "video",
+        "source": "",
+        "loading": null,
+        "decoding": null,
+        "preload": "none",
+        "autoplay": false,
+        "poster": "media/recovery-poster.png",
+        "width": "1280",
+        "height": "720",
+        "media": null,
+        "inside_closed_details": true
+      },
+      {
+        "page": "workbench.html",
+        "tag": "source",
+        "source": "media/recovery-replay.mp4",
+        "loading": null,
+        "decoding": null,
+        "preload": null,
+        "autoplay": false,
+        "poster": null,
+        "width": null,
+        "height": null,
+        "media": null,
+        "inside_closed_details": true
+      },
+      {
+        "page": "workbench.html",
+        "tag": "track",
+        "source": "media/recovery-replay.vtt",
+        "loading": null,
+        "decoding": null,
+        "preload": null,
+        "autoplay": false,
+        "poster": null,
+        "width": null,
+        "height": null,
+        "media": null,
+        "inside_closed_details": true
+      }
+    ],
+    "load_strategy_limit": "loading=lazy、picture和preload=none是静态声明；未测真实请求/解码/布局。closed details不保证poster绝不请求；视频无autoplay。"
+  },
+  "prototype_equivalence": {
+    "cases": 360,
+    "pass": true,
+    "scope": "实际431数据，8查询×5分类×3排序×3深度；只比较前24个ID；不证明所有未来输入或浏览器等价"
+  },
+  "freeze": {
+    "root_hash": "99210db65d814dc6a8cdf007547c0674f3054cd54961fe0b088ecf41af5c007d",
+    "checks": [
+      {
+        "stage": "before-post-visual-read",
+        "files": 13,
+        "matches": true,
+        "mismatches": []
+      },
+      {
+        "stage": "before-jsdom_actual_home_render_431_24rows",
+        "files": 13,
+        "matches": true,
+        "mismatches": []
+      },
+      {
+        "stage": "after-jsdom_actual_home_render_431_24rows",
+        "files": 13,
+        "matches": true,
+        "mismatches": []
+      },
+      {
+        "stage": "before-jsdom_final_default_3_workflow_rows_svg",
+        "files": 13,
+        "matches": true,
+        "mismatches": []
+      },
+      {
+        "stage": "after-jsdom_final_default_3_workflow_rows_svg",
+        "files": 13,
+        "matches": true,
+        "mismatches": []
+      },
+      {
+        "stage": "before-jsdom_actual_20_workflow_rows_svg",
+        "files": 13,
+        "matches": true,
+        "mismatches": []
+      },
+      {
+        "stage": "after-jsdom_actual_20_workflow_rows_svg",
+        "files": 13,
+        "matches": true,
+        "mismatches": []
+      },
+      {
+        "stage": "after-media-and-dom",
+        "files": 13,
+        "matches": true,
+        "mismatches": []
+      }
+    ],
+    "unchanged": true,
+    "carried_kernel_files": [
+      "app.js",
+      "v2.js"
+    ],
+    "authorized_changes": "用户第九项授权5轮视觉修订，前后基线分开保存"
+  },
+  "limits": [
+    "首次观测值不等于真正冷启动：OS页缓存、包加载、JIT和本机其他负载未受控",
+    "本过程1个主JS线程/256MiB V8堆预算，不等于操作系统只剩一个CPU核；没有主机隔离",
+    "JSDOM无layout/paint/原生焦点，不能把其耗时称INP/LCP或真实手机性能",
+    "模型与人工步骤未在本基准重新执行；端到端收益只可结合既有单样本试跑作条件推导",
+    "合成43100条不是真实库规模，也不是100倍能力提升",
+    "预索引替代只在独立审计内存中运行，生产代码未修改",
+    "默认3项与展开20项工作量不同；不能把二者耗时差当相同任务算法提速",
+    "新增PNG/MP4是可观察资源增量；不能宣称视觉功能增加但资源完全不变",
+    "最终浏览器网络、INP/LCP、真实手机和原生焦点仍未验证"
+  ],
+  "sink": 1457
+}

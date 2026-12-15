@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-13",
+  "freeze_stage": "全部功能代码完成；后续只生成分析数据/文档，不优化或修改代码",
+  "scope": "根目录5个HTML、6个JavaScript、2个CSS，共13个功能代码文件；分析后逐项比较SHA256。",
+  "files": {
+    "design.html": "e0048519bc878c6950c1ca25ac08898e00fe96b14bff077e0d6a04e8ced90b9b",
+    "index.html": "99b51c4a1334372613d8e69c846c6cc9cbb28efd746649debac73fe7ace62d5f",
+    "guide.html": "41ac74cb17ce8cd32dfb6a7ab4ae760373a81943d0e9275ddade8ee36e5328e6",
+    "design.js": "0b7b1308cc2ddb08d8cb013190f4e622c5e50c6c7b98f0e94969d699d1126054",
+    "guide.js": "042be5b49cd44ca255f3db4f819d84b8bd36e1f00410df33e65a5f85afd0556d",
+    "performance.html": "f6da0356f639b8256f6c3089751fbb50866d7a28e5cf8cad7ce39aed24c45b34",
+    "v2.js": "29a2ffc383d13cbab52be86e97a3e42c3ac331b6beed2166f0aba1c98f1776b2",
+    "performance.js": "0cbacc42fd029189b790febff63b1f3994e3115c901538711783e20edb4ef53f",
+    "workbench.html": "c5e9bb949e37d66877ec54f0cad91e45a98de1ffceedbe32da72f27120f46280",
+    "style.css": "727d6cc71a45cb0a174dbe35291b981295699b0dacdd57b5e8b13a9e928c4e46",
+    "workbench.js": "966b995b988d88c9cbe8cb93cf3d9ef80aa966d7a1fa45a95a0eb689c3ff90d3",
+    "app.js": "cb995880a4ed8f816f122a59f91d42774dcaffcada25eb0926bc404c4d5a2d50",
+    "workbench.css": "6e6155b2f6d1b2cfb76f9286c6acf66be0b1068e8dc98b75f905d73055f9c19a"
+  },
+  "root_hash": "21ae8b210942cf4162d8527645ec8c0e84c9153a820e1f7b3ff781b18bb222b4",
+  "browser_limit": "ChromeDevtools profile占用，真实渲染/手机/原生焦点尚未验证；JSDOM与静态检查分别记录"
+}

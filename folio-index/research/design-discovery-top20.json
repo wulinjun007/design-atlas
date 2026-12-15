@@ -1,0 +1,742 @@
+[
+  {
+    "query": "topic:accessibility archived:false fork:false",
+    "date": "2026-12-13",
+    "total_count": 27250,
+    "sort": "stars descending",
+    "items": [
+      {
+        "full_name": "gkd-kit/gkd",
+        "html_url": "https://github.com/gkd-kit/gkd",
+        "stargazers_count": 46321,
+        "search_rank": 1,
+        "selected_in_50": false
+      },
+      {
+        "full_name": "cjpais/Handy",
+        "html_url": "https://github.com/cjpais/Handy",
+        "stargazers_count": 42379,
+        "search_rank": 2,
+        "selected_in_50": false
+      },
+      {
+        "full_name": "AllThingsSmitty/css-protips",
+        "html_url": "https://github.com/AllThingsSmitty/css-protips",
+        "stargazers_count": 30312,
+        "search_rank": 3,
+        "selected_in_50": false
+      },
+      {
+        "full_name": "vercel-labs/agent-desktop",
+        "html_url": "https://github.com/vercel-labs/agent-desktop",
+        "stargazers_count": 28900,
+        "search_rank": 4,
+        "selected_in_50": false
+      },
+      {
+        "full_name": "tailwindlabs/headlessui",
+        "html_url": "https://github.com/tailwindlabs/headlessui",
+        "stargazers_count": 28863,
+        "search_rank": 5,
+        "selected_in_50": true
+      },
+      {
+        "full_name": "darkreader/darkreader",
+        "html_url": "https://github.com/darkreader/darkreader",
+        "stargazers_count": 22684,
+        "search_rank": 6,
+        "selected_in_50": false
+      },
+      {
+        "full_name": "radix-ui/primitives",
+        "html_url": "https://github.com/radix-ui/primitives",
+        "stargazers_count": 19783,
+        "search_rank": 7,
+        "selected_in_50": true
+      },
+      {
+        "full_name": "adobe/react-spectrum",
+        "html_url": "https://github.com/adobe/react-spectrum",
+        "stargazers_count": 16134,
+        "search_rank": 8,
+        "selected_in_50": true
+      },
+      {
+        "full_name": "bootstrap-vue/bootstrap-vue",
+        "html_url": "https://github.com/bootstrap-vue/bootstrap-vue",
+        "stargazers_count": 14398,
+        "search_rank": 9,
+        "selected_in_50": true
+      },
+      {
+        "full_name": "shipshapecode/shepherd",
+        "html_url": "https://github.com/shipshapecode/shepherd",
+        "stargazers_count": 13847,
+        "search_rank": 10,
+        "selected_in_50": false
+      },
+      {
+        "full_name": "markmead/hyperui",
+        "html_url": "https://github.com/markmead/hyperui",
+        "stargazers_count": 12294,
+        "search_rank": 11,
+        "selected_in_50": true
+      },
+      {
+        "full_name": "mjmirza/app-store-compliance",
+        "html_url": "https://github.com/mjmirza/app-store-compliance",
+        "stargazers_count": 11860,
+        "search_rank": 12,
+        "selected_in_50": false
+      },
+      {
+        "full_name": "screetsec/TheFatRat",
+        "html_url": "https://github.com/screetsec/TheFatRat",
+        "stargazers_count": 11692,
+        "search_rank": 13,
+        "selected_in_50": false
+      },
+      {
+        "full_name": "mui/base-ui",
+        "html_url": "https://github.com/mui/base-ui",
+        "stargazers_count": 11629,
+        "search_rank": 14,
+        "selected_in_50": true
+      },
+      {
+        "full_name": "wangzan101/Mika",
+        "html_url": "https://github.com/wangzan101/Mika",
+        "stargazers_count": 11336,
+        "search_rank": 15,
+        "selected_in_50": false
+      },
+      {
+        "full_name": "miqdadbadjuber/anti-slop",
+        "html_url": "https://github.com/miqdadbadjuber/anti-slop",
+        "stargazers_count": 11318,
+        "search_rank": 16,
+        "selected_in_50": false
+      },
+      {
+        "full_name": "mathjax/MathJax",
+        "html_url": "https://github.com/mathjax/MathJax",
+        "stargazers_count": 10958,
+        "search_rank": 17,
+        "selected_in_50": false
+      },
+      {
+        "full_name": "webstudio-is/webstudio",
+        "html_url": "https://github.com/webstudio-is/webstudio",
+        "stargazers_count": 9232,
+        "search_rank": 18,
+        "selected_in_50": false
+      },
+      {
+        "full_name": "vercel-labs/ui",
+        "html_url": "https://github.com/vercel-labs/ui",
+        "stargazers_count": 8989,
+        "search_rank": 19,
+        "selected_in_50": false
+      },
+      {
+        "full_name": "radix-ui/themes",
+        "html_url": "https://github.com/radix-ui/themes",
+        "stargazers_count": 8925,
+        "search_rank": 20,
+        "selected_in_50": true
+      }
+    ]
+  },
+  {
+    "query": "topic:component-library archived:false fork:false",
+    "date": "2026-12-13",
+    "total_count": 3528,
+    "sort": "stars descending",
+    "items": [
+      {
+        "full_name": "DavidHDev/react-bits",
+        "html_url": "https://github.com/DavidHDev/react-bits",
+        "stargazers_count": 54153,
+        "search_rank": 1,
+        "selected_in_50": false
+      },
+      {
+        "full_name": "saadeghi/daisyui",
+        "html_url": "https://github.com/saadeghi/daisyui",
+        "stargazers_count": 43192,
+        "search_rank": 2,
+        "selected_in_50": true
+      },
+      {
+        "full_name": "heroui-inc/heroui",
+        "html_url": "https://github.com/heroui-inc/heroui",
+        "stargazers_count": 31423,
+        "search_rank": 3,
+        "selected_in_50": true
+      },
+      {
+        "full_name": "layui/layui",
+        "html_url": "https://github.com/layui/layui",
+        "stargazers_count": 30602,
+        "search_rank": 4,
+        "selected_in_50": false
+      },
+      {
+        "full_name": "element-plus/element-plus",
+        "html_url": "https://github.com/element-plus/element-plus",
+        "stargazers_count": 27906,
+        "search_rank": 5,
+        "selected_in_50": true
+      },
+      {
+        "full_name": "radix-ui/primitives",
+        "html_url": "https://github.com/radix-ui/primitives",
+        "stargazers_count": 19783,
+        "search_rank": 6,
+        "selected_in_50": true
+      },
+      {
+        "full_name": "tusen-ai/naive-ui",
+        "html_url": "https://github.com/tusen-ai/naive-ui",
+        "stargazers_count": 18645,
+        "search_rank": 7,
+        "selected_in_50": true
+      },
+      {
+        "full_name": "bootstrap-vue/bootstrap-vue",
+        "html_url": "https://github.com/bootstrap-vue/bootstrap-vue",
+        "stargazers_count": 14398,
+        "search_rank": 8,
+        "selected_in_50": true
+      },
+      {
+        "full_name": "Semantic-Org/Semantic-UI-React",
+        "html_url": "https://github.com/Semantic-Org/Semantic-UI-React",
+        "stargazers_count": 13187,
+        "search_rank": 9,
+        "selected_in_50": true
+      },
+      {
+        "full_name": "segmentio/evergreen",
+        "html_url": "https://github.com/segmentio/evergreen",
+        "stargazers_count": 12428,
+        "search_rank": 10,
+        "selected_in_50": true
+      },
+      {
+        "full_name": "unovue/shadcn-vue",
+        "html_url": "https://github.com/unovue/shadcn-vue",
+        "stargazers_count": 10901,
+        "search_rank": 11,
+        "selected_in_50": true
+      },
+      {
+        "full_name": "MudBlazor/MudBlazor",
+        "html_url": "https://github.com/MudBlazor/MudBlazor",
+        "stargazers_count": 10686,
+        "search_rank": 12,
+        "selected_in_50": true
+      },
+      {
+        "full_name": "microsoft/fast",
+        "html_url": "https://github.com/microsoft/fast",
+        "stargazers_count": 9698,
+        "search_rank": 13,
+        "selected_in_50": true
+      },
+      {
+        "full_name": "uber/baseweb",
+        "html_url": "https://github.com/uber/baseweb",
+        "stargazers_count": 9046,
+        "search_rank": 14,
+        "selected_in_50": true
+      },
+      {
+        "full_name": "vercel-labs/ui",
+        "html_url": "https://github.com/vercel-labs/ui",
+        "stargazers_count": 8989,
+        "search_rank": 15,
+        "selected_in_50": false
+      },
+      {
+        "full_name": "radix-ui/themes",
+        "html_url": "https://github.com/radix-ui/themes",
+        "stargazers_count": 8925,
+        "search_rank": 16,
+        "selected_in_50": true
+      },
+      {
+        "full_name": "react95-io/React95",
+        "html_url": "https://github.com/react95-io/React95",
+        "stargazers_count": 7310,
+        "search_rank": 17,
+        "selected_in_50": false
+      },
+      {
+        "full_name": "olton/metroui",
+        "html_url": "https://github.com/olton/metroui",
+        "stargazers_count": 7090,
+        "search_rank": 18,
+        "selected_in_50": false
+      },
+      {
+        "full_name": "unovue/reka-ui",
+        "html_url": "https://github.com/unovue/reka-ui",
+        "stargazers_count": 7005,
+        "search_rank": 19,
+        "selected_in_50": true
+      },
+      {
+        "full_name": "petyosi/react-virtuoso",
+        "html_url": "https://github.com/petyosi/react-virtuoso",
+        "stargazers_count": 6493,
+        "search_rank": 20,
+        "selected_in_50": false
+      }
+    ]
+  },
+  {
+    "query": "topic:design-system archived:false fork:false",
+    "date": "2026-12-13",
+    "total_count": 10598,
+    "sort": "stars descending",
+    "items": [
+      {
+        "full_name": "donnemartin/system-design-primer",
+        "html_url": "https://github.com/donnemartin/system-design-primer",
+        "stargazers_count": 380239,
+        "search_rank": 1,
+        "selected_in_50": false
+      },
+      {
+        "full_name": "VoltAgent/awesome-design-md",
+        "html_url": "https://github.com/VoltAgent/awesome-design-md",
+        "stargazers_count": 139862,
+        "search_rank": 2,
+        "selected_in_50": false
+      },
+      {
+        "full_name": "Leonxlnx/taste-skill",
+        "html_url": "https://github.com/Leonxlnx/taste-skill",
+        "stargazers_count": 128814,
+        "search_rank": 3,
+        "selected_in_50": false
+      },
+      {
+        "full_name": "mui/material-ui",
+        "html_url": "https://github.com/mui/material-ui",
+        "stargazers_count": 99484,
+        "search_rank": 4,
+        "selected_in_50": true
+      },
+      {
+        "full_name": "saadeghi/daisyui",
+        "html_url": "https://github.com/saadeghi/daisyui",
+        "stargazers_count": 43192,
+        "search_rank": 5,
+        "selected_in_50": true
+      },
+      {
+        "full_name": "chakra-ui/chakra-ui",
+        "html_url": "https://github.com/chakra-ui/chakra-ui",
+        "stargazers_count": 40796,
+        "search_rank": 6,
+        "selected_in_50": true
+      },
+      {
+        "full_name": "onlook-dev/onlook",
+        "html_url": "https://github.com/onlook-dev/onlook",
+        "stargazers_count": 28300,
+        "search_rank": 7,
+        "selected_in_50": false
+      },
+      {
+        "full_name": "gztchan/awesome-design",
+        "html_url": "https://github.com/gztchan/awesome-design",
+        "stargazers_count": 17899,
+        "search_rank": 8,
+        "selected_in_50": false
+      },
+      {
+        "full_name": "stenciljs/core",
+        "html_url": "https://github.com/stenciljs/core",
+        "stargazers_count": 13168,
+        "search_rank": 9,
+        "selected_in_50": false
+      },
+      {
+        "full_name": "primer/css",
+        "html_url": "https://github.com/primer/css",
+        "stargazers_count": 13068,
+        "search_rank": 10,
+        "selected_in_50": true
+      },
+      {
+        "full_name": "markmead/hyperui",
+        "html_url": "https://github.com/markmead/hyperui",
+        "stargazers_count": 12294,
+        "search_rank": 11,
+        "selected_in_50": true
+      },
+      {
+        "full_name": "jdan/98.css",
+        "html_url": "https://github.com/jdan/98.css",
+        "stargazers_count": 11670,
+        "search_rank": 12,
+        "selected_in_50": false
+      },
+      {
+        "full_name": "mui/base-ui",
+        "html_url": "https://github.com/mui/base-ui",
+        "stargazers_count": 11629,
+        "search_rank": 13,
+        "selected_in_50": true
+      },
+      {
+        "full_name": "material-components/material-web",
+        "html_url": "https://github.com/material-components/material-web",
+        "stargazers_count": 11537,
+        "search_rank": 14,
+        "selected_in_50": true
+      },
+      {
+        "full_name": "DouyinFE/semi-design",
+        "html_url": "https://github.com/DouyinFE/semi-design",
+        "stargazers_count": 10714,
+        "search_rank": 15,
+        "selected_in_50": true
+      },
+      {
+        "full_name": "akveo/react-native-ui-kitten",
+        "html_url": "https://github.com/akveo/react-native-ui-kitten",
+        "stargazers_count": 10670,
+        "search_rank": 16,
+        "selected_in_50": false
+      },
+      {
+        "full_name": "carbon-design-system/carbon",
+        "html_url": "https://github.com/carbon-design-system/carbon",
+        "stargazers_count": 9691,
+        "search_rank": 17,
+        "selected_in_50": true
+      },
+      {
+        "full_name": "themesberg/flowbite",
+        "html_url": "https://github.com/themesberg/flowbite",
+        "stargazers_count": 9415,
+        "search_rank": 18,
+        "selected_in_50": true
+      },
+      {
+        "full_name": "nuejs/nue",
+        "html_url": "https://github.com/nuejs/nue",
+        "stargazers_count": 8799,
+        "search_rank": 19,
+        "selected_in_50": false
+      },
+      {
+        "full_name": "grommet/grommet",
+        "html_url": "https://github.com/grommet/grommet",
+        "stargazers_count": 8350,
+        "search_rank": 20,
+        "selected_in_50": true
+      }
+    ]
+  },
+  {
+    "query": "topic:animation language:TypeScript archived:false fork:false",
+    "date": "2026-12-13",
+    "total_count": 3159,
+    "sort": "stars descending",
+    "items": [
+      {
+        "full_name": "heygen-com/hyperframes",
+        "html_url": "https://github.com/heygen-com/hyperframes",
+        "stargazers_count": 100862,
+        "search_rank": 1,
+        "selected_in_50": false
+      },
+      {
+        "full_name": "motiondivision/motion",
+        "html_url": "https://github.com/motiondivision/motion",
+        "stargazers_count": 36345,
+        "search_rank": 2,
+        "selected_in_50": true
+      },
+      {
+        "full_name": "pmndrs/react-three-fiber",
+        "html_url": "https://github.com/pmndrs/react-three-fiber",
+        "stargazers_count": 34328,
+        "search_rank": 3,
+        "selected_in_50": false
+      },
+      {
+        "full_name": "motion-canvas/motion-canvas",
+        "html_url": "https://github.com/motion-canvas/motion-canvas",
+        "stargazers_count": 20927,
+        "search_rank": 4,
+        "selected_in_50": false
+      },
+      {
+        "full_name": "nexu-io/openmotion",
+        "html_url": "https://github.com/nexu-io/openmotion",
+        "stargazers_count": 19765,
+        "search_rank": 5,
+        "selected_in_50": false
+      },
+      {
+        "full_name": "konvajs/konva",
+        "html_url": "https://github.com/konvajs/konva",
+        "stargazers_count": 15119,
+        "search_rank": 6,
+        "selected_in_50": false
+      },
+      {
+        "full_name": "formkit/auto-animate",
+        "html_url": "https://github.com/formkit/auto-animate",
+        "stargazers_count": 14013,
+        "search_rank": 7,
+        "selected_in_50": true
+      },
+      {
+        "full_name": "theatre-js/theatre",
+        "html_url": "https://github.com/theatre-js/theatre",
+        "stargazers_count": 13307,
+        "search_rank": 8,
+        "selected_in_50": false
+      },
+      {
+        "full_name": "barbajs/barba",
+        "html_url": "https://github.com/barbajs/barba",
+        "stargazers_count": 13021,
+        "search_rank": 9,
+        "selected_in_50": true
+      },
+      {
+        "full_name": "antvis/G2",
+        "html_url": "https://github.com/antvis/G2",
+        "stargazers_count": 12687,
+        "search_rank": 10,
+        "selected_in_50": false
+      },
+      {
+        "full_name": "software-mansion/react-native-reanimated",
+        "html_url": "https://github.com/software-mansion/react-native-reanimated",
+        "stargazers_count": 11142,
+        "search_rank": 11,
+        "selected_in_50": false
+      },
+      {
+        "full_name": "tweenjs/tween.js",
+        "html_url": "https://github.com/tweenjs/tween.js",
+        "stargazers_count": 10181,
+        "search_rank": 12,
+        "selected_in_50": true
+      },
+      {
+        "full_name": "barvian/number-flow",
+        "html_url": "https://github.com/barvian/number-flow",
+        "stargazers_count": 7886,
+        "search_rank": 13,
+        "selected_in_50": true
+      },
+      {
+        "full_name": "ibelick/motion-primitives",
+        "html_url": "https://github.com/ibelick/motion-primitives",
+        "stargazers_count": 7194,
+        "search_rank": 14,
+        "selected_in_50": true
+      },
+      {
+        "full_name": "galacean/engine",
+        "html_url": "https://github.com/galacean/engine",
+        "stargazers_count": 5933,
+        "search_rank": 15,
+        "selected_in_50": false
+      },
+      {
+        "full_name": "DavidHDev/canvas-ui",
+        "html_url": "https://github.com/DavidHDev/canvas-ui",
+        "stargazers_count": 5896,
+        "search_rank": 16,
+        "selected_in_50": false
+      },
+      {
+        "full_name": "react-native-modal/react-native-modal",
+        "html_url": "https://github.com/react-native-modal/react-native-modal",
+        "stargazers_count": 5647,
+        "search_rank": 17,
+        "selected_in_50": false
+      },
+      {
+        "full_name": "swup/swup",
+        "html_url": "https://github.com/swup/swup",
+        "stargazers_count": 5268,
+        "search_rank": 18,
+        "selected_in_50": true
+      },
+      {
+        "full_name": "lucasmarkes/hairline",
+        "html_url": "https://github.com/lucasmarkes/hairline",
+        "stargazers_count": 4861,
+        "search_rank": 19,
+        "selected_in_50": false
+      },
+      {
+        "full_name": "kirillzyusko/react-native-keyboard-controller",
+        "html_url": "https://github.com/kirillzyusko/react-native-keyboard-controller",
+        "stargazers_count": 3770,
+        "search_rank": 20,
+        "selected_in_50": false
+      }
+    ]
+  },
+  {
+    "query": "设计系统 in:description archived:false fork:false",
+    "date": "2026-12-13",
+    "total_count": 43143,
+    "sort": "stars descending",
+    "items": [
+      {
+        "full_name": "CyC2018/CS-Notes",
+        "html_url": "https://github.com/CyC2018/CS-Notes",
+        "stargazers_count": 186695,
+        "search_rank": 1,
+        "selected_in_50": false
+      },
+      {
+        "full_name": "Snailclimb/JavaGuide",
+        "html_url": "https://github.com/Snailclimb/JavaGuide",
+        "stargazers_count": 159869,
+        "search_rank": 2,
+        "selected_in_50": false
+      },
+      {
+        "full_name": "macrozheng/mall",
+        "html_url": "https://github.com/macrozheng/mall",
+        "stargazers_count": 85113,
+        "search_rank": 3,
+        "selected_in_50": false
+      },
+      {
+        "full_name": "NaiboWang/EasySpider",
+        "html_url": "https://github.com/NaiboWang/EasySpider",
+        "stargazers_count": 44840,
+        "search_rank": 4,
+        "selected_in_50": false
+      },
+      {
+        "full_name": "forthespada/CS-Books",
+        "html_url": "https://github.com/forthespada/CS-Books",
+        "stargazers_count": 28260,
+        "search_rank": 5,
+        "selected_in_50": false
+      },
+      {
+        "full_name": "Dujltqzv/Some-Many-Books",
+        "html_url": "https://github.com/Dujltqzv/Some-Many-Books",
+        "stargazers_count": 27241,
+        "search_rank": 6,
+        "selected_in_50": false
+      },
+      {
+        "full_name": "qiurunze123/miaosha",
+        "html_url": "https://github.com/qiurunze123/miaosha",
+        "stargazers_count": 26541,
+        "search_rank": 7,
+        "selected_in_50": false
+      },
+      {
+        "full_name": "fish2018/pansou",
+        "html_url": "https://github.com/fish2018/pansou",
+        "stargazers_count": 15574,
+        "search_rank": 8,
+        "selected_in_50": false
+      },
+      {
+        "full_name": "halfrost/Halfrost-Field",
+        "html_url": "https://github.com/halfrost/Halfrost-Field",
+        "stargazers_count": 13275,
+        "search_rank": 9,
+        "selected_in_50": false
+      },
+      {
+        "full_name": "macrozheng/mall-admin-web",
+        "html_url": "https://github.com/macrozheng/mall-admin-web",
+        "stargazers_count": 12655,
+        "search_rank": 10,
+        "selected_in_50": false
+      },
+      {
+        "full_name": "xxlllq/system_architect",
+        "html_url": "https://github.com/xxlllq/system_architect",
+        "stargazers_count": 8924,
+        "search_rank": 11,
+        "selected_in_50": false
+      },
+      {
+        "full_name": "bojieli/ai-infra-book",
+        "html_url": "https://github.com/bojieli/ai-infra-book",
+        "stargazers_count": 8765,
+        "search_rank": 12,
+        "selected_in_50": false
+      },
+      {
+        "full_name": "zhinianboke/xianyu-auto-reply",
+        "html_url": "https://github.com/zhinianboke/xianyu-auto-reply",
+        "stargazers_count": 8670,
+        "search_rank": 13,
+        "selected_in_50": false
+      },
+      {
+        "full_name": "xaboy/form-create",
+        "html_url": "https://github.com/xaboy/form-create",
+        "stargazers_count": 7128,
+        "search_rank": 14,
+        "selected_in_50": false
+      },
+      {
+        "full_name": "xiaobaiTech/golangFamily",
+        "html_url": "https://github.com/xiaobaiTech/golangFamily",
+        "stargazers_count": 6994,
+        "search_rank": 15,
+        "selected_in_50": false
+      },
+      {
+        "full_name": "liyupi/mianshiya",
+        "html_url": "https://github.com/liyupi/mianshiya",
+        "stargazers_count": 6129,
+        "search_rank": 16,
+        "selected_in_50": false
+      },
+      {
+        "full_name": "cirosantilli/x86-bare-metal-examples",
+        "html_url": "https://github.com/cirosantilli/x86-bare-metal-examples",
+        "stargazers_count": 5492,
+        "search_rank": 17,
+        "selected_in_50": false
+      },
+      {
+        "full_name": "hello-java-maker/JavaInterview",
+        "html_url": "https://github.com/hello-java-maker/JavaInterview",
+        "stargazers_count": 5007,
+        "search_rank": 18,
+        "selected_in_50": false
+      },
+      {
+        "full_name": "zlt2000/microservices-platform",
+        "html_url": "https://github.com/zlt2000/microservices-platform",
+        "stargazers_count": 4747,
+        "search_rank": 19,
+        "selected_in_50": false
+      },
+      {
+        "full_name": "xiaomabenten/system_architect",
+        "html_url": "https://github.com/xiaomabenten/system_architect",
+        "stargazers_count": 4746,
+        "search_rank": 20,
+        "selected_in_50": false
+      }
+    ]
+  }
+]

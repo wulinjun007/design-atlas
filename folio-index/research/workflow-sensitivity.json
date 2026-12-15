@@ -1,0 +1,107 @@
+[
+  {
+    "weights": {
+      "id": "original",
+      "business": 0.4,
+      "hybrid": 0.3,
+      "recovery": 0.2,
+      "maintenance": 0.1
+    },
+    "top3": [
+      "langchain-ai/langgraph",
+      "langflow-ai/langflow",
+      "pydantic/pydantic-ai"
+    ],
+    "top5": [
+      "langchain-ai/langgraph",
+      "langflow-ai/langflow",
+      "pydantic/pydantic-ai",
+      "agno-agi/agno",
+      "run-llama/llama-agents"
+    ]
+  },
+  {
+    "weights": {
+      "id": "business_more",
+      "business": 0.5,
+      "hybrid": 0.2,
+      "recovery": 0.2,
+      "maintenance": 0.1
+    },
+    "top3": [
+      "langchain-ai/langgraph",
+      "langflow-ai/langflow",
+      "agno-agi/agno"
+    ],
+    "top5": [
+      "langchain-ai/langgraph",
+      "langflow-ai/langflow",
+      "agno-agi/agno",
+      "pydantic/pydantic-ai",
+      "run-llama/llama-agents"
+    ]
+  },
+  {
+    "weights": {
+      "id": "recovery_more",
+      "business": 0.4,
+      "hybrid": 0.2,
+      "recovery": 0.3,
+      "maintenance": 0.1
+    },
+    "top3": [
+      "langchain-ai/langgraph",
+      "agno-agi/agno",
+      "run-llama/llama-agents"
+    ],
+    "top5": [
+      "langchain-ai/langgraph",
+      "agno-agi/agno",
+      "run-llama/llama-agents",
+      "microsoft/agent-framework",
+      "mastra-ai/mastra"
+    ]
+  },
+  {
+    "weights": {
+      "id": "hybrid_more",
+      "business": 0.4,
+      "hybrid": 0.4,
+      "recovery": 0.1,
+      "maintenance": 0.1
+    },
+    "top3": [
+      "langflow-ai/langflow",
+      "langchain-ai/langgraph",
+      "pydantic/pydantic-ai"
+    ],
+    "top5": [
+      "langflow-ai/langflow",
+      "langchain-ai/langgraph",
+      "pydantic/pydantic-ai",
+      "agno-agi/agno",
+      "run-llama/llama-agents"
+    ]
+  },
+  {
+    "weights": {
+      "id": "maintenance_more",
+      "business": 0.3,
+      "hybrid": 0.3,
+      "recovery": 0.2,
+      "maintenance": 0.2
+    },
+    "top3": [
+      "langchain-ai/langgraph",
+      "pydantic/pydantic-ai",
+      "langflow-ai/langflow"
+    ],
+    "top5": [
+      "langchain-ai/langgraph",
+      "pydantic/pydantic-ai",
+      "langflow-ai/langflow",
+      "agno-agi/agno",
+      "run-llama/llama-agents"
+    ]
+  }
+]

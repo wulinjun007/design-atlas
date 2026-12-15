@@ -1,0 +1,114 @@
+{
+  "date": "2026-12-13",
+  "environment": "Node + JSDOM 28.1.0; dialog methods shimmed; no real rendering, native focus trap or browser timing proven",
+  "checks": [
+    {
+      "name": "home431",
+      "status": "pass"
+    },
+    {
+      "name": "game69",
+      "status": "pass"
+    },
+    {
+      "name": "combinedSearch2",
+      "status": "pass"
+    },
+    {
+      "name": "caseProvenance",
+      "status": "pass"
+    },
+    {
+      "name": "dialogCloseState",
+      "status": "pass"
+    },
+    {
+      "name": "savedRoundTrip",
+      "status": "pass"
+    },
+    {
+      "name": "onlySaved1",
+      "status": "pass"
+    },
+    {
+      "name": "deep37",
+      "status": "pass"
+    },
+    {
+      "name": "emptyState",
+      "status": "pass"
+    },
+    {
+      "name": "pagination24",
+      "status": "pass"
+    },
+    {
+      "name": "unknownNotZero",
+      "status": "pass"
+    },
+    {
+      "name": "defaultWorkflows3",
+      "status": "pass"
+    },
+    {
+      "name": "workflows20",
+      "status": "pass"
+    },
+    {
+      "name": "timeoutResumeStep",
+      "status": "pass"
+    },
+    {
+      "name": "manualReturnStep",
+      "status": "pass"
+    },
+    {
+      "name": "workflowExecutionAndProvenance",
+      "status": "pass"
+    },
+    {
+      "name": "clipboardFallback",
+      "status": "pass"
+    },
+    {
+      "name": "workflowFocusReturn",
+      "status": "pass"
+    },
+    {
+      "name": "svgNodeBounds",
+      "status": "pass"
+    },
+    {
+      "name": "expertFour",
+      "status": "pass"
+    },
+    {
+      "name": "roles4",
+      "status": "pass"
+    },
+    {
+      "name": "questions7",
+      "status": "pass"
+    },
+    {
+      "name": "risks20",
+      "status": "pass"
+    },
+    {
+      "name": "models20",
+      "status": "pass"
+    },
+    {
+      "name": "design50",
+      "status": "pass"
+    },
+    {
+      "name": "designSearch",
+      "status": "pass"
+    },
+    {
+      "name": "supplementFailureRetains50",
+      "status": "pass"
+    }
+  ]
+}

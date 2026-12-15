@@ -1,0 +1,2608 @@
+{
+  "meta": {
+    "title": "案例评审与改进包：AI工作台和工作流候选",
+    "date": "2026-12-13",
+    "timezone": "Asia/Shanghai",
+    "ranking_version": "v2-task-fit-1",
+    "scope": "可在本机运行客户端/服务/库并连接LLM、支持资料处理或Agent工作流的主仓库；不是全球穷尽",
+    "weights": {
+      "business": 0.4,
+      "hybrid": 0.3,
+      "recovery": 0.2,
+      "maintenance": 0.1
+    },
+    "score_scale": "各项0..5，允许0.5；加权总分=8B+6H+4R+2M。是研究者依据文档的暂定判断，不是性能实测或薪酬预测。",
+    "anchors": {
+      "business": "0无关；1仅展示；2单步骤；3可适配多个步骤；4有工作流/工具/校验能力；5直接提供本地可视化/材料评审完整组装入口。",
+      "hybrid": "0单封闭模型；1仅云；2兼容层待证；3可选本地/远端；4明确Provider与节点配置；5有本地/Ollama及远端文档、逐步骤模型控制。",
+      "recovery": "0未知；1仅日志；2历史/导出；3观察与人工节点但持久恢复未证；4可配置持久/暂停恢复，仍有集成约束；5明确checkpoint/interrupt及重放副作用说明。",
+      "maintenance": "0许可/活动未知；1弃用；2重大条件或弱维护；3源码可见许可需限定；4活跃/清楚许可但多组件；5活跃主仓库和清楚宽松核心许可。"
+    },
+    "ranking_caution": "合理权重变化会改变相近候选，92等同分只按本次Star定位，不代表效用显著差异。没有外部专家或真实用户校准。",
+    "discovery": "5组中英文新检索日志，加官方主仓库定向核查；候选全部在本次读取README与commit，不拿Star排名代替业务适配。",
+    "excluded": [
+      {
+        "repo": "FlowiseAI/Flowise",
+        "reason": "本次API archived=true，最后提交2026-08-13；保留历史机制，不推荐新安装。"
+      },
+      {
+        "repo": "letta-ai/letta",
+        "reason": "主README迁移壳，合并到letta-ai/letta-code，避免重复。"
+      },
+      {
+        "repo": "run-llama/workflows-py",
+        "reason": "重定向run-llama/llama-agents，合并计数。"
+      },
+      {
+        "repo": "YousefHlaly/kronos-showcase",
+        "reason": "公开case study称核心源码私有，无法按运行工作流同等核验。"
+      },
+      {
+        "repo": "comet-ml/opik",
+        "reason": "评估/观测工具，未作为完整本地工作流主候选；可作为补充。"
+      }
+    ],
+    "global_limitations": [
+      "英语与公开开源生态偏差",
+      "未安装/运行全部20候选",
+      "未检查所有插件和安全配置",
+      "未付费，未声称远程模型调用已完成",
+      "源码可见不等于OSI开源许可，具体条款单列"
+    ],
+    "sensitivity": [
+      {
+        "weights": {
+          "id": "original",
+          "business": 0.4,
+          "hybrid": 0.3,
+          "recovery": 0.2,
+          "maintenance": 0.1
+        },
+        "top3": [
+          "langchain-ai/langgraph",
+          "langflow-ai/langflow",
+          "pydantic/pydantic-ai"
+        ],
+        "top5": [
+          "langchain-ai/langgraph",
+          "langflow-ai/langflow",
+          "pydantic/pydantic-ai",
+          "agno-agi/agno",
+          "run-llama/llama-agents"
+        ]
+      },
+      {
+        "weights": {
+          "id": "business_more",
+          "business": 0.5,
+          "hybrid": 0.2,
+          "recovery": 0.2,
+          "maintenance": 0.1
+        },
+        "top3": [
+          "langchain-ai/langgraph",
+          "langflow-ai/langflow",
+          "agno-agi/agno"
+        ],
+        "top5": [
+          "langchain-ai/langgraph",
+          "langflow-ai/langflow",
+          "agno-agi/agno",
+          "pydantic/pydantic-ai",
+          "run-llama/llama-agents"
+        ]
+      },
+      {
+        "weights": {
+          "id": "recovery_more",
+          "business": 0.4,
+          "hybrid": 0.2,
+          "recovery": 0.3,
+          "maintenance": 0.1
+        },
+        "top3": [
+          "langchain-ai/langgraph",
+          "agno-agi/agno",
+          "run-llama/llama-agents"
+        ],
+        "top5": [
+          "langchain-ai/langgraph",
+          "agno-agi/agno",
+          "run-llama/llama-agents",
+          "microsoft/agent-framework",
+          "mastra-ai/mastra"
+        ]
+      },
+      {
+        "weights": {
+          "id": "hybrid_more",
+          "business": 0.4,
+          "hybrid": 0.4,
+          "recovery": 0.1,
+          "maintenance": 0.1
+        },
+        "top3": [
+          "langflow-ai/langflow",
+          "langchain-ai/langgraph",
+          "pydantic/pydantic-ai"
+        ],
+        "top5": [
+          "langflow-ai/langflow",
+          "langchain-ai/langgraph",
+          "pydantic/pydantic-ai",
+          "agno-agi/agno",
+          "run-llama/llama-agents"
+        ]
+      },
+      {
+        "weights": {
+          "id": "maintenance_more",
+          "business": 0.3,
+          "hybrid": 0.3,
+          "recovery": 0.2,
+          "maintenance": 0.2
+        },
+        "top3": [
+          "langchain-ai/langgraph",
+          "pydantic/pydantic-ai",
+          "langflow-ai/langflow"
+        ],
+        "top5": [
+          "langchain-ai/langgraph",
+          "pydantic/pydantic-ai",
+          "langflow-ai/langflow",
+          "agno-agi/agno",
+          "run-llama/llama-agents"
+        ]
+      }
+    ],
+    "ranking_interpretation": "前3为优先试跑集合，不宣称全球前三。Langflow恢复分较低，在加重恢复的合理权重下会下降；名次并非稳定客观事实。"
+  },
+  "sample": {
+    "id": "HMI-SYN-001",
+    "task": "从脱敏交互案例材料生成可追溯作品集评审与改进包",
+    "input": "trials/sample.json：虚构座舱空调案例、来源ID S1–S5、未证实的效果主张；不是用户真实经历",
+    "outputs": [
+      "claims.json：主张出处ID、状态与个人贡献边界",
+      "review.md：取舍、迁移边界与下一验证（由已跑JSON格式化）",
+      "patch.md：真实合成退回前后的文本差异",
+      "run-log.json：本次模型、耗时、调用、检查与局限"
+    ],
+    "acceptance": [
+      "不编造原材料没有的成果和贡献",
+      "引用ID可以在样本原件定位",
+      "结构校验与语义审阅分开",
+      "超时不丢已完成输出",
+      "人工退回保留版本，最终写入幂等"
+    ],
+    "baseline": "同一输入、同一模型、单次生成，不接多Agent；与工作流比较质量/耗时/人工修改，不能只比速度。"
+  },
+  "entries": [
+    {
+      "id": "WF-01",
+      "rank": 1,
+      "repo": "langchain-ai/langgraph",
+      "url": "https://github.com/langchain-ai/langgraph",
+      "version_sha": "288f4046d72b2af31b1c5a9b3b8f5ce6a97ed0db",
+      "version_commit_date": "2026-12-12T00:25:18Z",
+      "checked_date": "2026-12-13",
+      "stars": 46260,
+      "license": "MIT",
+      "scores": {
+        "business": 4.5,
+        "hybrid": 5,
+        "recovery": 5,
+        "maintenance": 5
+      },
+      "score_total": 96.0,
+      "evidence_status": "源码或文档可见",
+      "implementation_test_status": "未由本研究代理运行，前3由主任务另作实测记录",
+      "mechanism": "用StateGraph把抽取、反证和修订分成状态节点；checkpointer保存thread_id对应的图状态，interrupt等待人工意见。",
+      "borrow": "优先移植持久检查点与幂等节点：材料hash不变时复用已完成抽取，只重跑被退回的步骤。",
+      "execution": {
+        "client": "Python/Node进程在本机；界面需要自建或另接Studio",
+        "inference": "各节点可调用本机Ollama或远端API，位置由节点配置决定",
+        "handoff": "状态字段、子图与Command/条件边显式交接",
+        "data": "本机SQLite可作开发检查点；产物写版本化文件；托管服务另算"
+      },
+      "model_modes": {
+        "manual": "手动配置每节点模型",
+        "automatic": "按任务自动选模型需显式路由函数",
+        "multi_agent": "可编排多Agent，图节点本身不自动等于独立Agent"
+      },
+      "boundary": "持久恢复必须选SQLite/Postgres等持久后端；InMemorySaver进程重启会丢失。interrupt之前的副作用必须幂等，恢复不等于恰好一次。",
+      "evidence": [
+        {
+          "title": "核验commit的README原件",
+          "url": "https://github.com/langchain-ai/langgraph/blob/288f4046d72b2af31b1c5a9b3b8f5ce6a97ed0db/README.md",
+          "claim": "上述机制与安装路径的版本化来源；不等于本次运行验证"
+        },
+        {
+          "title": "官方能力/运行文档",
+          "url": "https://docs.langchain.com/oss/python/langgraph/persistence",
+          "claim": "能力、接口与约束的公开原件；网页可随发布更新"
+        },
+        {
+          "title": "官方能力/运行文档",
+          "url": "https://docs.langchain.com/oss/python/langgraph/interrupts",
+          "claim": "能力、接口与约束的公开原件；网页可随发布更新"
+        }
+      ],
+      "diagram": {
+        "label": "机制示意，按一手资料重绘；不是真实运行轨迹",
+        "nodes": [
+          {
+            "id": "n0",
+            "label": "材料快照"
+          },
+          {
+            "id": "n1",
+            "label": "抽取节点"
+          },
+          {
+            "id": "n2",
+            "label": "反证节点"
+          },
+          {
+            "id": "n3",
+            "label": "人工interrupt"
+          },
+          {
+            "id": "n4",
+            "label": "修订与导出"
+          }
+        ],
+        "edges": [
+          {
+            "from": "n0",
+            "to": "n1",
+            "label": ""
+          },
+          {
+            "from": "n1",
+            "to": "n2",
+            "label": ""
+          },
+          {
+            "from": "n2",
+            "to": "n3",
+            "label": ""
+          },
+          {
+            "from": "n3",
+            "to": "n4",
+            "label": ""
+          },
+          {
+            "from": "n3",
+            "to": "n2",
+            "label": "退回重跑局部"
+          }
+        ],
+        "mermaid": "flowchart LR\n  n0[\"材料快照\"]\n  n1[\"抽取节点\"]\n  n2[\"反证节点\"]\n  n3[\"人工interrupt\"]\n  n4[\"修订与导出\"]\n  n0 --> n1\n  n1 --> n2\n  n2 --> n3\n  n3 --> n4\n  n3 -->|\"退回重跑局部\"| n2"
+      },
+      "screenshot": {
+        "status": "本研究代理未截取真实界面",
+        "entry": "https://docs.langchain.com/oss/python/langgraph/",
+        "version": "288f4046d72b2af31b1c5a9b3b8f5ce6a97ed0db",
+        "note": "无截图时使用中文机制示意，不能把示意图标为实测UI"
+      },
+      "trial": {
+        "command": "uv run --python 3.12 --with-requirements trials/requirements.txt python trials/run_trials.py --engine langgraph --scenario timeout",
+        "command_level": "本任务适配脚本，须与trials目录一同使用；由主任务补齐实测",
+        "input": "trials/sample.json：虚构座舱空调案例、来源ID S1–S5、未证实的效果主张；不是用户真实经历",
+        "action": "把相同材料和证据schema接入抽取→反证→人工退回→修订导出；先单模型再接本地/远程两个Provider。将模型ID、输入hash、runId和步骤输出写日志。",
+        "pass": "S1–S5引用存在；未证实效果保持未知；JSON结构通过；人工退回只改指定段；超时后保留已完成产物且没有重复最终写入。",
+        "limits": "凭证和服务先就绪；启动或import成功不算业务样题通过。命令未全部实跑，未锁定的包启动命令须按README固定版本再用于长期比较。",
+        "copy_instruction": "在隔离目录使用 langchain-ai/langgraph（核验源码commit 288f4046d72b2af31b1c5a9b3b8f5ce6a97ed0db）复现 folio-case-review-v1。输入为 trials/sample.json 中明确标注虚构的座舱案例。先用单模型 qwen3:4b 生成 claims.json，再用该项目的 用StateGraph把抽取、反证和修订分成状态节点；checkpointer保存thread_id对应的图状态，interrupt等待人工意见。 实现抽取→反证→人工退回→修订导出。只在已有本地Ollama可用时调用；远端Provider没有独立凭证就标未验证，不提取浏览器登录信息。注入一次模型超时和一次人工退回，记录输入hash/runId、实际模型、耗时、原始响应、结构及语义结果、人工修改。通过条件为引用S1–S5可定位、效果未知不编造、已完成产物保留、只重跑退回步骤且最终写入不重复。启动或import成功不能标业务通过，不能把机制示意当真实日志。",
+        "environment": "先在独立venv/容器按项目官方文档安装；本任务runner需配套trials目录与requirements lock。公开启动命令中@latest是入口示例，不代表与核验commit完全同版本。"
+      },
+      "score_rationale": {
+        "business": "能承接本样题的抽取/反证/交付步骤；持久恢复必须选SQLite/Postgres等持久后端；InMemorySaver进程重启会丢失",
+        "hybrid": "各节点可调用本机Ollama或远端API，位置由节点配置决定；按任务自动选模型需显式路由函数",
+        "recovery": "持久恢复必须选SQLite/Postgres等持久后端；InMemorySaver进程重启会丢失。interrupt之前的副作用必须幂等，恢复不等于恰好一次。",
+        "maintenance": "MIT；本次读取活动主仓库commit，未运行全部测试或审计插件。"
+      },
+      "runtime_validation": {
+        "status": "实测受限：本地编排通过",
+        "tested_version": "langgraph 1.3.3 / checkpoint-sqlite 3.2.0",
+        "observed": "初版恢复发生HTTP500；v2本地超时故障注入恢复41.961秒、人工退回修订12.034秒，规则检查通过，完成后重复模型调用0、最终写入1次。",
+        "not_proven": [
+          "远程模型调用",
+          "真正跨进程恢复（本次同进程重入+SQLite写盘）",
+          "真实读者判断与业务收益"
+        ]
+      }
+    },
+    {
+      "id": "WF-02",
+      "rank": 2,
+      "repo": "langflow-ai/langflow",
+      "url": "https://github.com/langflow-ai/langflow",
+      "version_sha": "cd11f71272941a78ba40f7139026988d90a47eaf",
+      "version_commit_date": "2026-12-11T18:55:14Z",
+      "checked_date": "2026-12-13",
+      "stars": 157246,
+      "license": "MIT",
+      "scores": {
+        "business": 5,
+        "hybrid": 5,
+        "recovery": 3,
+        "maintenance": 5
+      },
+      "score_total": 92,
+      "evidence_status": "源码或文档可见",
+      "implementation_test_status": "未由本研究代理运行，前3由主任务另作实测记录",
+      "mechanism": "本地Desktop或Web画布连接文件、Prompt Template、Language Model和Agent；导出JSON，通过API/MCP调用。",
+      "borrow": "把模型选择、参数、每步输出放在可见画布；将同一流程导出JSON入Git，避免只留一张截图。",
+      "execution": {
+        "client": "macOS/Windows Desktop，或本机Python服务加浏览器",
+        "inference": "Language Model可选Ollama、OpenAI Compatible或远程服务；客户端本地不保证推理本地",
+        "handoff": "连线、Agent工具和A2A组件交接；API提供session_id",
+        "data": "流定义、消息与服务数据库由部署配置存储；导出JSON另做版本化"
+      },
+      "model_modes": {
+        "manual": "Settings > Model Providers与Language Model字段手动切换",
+        "automatic": "自动选模型须加显式决策/路由逻辑",
+        "multi_agent": "Agent组件或A2A可构成多Agent，不把多模型组件直接叫多Agent"
+      },
+      "boundary": "已查到运行API、会话与观测，不据此推断任何节点都能跨进程断点续跑；生产恢复与副作用去重须另测。官方包需认证，不能用旧版auto-login教程。",
+      "evidence": [
+        {
+          "title": "核验commit的README原件",
+          "url": "https://github.com/langflow-ai/langflow/blob/cd11f71272941a78ba40f7139026988d90a47eaf/README.md",
+          "claim": "上述机制与安装路径的版本化来源；不等于本次运行验证"
+        },
+        {
+          "title": "官方能力/运行文档",
+          "url": "https://docs.langflow.org/components-models",
+          "claim": "能力、接口与约束的公开原件；网页可随发布更新"
+        },
+        {
+          "title": "官方能力/运行文档",
+          "url": "https://docs.langflow.org/concepts-publish",
+          "claim": "能力、接口与约束的公开原件；网页可随发布更新"
+        }
+      ],
+      "diagram": {
+        "label": "机制示意，按一手资料重绘；不是真实运行轨迹",
+        "nodes": [
+          {
+            "id": "n0",
+            "label": "文件/Chat Input"
+          },
+          {
+            "id": "n1",
+            "label": "Prompt Template"
+          },
+          {
+            "id": "n2",
+            "label": "本地/远程Language Model"
+          },
+          {
+            "id": "n3",
+            "label": "Agent评审"
+          },
+          {
+            "id": "n4",
+            "label": "Chat Output与JSON导出"
+          }
+        ],
+        "edges": [
+          {
+            "from": "n0",
+            "to": "n1",
+            "label": ""
+          },
+          {
+            "from": "n1",
+            "to": "n2",
+            "label": ""
+          },
+          {
+            "from": "n2",
+            "to": "n3",
+            "label": ""
+          },
+          {
+            "from": "n3",
+            "to": "n4",
+            "label": ""
+          }
+        ],
+        "mermaid": "flowchart LR\n  n0[\"文件/Chat Input\"]\n  n1[\"Prompt Template\"]\n  n2[\"本地/远程Language Model\"]\n  n3[\"Agent评审\"]\n  n4[\"Chat Output与JSON导出\"]\n  n0 --> n1\n  n1 --> n2\n  n2 --> n3\n  n3 --> n4"
+      },
+      "screenshot": {
+        "status": "本研究代理未截取真实界面",
+        "entry": "http://www.langflow.org",
+        "version": "cd11f71272941a78ba40f7139026988d90a47eaf",
+        "note": "无截图时使用中文机制示意，不能把示意图标为实测UI"
+      },
+      "trial": {
+        "command": "uvx --python 3.12 langflow run --host 127.0.0.1",
+        "command_level": "官方启动/SDK环境入口，之后按action配置样题",
+        "input": "trials/sample.json：虚构座舱空调案例、来源ID S1–S5、未证实的效果主张；不是用户真实经历",
+        "action": "把相同材料和证据schema接入抽取→反证→人工退回→修订导出；先单模型再接本地/远程两个Provider。将模型ID、输入hash、runId和步骤输出写日志。",
+        "pass": "S1–S5引用存在；未证实效果保持未知；JSON结构通过；人工退回只改指定段；超时后保留已完成产物且没有重复最终写入。",
+        "limits": "凭证和服务先就绪；启动或import成功不算业务样题通过。命令未全部实跑，未锁定的包启动命令须按README固定版本再用于长期比较。",
+        "copy_instruction": "在隔离目录使用 langflow-ai/langflow（核验源码commit cd11f71272941a78ba40f7139026988d90a47eaf）复现 folio-case-review-v1。输入为 trials/sample.json 中明确标注虚构的座舱案例。先用单模型 qwen3:4b 生成 claims.json，再用该项目的 本地Desktop或Web画布连接文件、Prompt Template、Language Model和Agent；导出JSON，通过API/MCP调用。 实现抽取→反证→人工退回→修订导出。只在已有本地Ollama可用时调用；远端Provider没有独立凭证就标未验证，不提取浏览器登录信息。注入一次模型超时和一次人工退回，记录输入hash/runId、实际模型、耗时、原始响应、结构及语义结果、人工修改。通过条件为引用S1–S5可定位、效果未知不编造、已完成产物保留、只重跑退回步骤且最终写入不重复。启动或import成功不能标业务通过，不能把机制示意当真实日志。",
+        "environment": "先在独立venv/容器按项目官方文档安装；本任务runner需配套trials目录与requirements lock。公开启动命令中@latest是入口示例，不代表与核验commit完全同版本。"
+      },
+      "score_rationale": {
+        "business": "本地Desktop/画布、材料输入、Agent/输出可直接组装；仍需编写本样题的rubric",
+        "hybrid": "Language Model可选Ollama、OpenAI Compatible或远程服务；客户端本地不保证推理本地；自动选模型须加显式决策/路由逻辑",
+        "recovery": "已见运行/消息/观测或导出接口，未证明完整跨进程checkpoint与幂等恢复。已查到运行API、会话与观测，不据此推断任何节点都能跨进程断点续跑；生产恢复与副作用去重须另测。官方包需认证，不能用旧版auto-login教程。",
+        "maintenance": "MIT；本次读取活动主仓库commit，未运行全部测试或审计插件。"
+      },
+      "runtime_validation": {
+        "status": "实测受限",
+        "observed": "主任务环境Docker daemon未运行，未安装Langflow或启动服务，未强拉重型环境。",
+        "not_proven": [
+          "本样题实际画布执行",
+          "本地/远端模型混合调用",
+          "超时持久恢复"
+        ],
+        "scope": "有官方Desktop/Python安装路径，不能把环境未就绪改写成产品不可用。"
+      }
+    },
+    {
+      "id": "WF-03",
+      "rank": 3,
+      "repo": "pydantic/pydantic-ai",
+      "url": "https://github.com/pydantic/pydantic-ai",
+      "version_sha": "a710693104df41d7b9ba1459b243667735b9641b",
+      "version_commit_date": "2026-12-13T03:51:22Z",
+      "checked_date": "2026-12-13",
+      "stars": 21672,
+      "license": "MIT",
+      "scores": {
+        "business": 4.5,
+        "hybrid": 5,
+        "recovery": 4,
+        "maintenance": 5
+      },
+      "score_total": 92.0,
+      "evidence_status": "源码或文档可见",
+      "implementation_test_status": "未由本研究代理运行，前3由主任务另作实测记录",
+      "mechanism": "以类型化Agent输出和校验器约束评审JSON；工具或委派完成分工，消息历史与Harness步骤持久化分开配置。",
+      "borrow": "把“证据、未知、修改建议、引用ID”定义成输出schema，非法或缺证据的结果先拒绝，再交给人工。",
+      "execution": {
+        "client": "Python SDK/Harness在本机，CLI或自建客户端",
+        "inference": "Ollama适配器调用本地服务；其他Provider走远端API",
+        "handoff": "Agent-as-tool、程序化委派或显式图；不是默认多Agent",
+        "data": "消息由应用保存；Harness StepPersistence或外部durable engine保存步骤；产物独立目录"
+      },
+      "model_modes": {
+        "manual": "模型字符串/Provider手动指定",
+        "automatic": "Model Router/Fallback等需配置，单纯字符串切换不是自动任务路由",
+        "multi_agent": "支持程序化多Agent，结构化输出不证明内容正确"
+      },
+      "boundary": "基础Agent.run不自动获得跨进程恢复。StepPersistence是Harness能力；Temporal/DBOS等是额外运行后端。结构校验通过不等于证据真实。",
+      "evidence": [
+        {
+          "title": "核验commit的README原件",
+          "url": "https://github.com/pydantic/pydantic-ai/blob/a710693104df41d7b9ba1459b243667735b9641b/README.md",
+          "claim": "上述机制与安装路径的版本化来源；不等于本次运行验证"
+        },
+        {
+          "title": "官方能力/运行文档",
+          "url": "https://pydantic.dev/docs/ai/models/ollama/",
+          "claim": "能力、接口与约束的公开原件；网页可随发布更新"
+        },
+        {
+          "title": "官方能力/运行文档",
+          "url": "https://pydantic.dev/docs/ai/harness/step-persistence/",
+          "claim": "能力、接口与约束的公开原件；网页可随发布更新"
+        }
+      ],
+      "diagram": {
+        "label": "机制示意，按一手资料重绘；不是真实运行轨迹",
+        "nodes": [
+          {
+            "id": "n0",
+            "label": "案例材料"
+          },
+          {
+            "id": "n1",
+            "label": "类型化抽取Agent"
+          },
+          {
+            "id": "n2",
+            "label": "独立审阅Agent"
+          },
+          {
+            "id": "n3",
+            "label": "schema与证据校验"
+          },
+          {
+            "id": "n4",
+            "label": "人工修改后导出"
+          }
+        ],
+        "edges": [
+          {
+            "from": "n0",
+            "to": "n1",
+            "label": ""
+          },
+          {
+            "from": "n1",
+            "to": "n2",
+            "label": ""
+          },
+          {
+            "from": "n2",
+            "to": "n3",
+            "label": ""
+          },
+          {
+            "from": "n3",
+            "to": "n4",
+            "label": ""
+          },
+          {
+            "from": "n3",
+            "to": "n1",
+            "label": "不合格重试"
+          }
+        ],
+        "mermaid": "flowchart LR\n  n0[\"案例材料\"]\n  n1[\"类型化抽取Agent\"]\n  n2[\"独立审阅Agent\"]\n  n3[\"schema与证据校验\"]\n  n4[\"人工修改后导出\"]\n  n0 --> n1\n  n1 --> n2\n  n2 --> n3\n  n3 --> n4\n  n3 -->|\"不合格重试\"| n1"
+      },
+      "screenshot": {
+        "status": "本研究代理未截取真实界面",
+        "entry": "https://pydantic.dev/pydantic-ai",
+        "version": "a710693104df41d7b9ba1459b243667735b9641b",
+        "note": "无截图时使用中文机制示意，不能把示意图标为实测UI"
+      },
+      "trial": {
+        "command": "uv run --python 3.12 --with-requirements trials/requirements.txt python trials/run_trials.py --engine pydantic --scenario normal",
+        "command_level": "本任务适配脚本，须与trials目录一同使用；由主任务补齐实测",
+        "input": "trials/sample.json：虚构座舱空调案例、来源ID S1–S5、未证实的效果主张；不是用户真实经历",
+        "action": "把相同材料和证据schema接入抽取→反证→人工退回→修订导出；先单模型再接本地/远程两个Provider。将模型ID、输入hash、runId和步骤输出写日志。",
+        "pass": "S1–S5引用存在；未证实效果保持未知；JSON结构通过；人工退回只改指定段；超时后保留已完成产物且没有重复最终写入。",
+        "limits": "凭证和服务先就绪；启动或import成功不算业务样题通过。命令未全部实跑，未锁定的包启动命令须按README固定版本再用于长期比较。",
+        "copy_instruction": "在隔离目录使用 pydantic/pydantic-ai（核验源码commit a710693104df41d7b9ba1459b243667735b9641b）复现 folio-case-review-v1。输入为 trials/sample.json 中明确标注虚构的座舱案例。先用单模型 qwen3:4b 生成 claims.json，再用该项目的 以类型化Agent输出和校验器约束评审JSON；工具或委派完成分工，消息历史与Harness步骤持久化分开配置。 实现抽取→反证→人工退回→修订导出。只在已有本地Ollama可用时调用；远端Provider没有独立凭证就标未验证，不提取浏览器登录信息。注入一次模型超时和一次人工退回，记录输入hash/runId、实际模型、耗时、原始响应、结构及语义结果、人工修改。通过条件为引用S1–S5可定位、效果未知不编造、已完成产物保留、只重跑退回步骤且最终写入不重复。启动或import成功不能标业务通过，不能把机制示意当真实日志。",
+        "environment": "先在独立venv/容器按项目官方文档安装；本任务runner需配套trials目录与requirements lock。公开启动命令中@latest是入口示例，不代表与核验commit完全同版本。"
+      },
+      "score_rationale": {
+        "business": "能承接本样题的抽取/反证/交付步骤；基础Agent.run不自动获得跨进程恢复",
+        "hybrid": "Ollama适配器调用本地服务；其他Provider走远端API；Model Router/Fallback等需配置，单纯字符串切换不是自动任务路由",
+        "recovery": "基础Agent.run不自动获得跨进程恢复。StepPersistence是Harness能力；Temporal/DBOS等是额外运行后端。结构校验通过不等于证据真实。",
+        "maintenance": "MIT；本次读取活动主仓库commit，未运行全部测试或审计插件。"
+      },
+      "runtime_validation": {
+        "status": "实测受限",
+        "tested_version": "pydantic-ai-slim 2.81.0",
+        "observed": "初版类型化JSON123.132秒完成但source_ids为空；v2新增来源约束182.179秒超时。新runner设置显式60秒总等待；类型化不证明来源正确。",
+        "not_proven": [
+          "远程调用",
+          "多Agent交接",
+          "原生durable恢复",
+          "业务价值优于基线"
+        ]
+      }
+    },
+    {
+      "id": "WF-04",
+      "rank": 4,
+      "repo": "agno-agi/agno",
+      "url": "https://github.com/agno-agi/agno",
+      "version_sha": "e699dd45f12f5f54b4570b9571e353c45611db53",
+      "version_commit_date": "2026-12-11T14:56:10Z",
+      "checked_date": "2026-12-13",
+      "stars": 43483,
+      "license": "Apache-2.0",
+      "scores": {
+        "business": 4.5,
+        "hybrid": 4.5,
+        "recovery": 4.5,
+        "maintenance": 5
+      },
+      "score_total": 91.0,
+      "evidence_status": "源码或文档可见",
+      "implementation_test_status": "未由本研究代理运行，前3由主任务另作实测记录",
+      "mechanism": "Agent、Team与Workflow由AgentOS运行；数据库保存会话，Durable Queue另管后台任务与重试预算。",
+      "borrow": "移植Idempotency-Key、attempt fencing与模型重试/队列重试分离，防止超时后重复覆盖产物。",
+      "execution": {
+        "client": "本机Python/AgentOS服务，浏览器或API作客户端",
+        "inference": "本地/远端模型由Provider设置",
+        "handoff": "Team协作与显式Workflow步骤",
+        "data": "会话数据库保存run；durable queue需支持契约的Postgres/Redis等，产物存储自行设定"
+      },
+      "model_modes": {
+        "manual": "每Agent选模型",
+        "automatic": "Team路由与Workflow条件可配置",
+        "multi_agent": "Agent/Team/Workflow职责分开"
+      },
+      "boundary": "官方Durable Queue默认max_attempts=1，崩溃明确失败而非自动重跑；提高次数可能重复工具副作用。不能拿默认SQLite会话存储冒充durable queue。",
+      "evidence": [
+        {
+          "title": "核验commit的README原件",
+          "url": "https://github.com/agno-agi/agno/blob/e699dd45f12f5f54b4570b9571e353c45611db53/README.md",
+          "claim": "上述机制与安装路径的版本化来源；不等于本次运行验证"
+        },
+        {
+          "title": "官方能力/运行文档",
+          "url": "https://docs.agno.com/agent-os/background-execution/durable-queue",
+          "claim": "能力、接口与约束的公开原件；网页可随发布更新"
+        }
+      ],
+      "diagram": {
+        "label": "机制示意，按一手资料重绘；不是真实运行轨迹",
+        "nodes": [
+          {
+            "id": "n0",
+            "label": "材料与幂等键"
+          },
+          {
+            "id": "n1",
+            "label": "抽取Team"
+          },
+          {
+            "id": "n2",
+            "label": "反证Workflow"
+          },
+          {
+            "id": "n3",
+            "label": "人工暂停"
+          },
+          {
+            "id": "n4",
+            "label": "持久run与产物"
+          }
+        ],
+        "edges": [
+          {
+            "from": "n0",
+            "to": "n1",
+            "label": ""
+          },
+          {
+            "from": "n1",
+            "to": "n2",
+            "label": ""
+          },
+          {
+            "from": "n2",
+            "to": "n3",
+            "label": ""
+          },
+          {
+            "from": "n3",
+            "to": "n4",
+            "label": ""
+          },
+          {
+            "from": "n2",
+            "to": "n2",
+            "label": "受预算约束重试"
+          }
+        ],
+        "mermaid": "flowchart LR\n  n0[\"材料与幂等键\"]\n  n1[\"抽取Team\"]\n  n2[\"反证Workflow\"]\n  n3[\"人工暂停\"]\n  n4[\"持久run与产物\"]\n  n0 --> n1\n  n1 --> n2\n  n2 --> n3\n  n3 --> n4\n  n2 -->|\"受预算约束重试\"| n2"
+      },
+      "screenshot": {
+        "status": "本研究代理未截取真实界面",
+        "entry": "https://docs.agno.com",
+        "version": "e699dd45f12f5f54b4570b9571e353c45611db53",
+        "note": "无截图时使用中文机制示意，不能把示意图标为实测UI"
+      },
+      "trial": {
+        "command": "uv run --with agno python -c \"import agno; print(agno.__file__)\"",
+        "command_level": "官方启动/SDK环境入口，之后按action配置样题",
+        "input": "trials/sample.json：虚构座舱空调案例、来源ID S1–S5、未证实的效果主张；不是用户真实经历",
+        "action": "把相同材料和证据schema接入抽取→反证→人工退回→修订导出；先单模型再接本地/远程两个Provider。将模型ID、输入hash、runId和步骤输出写日志。",
+        "pass": "S1–S5引用存在；未证实效果保持未知；JSON结构通过；人工退回只改指定段；超时后保留已完成产物且没有重复最终写入。",
+        "limits": "凭证和服务先就绪；启动或import成功不算业务样题通过。命令未全部实跑，未锁定的包启动命令须按README固定版本再用于长期比较。",
+        "copy_instruction": "在隔离目录使用 agno-agi/agno（核验源码commit e699dd45f12f5f54b4570b9571e353c45611db53）复现 folio-case-review-v1。输入为 trials/sample.json 中明确标注虚构的座舱案例。先用单模型 qwen3:4b 生成 claims.json，再用该项目的 Agent、Team与Workflow由AgentOS运行；数据库保存会话，Durable Queue另管后台任务与重试预算。 实现抽取→反证→人工退回→修订导出。只在已有本地Ollama可用时调用；远端Provider没有独立凭证就标未验证，不提取浏览器登录信息。注入一次模型超时和一次人工退回，记录输入hash/runId、实际模型、耗时、原始响应、结构及语义结果、人工修改。通过条件为引用S1–S5可定位、效果未知不编造、已完成产物保留、只重跑退回步骤且最终写入不重复。启动或import成功不能标业务通过，不能把机制示意当真实日志。",
+        "environment": "先在独立venv/容器按项目官方文档安装；本任务runner需配套trials目录与requirements lock。公开启动命令中@latest是入口示例，不代表与核验commit完全同版本。"
+      },
+      "score_rationale": {
+        "business": "能承接本样题的抽取/反证/交付步骤；官方Durable Queue默认max_attempts=1，崩溃明确失败而非自动重跑；提高次数可能重复工具副作用",
+        "hybrid": "本地/远端模型由Provider设置；Team路由与Workflow条件可配置",
+        "recovery": "官方Durable Queue默认max_attempts=1，崩溃明确失败而非自动重跑；提高次数可能重复工具副作用。不能拿默认SQLite会话存储冒充durable queue。",
+        "maintenance": "Apache-2.0；本次读取活动主仓库commit，未运行全部测试或审计插件。"
+      }
+    },
+    {
+      "id": "WF-05",
+      "rank": 5,
+      "repo": "run-llama/llama-agents",
+      "url": "https://github.com/run-llama/llama-agents",
+      "version_sha": "996c99429fed0e52b4e947c6f619eb30c1d6431f",
+      "version_commit_date": "2026-12-02T23:01:44Z",
+      "checked_date": "2026-12-13",
+      "stars": 474,
+      "license": "MIT",
+      "scores": {
+        "business": 4.5,
+        "hybrid": 4.5,
+        "recovery": 4.5,
+        "maintenance": 5
+      },
+      "score_total": 91.0,
+      "evidence_status": "源码或文档可见",
+      "implementation_test_status": "未由本研究代理运行，前3由主任务另作实测记录",
+      "mechanism": "事件驱动的async Python步骤处理文档抽取、校验与人工评审；可从函数扩展为WorkflowServer，durability为可插拔能力。",
+      "borrow": "用类型化事件连接证据抽取与审阅，先作为脚本嵌入既有项目，确有需要再加服务与协调后端。",
+      "execution": {
+        "client": "本机Python库，或本机WorkflowServer加客户端",
+        "inference": "模型集成决定Ollama/远端API；工作流库本身不提供推理",
+        "handoff": "步骤发出/消费事件，分支与循环显式",
+        "data": "Context/状态可文件保存恢复或接数据库；服务版另有持久配置"
+      },
+      "model_modes": {
+        "manual": "LLM步骤显式配置",
+        "automatic": "事件路由可按任务分支，模型选择另编写",
+        "multi_agent": "可构造多Agent，事件步骤本身不等于Agent"
+      },
+      "boundary": "旧名workflows-py已重定向llama-agents；LlamaParse等云文档服务不属于本机免费默认能力。持久协调和基础库要分开。",
+      "evidence": [
+        {
+          "title": "核验commit的README原件",
+          "url": "https://github.com/run-llama/llama-agents/blob/996c99429fed0e52b4e947c6f619eb30c1d6431f/README.md",
+          "claim": "上述机制与安装路径的版本化来源；不等于本次运行验证"
+        },
+        {
+          "title": "官方能力/运行文档",
+          "url": "https://developers.llamaindex.ai/python/llamaagents/workflows/",
+          "claim": "能力、接口与约束的公开原件；网页可随发布更新"
+        }
+      ],
+      "diagram": {
+        "label": "机制示意，按一手资料重绘；不是真实运行轨迹",
+        "nodes": [
+          {
+            "id": "n0",
+            "label": "文档事件"
+          },
+          {
+            "id": "n1",
+            "label": "抽取step"
+          },
+          {
+            "id": "n2",
+            "label": "校验step"
+          },
+          {
+            "id": "n3",
+            "label": "HumanResponse事件"
+          },
+          {
+            "id": "n4",
+            "label": "报告StopEvent"
+          }
+        ],
+        "edges": [
+          {
+            "from": "n0",
+            "to": "n1",
+            "label": ""
+          },
+          {
+            "from": "n1",
+            "to": "n2",
+            "label": ""
+          },
+          {
+            "from": "n2",
+            "to": "n3",
+            "label": ""
+          },
+          {
+            "from": "n3",
+            "to": "n4",
+            "label": ""
+          },
+          {
+            "from": "n2",
+            "to": "n1",
+            "label": "补证事件"
+          }
+        ],
+        "mermaid": "flowchart LR\n  n0[\"文档事件\"]\n  n1[\"抽取step\"]\n  n2[\"校验step\"]\n  n3[\"HumanResponse事件\"]\n  n4[\"报告StopEvent\"]\n  n0 --> n1\n  n1 --> n2\n  n2 --> n3\n  n3 --> n4\n  n2 -->|\"补证事件\"| n1"
+      },
+      "screenshot": {
+        "status": "本研究代理未截取真实界面",
+        "entry": "https://www.llamaindex.ai/",
+        "version": "996c99429fed0e52b4e947c6f619eb30c1d6431f",
+        "note": "无截图时使用中文机制示意，不能把示意图标为实测UI"
+      },
+      "trial": {
+        "command": "uv run --with llama-index-workflows python -c \"from workflows import Workflow; print(Workflow.__name__)\"",
+        "command_level": "官方启动/SDK环境入口，之后按action配置样题",
+        "input": "trials/sample.json：虚构座舱空调案例、来源ID S1–S5、未证实的效果主张；不是用户真实经历",
+        "action": "把相同材料和证据schema接入抽取→反证→人工退回→修订导出；先单模型再接本地/远程两个Provider。将模型ID、输入hash、runId和步骤输出写日志。",
+        "pass": "S1–S5引用存在；未证实效果保持未知；JSON结构通过；人工退回只改指定段；超时后保留已完成产物且没有重复最终写入。",
+        "limits": "凭证和服务先就绪；启动或import成功不算业务样题通过。命令未全部实跑，未锁定的包启动命令须按README固定版本再用于长期比较。",
+        "copy_instruction": "在隔离目录使用 run-llama/llama-agents（核验源码commit 996c99429fed0e52b4e947c6f619eb30c1d6431f）复现 folio-case-review-v1。输入为 trials/sample.json 中明确标注虚构的座舱案例。先用单模型 qwen3:4b 生成 claims.json，再用该项目的 事件驱动的async Python步骤处理文档抽取、校验与人工评审；可从函数扩展为WorkflowServer，durability为可插拔能力。 实现抽取→反证→人工退回→修订导出。只在已有本地Ollama可用时调用；远端Provider没有独立凭证就标未验证，不提取浏览器登录信息。注入一次模型超时和一次人工退回，记录输入hash/runId、实际模型、耗时、原始响应、结构及语义结果、人工修改。通过条件为引用S1–S5可定位、效果未知不编造、已完成产物保留、只重跑退回步骤且最终写入不重复。启动或import成功不能标业务通过，不能把机制示意当真实日志。",
+        "environment": "先在独立venv/容器按项目官方文档安装；本任务runner需配套trials目录与requirements lock。公开启动命令中@latest是入口示例，不代表与核验commit完全同版本。"
+      },
+      "score_rationale": {
+        "business": "能承接本样题的抽取/反证/交付步骤；旧名workflows-py已重定向llama-agents；LlamaParse等云文档服务不属于本机免费默认能力",
+        "hybrid": "模型集成决定Ollama/远端API；工作流库本身不提供推理；事件路由可按任务分支，模型选择另编写",
+        "recovery": "旧名workflows-py已重定向llama-agents；LlamaParse等云文档服务不属于本机免费默认能力。持久协调和基础库要分开。",
+        "maintenance": "MIT；本次读取活动主仓库commit，未运行全部测试或审计插件。"
+      }
+    },
+    {
+      "id": "WF-06",
+      "rank": 6,
+      "repo": "microsoft/agent-framework",
+      "url": "https://github.com/microsoft/agent-framework",
+      "version_sha": "b9385bb774ec1d3a19d736606c38618cc4c75f21",
+      "version_commit_date": "2026-12-12T08:48:06Z",
+      "checked_date": "2026-12-13",
+      "stars": 318,
+      "license": "MIT",
+      "scores": {
+        "business": 4.5,
+        "hybrid": 4.5,
+        "recovery": 4.5,
+        "maintenance": 5
+      },
+      "score_total": 91.0,
+      "evidence_status": "源码或文档可见",
+      "implementation_test_status": "未由本研究代理运行，前3由主任务另作实测记录",
+      "mechanism": "Python/.NET框架提供顺序、并发、handoff与群组图，工作流checkpoint、streaming与人工介入。",
+      "borrow": "把设计研究者、反证者与交付者建成明确executor，交接只传所需证据包与版本号。",
+      "execution": {
+        "client": "本机Python/.NET进程；DevUI或自建客户端",
+        "inference": "Provider决定本地或远程，OpenAI兼容端点须验证功能支持",
+        "handoff": "executor图和handoff/group模式",
+        "data": "持久后端与会话存储需配置；Azure durable扩展属于另外部署选择"
+      },
+      "model_modes": {
+        "manual": "每Agent显式模型配置",
+        "automatic": "路由executor/条件边可实现自动任务分派",
+        "multi_agent": "原生工作流支持多Agent模式"
+      },
+      "boundary": "基础包、实验lab包和Durable扩展的能力不同；不能把Azure托管样例当作零配置本机可用。",
+      "evidence": [
+        {
+          "title": "核验commit的README原件",
+          "url": "https://github.com/microsoft/agent-framework/blob/b9385bb774ec1d3a19d736606c38618cc4c75f21/README.md",
+          "claim": "上述机制与安装路径的版本化来源；不等于本次运行验证"
+        },
+        {
+          "title": "官方能力/运行文档",
+          "url": "https://github.com/microsoft/agent-framework/tree/main/python/samples",
+          "claim": "能力、接口与约束的公开原件；网页可随发布更新"
+        }
+      ],
+      "diagram": {
+        "label": "机制示意，按一手资料重绘；不是真实运行轨迹",
+        "nodes": [
+          {
+            "id": "n0",
+            "label": "案例输入"
+          },
+          {
+            "id": "n1",
+            "label": "Sequential抽取"
+          },
+          {
+            "id": "n2",
+            "label": "Concurrent反证"
+          },
+          {
+            "id": "n3",
+            "label": "Human-in-loop"
+          },
+          {
+            "id": "n4",
+            "label": "交付executor"
+          }
+        ],
+        "edges": [
+          {
+            "from": "n0",
+            "to": "n1",
+            "label": ""
+          },
+          {
+            "from": "n1",
+            "to": "n2",
+            "label": ""
+          },
+          {
+            "from": "n2",
+            "to": "n3",
+            "label": ""
+          },
+          {
+            "from": "n3",
+            "to": "n4",
+            "label": ""
+          }
+        ],
+        "mermaid": "flowchart LR\n  n0[\"案例输入\"]\n  n1[\"Sequential抽取\"]\n  n2[\"Concurrent反证\"]\n  n3[\"Human-in-loop\"]\n  n4[\"交付executor\"]\n  n0 --> n1\n  n1 --> n2\n  n2 --> n3\n  n3 --> n4"
+      },
+      "screenshot": {
+        "status": "本研究代理未截取真实界面",
+        "entry": "https://aka.ms/agent-framework",
+        "version": "b9385bb774ec1d3a19d736606c38618cc4c75f21",
+        "note": "无截图时使用中文机制示意，不能把示意图标为实测UI"
+      },
+      "trial": {
+        "command": "uv run --with agent-framework python -c \"import agent_framework; print(agent_framework.__file__)\"",
+        "command_level": "官方启动/SDK环境入口，之后按action配置样题",
+        "input": "trials/sample.json：虚构座舱空调案例、来源ID S1–S5、未证实的效果主张；不是用户真实经历",
+        "action": "把相同材料和证据schema接入抽取→反证→人工退回→修订导出；先单模型再接本地/远程两个Provider。将模型ID、输入hash、runId和步骤输出写日志。",
+        "pass": "S1–S5引用存在；未证实效果保持未知；JSON结构通过；人工退回只改指定段；超时后保留已完成产物且没有重复最终写入。",
+        "limits": "凭证和服务先就绪；启动或import成功不算业务样题通过。命令未全部实跑，未锁定的包启动命令须按README固定版本再用于长期比较。",
+        "copy_instruction": "在隔离目录使用 microsoft/agent-framework（核验源码commit b9385bb774ec1d3a19d736606c38618cc4c75f21）复现 folio-case-review-v1。输入为 trials/sample.json 中明确标注虚构的座舱案例。先用单模型 qwen3:4b 生成 claims.json，再用该项目的 Python/.NET框架提供顺序、并发、handoff与群组图，工作流checkpoint、streaming与人工介入。 实现抽取→反证→人工退回→修订导出。只在已有本地Ollama可用时调用；远端Provider没有独立凭证就标未验证，不提取浏览器登录信息。注入一次模型超时和一次人工退回，记录输入hash/runId、实际模型、耗时、原始响应、结构及语义结果、人工修改。通过条件为引用S1–S5可定位、效果未知不编造、已完成产物保留、只重跑退回步骤且最终写入不重复。启动或import成功不能标业务通过，不能把机制示意当真实日志。",
+        "environment": "先在独立venv/容器按项目官方文档安装；本任务runner需配套trials目录与requirements lock。公开启动命令中@latest是入口示例，不代表与核验commit完全同版本。"
+      },
+      "score_rationale": {
+        "business": "能承接本样题的抽取/反证/交付步骤；基础包、实验lab包和Durable扩展的能力不同；不能把Azure托管样例当作零配置本机可用",
+        "hybrid": "Provider决定本地或远程，OpenAI兼容端点须验证功能支持；路由executor/条件边可实现自动任务分派",
+        "recovery": "基础包、实验lab包和Durable扩展的能力不同；不能把Azure托管样例当作零配置本机可用。",
+        "maintenance": "MIT；本次读取活动主仓库commit，未运行全部测试或审计插件。"
+      }
+    },
+    {
+      "id": "WF-07",
+      "rank": 7,
+      "repo": "mastra-ai/mastra",
+      "url": "https://github.com/mastra-ai/mastra",
+      "version_sha": "1c97f4e823ea0df241ac136142205e035b0cc820",
+      "version_commit_date": "2026-12-13T06:23:22Z",
+      "checked_date": "2026-12-13",
+      "stars": 30165,
+      "license": "Apache-2.0 core；ee目录为企业许可",
+      "scores": {
+        "business": 4.5,
+        "hybrid": 4.5,
+        "recovery": 4.5,
+        "maintenance": 4.5
+      },
+      "score_total": 90.0,
+      "evidence_status": "源码或文档可见",
+      "implementation_test_status": "未由本研究代理运行，前3由主任务另作实测记录",
+      "mechanism": "TypeScript Agent与.then/.branch/.parallel工作流；suspend保存snapshot，配置存储后按runId/step恢复。",
+      "borrow": "把退回理由、被退回step、输入版本与resumeSchema一起保存，审阅后只恢复该步骤。",
+      "execution": {
+        "client": "本机Node/TypeScript与Mastra Studio，本地开发界面",
+        "inference": "模型Provider/兼容路由决定推理位置",
+        "handoff": "Agent工具与图步骤、显式条件和并行分支",
+        "data": "配置的storage保存memory与workflow snapshot；导出文件由应用管理"
+      },
+      "model_modes": {
+        "manual": "Provider模型ID手动指定",
+        "automatic": "显式路由策略可自动挑模型；统一Provider接口不等于任务路由",
+        "multi_agent": "支持Agent与subagent/图协作"
+      },
+      "boundary": "核心Apache-2.0，ee目录适用企业许可。持久恢复依赖正确storage；不能只调用suspend就宣称能跨重启恢复。",
+      "evidence": [
+        {
+          "title": "核验commit的README原件",
+          "url": "https://github.com/mastra-ai/mastra/blob/1c97f4e823ea0df241ac136142205e035b0cc820/README.md",
+          "claim": "上述机制与安装路径的版本化来源；不等于本次运行验证"
+        },
+        {
+          "title": "官方能力/运行文档",
+          "url": "https://mastra.ai/docs/workflows/suspend-and-resume",
+          "claim": "能力、接口与约束的公开原件；网页可随发布更新"
+        }
+      ],
+      "diagram": {
+        "label": "机制示意，按一手资料重绘；不是真实运行轨迹",
+        "nodes": [
+          {
+            "id": "n0",
+            "label": "案例输入"
+          },
+          {
+            "id": "n1",
+            "label": "证据Agent"
+          },
+          {
+            "id": "n2",
+            "label": "并行质疑"
+          },
+          {
+            "id": "n3",
+            "label": "suspend评审"
+          },
+          {
+            "id": "n4",
+            "label": "按step resume"
+          }
+        ],
+        "edges": [
+          {
+            "from": "n0",
+            "to": "n1",
+            "label": ""
+          },
+          {
+            "from": "n1",
+            "to": "n2",
+            "label": ""
+          },
+          {
+            "from": "n2",
+            "to": "n3",
+            "label": ""
+          },
+          {
+            "from": "n3",
+            "to": "n4",
+            "label": ""
+          }
+        ],
+        "mermaid": "flowchart LR\n  n0[\"案例输入\"]\n  n1[\"证据Agent\"]\n  n2[\"并行质疑\"]\n  n3[\"suspend评审\"]\n  n4[\"按step resume\"]\n  n0 --> n1\n  n1 --> n2\n  n2 --> n3\n  n3 --> n4"
+      },
+      "screenshot": {
+        "status": "本研究代理未截取真实界面",
+        "entry": "https://mastra.ai",
+        "version": "1c97f4e823ea0df241ac136142205e035b0cc820",
+        "note": "无截图时使用中文机制示意，不能把示意图标为实测UI"
+      },
+      "trial": {
+        "command": "npm create mastra@latest folio-review -- --llm openai",
+        "command_level": "官方启动/SDK环境入口，之后按action配置样题",
+        "input": "trials/sample.json：虚构座舱空调案例、来源ID S1–S5、未证实的效果主张；不是用户真实经历",
+        "action": "把相同材料和证据schema接入抽取→反证→人工退回→修订导出；先单模型再接本地/远程两个Provider。将模型ID、输入hash、runId和步骤输出写日志。",
+        "pass": "S1–S5引用存在；未证实效果保持未知；JSON结构通过；人工退回只改指定段；超时后保留已完成产物且没有重复最终写入。",
+        "limits": "凭证和服务先就绪；启动或import成功不算业务样题通过。命令未全部实跑，未锁定的包启动命令须按README固定版本再用于长期比较。",
+        "copy_instruction": "在隔离目录使用 mastra-ai/mastra（核验源码commit 1c97f4e823ea0df241ac136142205e035b0cc820）复现 folio-case-review-v1。输入为 trials/sample.json 中明确标注虚构的座舱案例。先用单模型 qwen3:4b 生成 claims.json，再用该项目的 TypeScript Agent与.then/.branch/.parallel工作流；suspend保存snapshot，配置存储后按runId/step恢复。 实现抽取→反证→人工退回→修订导出。只在已有本地Ollama可用时调用；远端Provider没有独立凭证就标未验证，不提取浏览器登录信息。注入一次模型超时和一次人工退回，记录输入hash/runId、实际模型、耗时、原始响应、结构及语义结果、人工修改。通过条件为引用S1–S5可定位、效果未知不编造、已完成产物保留、只重跑退回步骤且最终写入不重复。启动或import成功不能标业务通过，不能把机制示意当真实日志。",
+        "environment": "先在独立venv/容器按项目官方文档安装；本任务runner需配套trials目录与requirements lock。公开启动命令中@latest是入口示例，不代表与核验commit完全同版本。"
+      },
+      "score_rationale": {
+        "business": "能承接本样题的抽取/反证/交付步骤；核心Apache-2.0，ee目录适用企业许可",
+        "hybrid": "模型Provider/兼容路由决定推理位置；显式路由策略可自动挑模型；统一Provider接口不等于任务路由",
+        "recovery": "核心Apache-2.0，ee目录适用企业许可。持久恢复依赖正确storage；不能只调用suspend就宣称能跨重启恢复。",
+        "maintenance": "Apache-2.0 core；ee目录为企业许可；本次读取活动主仓库commit，未运行全部测试或审计插件。"
+      }
+    },
+    {
+      "id": "WF-08",
+      "rank": 8,
+      "repo": "crewAIInc/crewAI",
+      "url": "https://github.com/crewAIInc/crewAI",
+      "version_sha": "a3bed5bab0c9905644b5e0bd63b1ab06cf0bb150",
+      "version_commit_date": "2026-12-12T07:39:14Z",
+      "checked_date": "2026-12-13",
+      "stars": 61814,
+      "license": "MIT",
+      "scores": {
+        "business": 4.5,
+        "hybrid": 4.5,
+        "recovery": 4,
+        "maintenance": 5
+      },
+      "score_total": 89.0,
+      "evidence_status": "源码或文档可见",
+      "implementation_test_status": "未由本研究代理运行，前3由主任务另作实测记录",
+      "mechanism": "Crew分配角色任务，Flows用确定性控制连接Agent；支持结构化输出、人工输入与持久/checkpoint模式。",
+      "borrow": "先用Flow固定预算与状态，再让Crew处理开放判断；避免只靠角色prompt决定是否完成。",
+      "execution": {
+        "client": "本机Python CLI/Flow运行；可另接管理平台",
+        "inference": "每角色可接Ollama/LM Studio或远程LLM",
+        "handoff": "Crew任务上下文、工具、Flow状态交接",
+        "data": "本地输出目录及持久配置保存状态；企业托管观测另算"
+      },
+      "model_modes": {
+        "manual": "角色LLM配置",
+        "automatic": "条件Flow与manager可分工，任务路由须设计",
+        "multi_agent": "Crew为多Agent，Flow可含纯确定性步骤"
+      },
+      "boundary": "多Agent可能放大同源偏差；未运行任务不能由Crew数量或角色名证明。人类验收与外部证据仍须独立。",
+      "evidence": [
+        {
+          "title": "核验commit的README原件",
+          "url": "https://github.com/crewAIInc/crewAI/blob/a3bed5bab0c9905644b5e0bd63b1ab06cf0bb150/README.md",
+          "claim": "上述机制与安装路径的版本化来源；不等于本次运行验证"
+        },
+        {
+          "title": "官方能力/运行文档",
+          "url": "https://docs.crewai.com/en/learn/llm-connections",
+          "claim": "能力、接口与约束的公开原件；网页可随发布更新"
+        },
+        {
+          "title": "官方能力/运行文档",
+          "url": "https://docs.crewai.com/en/learn/human-input-on-execution",
+          "claim": "能力、接口与约束的公开原件；网页可随发布更新"
+        }
+      ],
+      "diagram": {
+        "label": "机制示意，按一手资料重绘；不是真实运行轨迹",
+        "nodes": [
+          {
+            "id": "n0",
+            "label": "材料状态"
+          },
+          {
+            "id": "n1",
+            "label": "研究Crew"
+          },
+          {
+            "id": "n2",
+            "label": "反证Crew"
+          },
+          {
+            "id": "n3",
+            "label": "Flow人工关口"
+          },
+          {
+            "id": "n4",
+            "label": "导出任务"
+          }
+        ],
+        "edges": [
+          {
+            "from": "n0",
+            "to": "n1",
+            "label": ""
+          },
+          {
+            "from": "n1",
+            "to": "n2",
+            "label": ""
+          },
+          {
+            "from": "n2",
+            "to": "n3",
+            "label": ""
+          },
+          {
+            "from": "n3",
+            "to": "n4",
+            "label": ""
+          }
+        ],
+        "mermaid": "flowchart LR\n  n0[\"材料状态\"]\n  n1[\"研究Crew\"]\n  n2[\"反证Crew\"]\n  n3[\"Flow人工关口\"]\n  n4[\"导出任务\"]\n  n0 --> n1\n  n1 --> n2\n  n2 --> n3\n  n3 --> n4"
+      },
+      "screenshot": {
+        "status": "本研究代理未截取真实界面",
+        "entry": "https://crewai.com",
+        "version": "a3bed5bab0c9905644b5e0bd63b1ab06cf0bb150",
+        "note": "无截图时使用中文机制示意，不能把示意图标为实测UI"
+      },
+      "trial": {
+        "command": "uvx crewai create crew folio_review",
+        "command_level": "官方启动/SDK环境入口，之后按action配置样题",
+        "input": "trials/sample.json：虚构座舱空调案例、来源ID S1–S5、未证实的效果主张；不是用户真实经历",
+        "action": "把相同材料和证据schema接入抽取→反证→人工退回→修订导出；先单模型再接本地/远程两个Provider。将模型ID、输入hash、runId和步骤输出写日志。",
+        "pass": "S1–S5引用存在；未证实效果保持未知；JSON结构通过；人工退回只改指定段；超时后保留已完成产物且没有重复最终写入。",
+        "limits": "凭证和服务先就绪；启动或import成功不算业务样题通过。命令未全部实跑，未锁定的包启动命令须按README固定版本再用于长期比较。",
+        "copy_instruction": "在隔离目录使用 crewAIInc/crewAI（核验源码commit a3bed5bab0c9905644b5e0bd63b1ab06cf0bb150）复现 folio-case-review-v1。输入为 trials/sample.json 中明确标注虚构的座舱案例。先用单模型 qwen3:4b 生成 claims.json，再用该项目的 Crew分配角色任务，Flows用确定性控制连接Agent；支持结构化输出、人工输入与持久/checkpoint模式。 实现抽取→反证→人工退回→修订导出。只在已有本地Ollama可用时调用；远端Provider没有独立凭证就标未验证，不提取浏览器登录信息。注入一次模型超时和一次人工退回，记录输入hash/runId、实际模型、耗时、原始响应、结构及语义结果、人工修改。通过条件为引用S1–S5可定位、效果未知不编造、已完成产物保留、只重跑退回步骤且最终写入不重复。启动或import成功不能标业务通过，不能把机制示意当真实日志。",
+        "environment": "先在独立venv/容器按项目官方文档安装；本任务runner需配套trials目录与requirements lock。公开启动命令中@latest是入口示例，不代表与核验commit完全同版本。"
+      },
+      "score_rationale": {
+        "business": "能承接本样题的抽取/反证/交付步骤；多Agent可能放大同源偏差；未运行任务不能由Crew数量或角色名证明",
+        "hybrid": "每角色可接Ollama/LM Studio或远程LLM；条件Flow与manager可分工，任务路由须设计",
+        "recovery": "多Agent可能放大同源偏差；未运行任务不能由Crew数量或角色名证明。人类验收与外部证据仍须独立。",
+        "maintenance": "MIT；本次读取活动主仓库commit，未运行全部测试或审计插件。"
+      }
+    },
+    {
+      "id": "WF-09",
+      "rank": 9,
+      "repo": "deepset-ai/haystack",
+      "url": "https://github.com/deepset-ai/haystack",
+      "version_sha": "ec258fcb9d152cf5cc2fd0e3ce19c053dfd8ec72",
+      "version_commit_date": "2026-12-11T15:25:35Z",
+      "checked_date": "2026-12-13",
+      "stars": 27215,
+      "license": "Apache-2.0",
+      "scores": {
+        "business": 4.5,
+        "hybrid": 4.5,
+        "recovery": 3.5,
+        "maintenance": 5
+      },
+      "score_total": 87.0,
+      "evidence_status": "源码或文档可见",
+      "implementation_test_status": "未由本研究代理运行，前3由主任务另作实测记录",
+      "mechanism": "组件Pipeline显式组织检索、路由、生成与验证；Agent工具可与模块化上下文流水线组合。",
+      "borrow": "先固定证据检索与引用ID，再把生成结果交给validator；失败返回检索或补证而非直接美化文案。",
+      "execution": {
+        "client": "本机Python Pipeline；Hayhooks可暴露REST/MCP",
+        "inference": "模型组件/Ollama集成或远端服务",
+        "handoff": "typed组件输入输出与路由、Agent工具",
+        "data": "DocumentStore和日志由所选集成保存；Pipeline定义可序列化，进程中间状态恢复需另核"
+      },
+      "model_modes": {
+        "manual": "组件模型手动配置",
+        "automatic": "Router/条件组件可实现任务路径选择",
+        "multi_agent": "Agent可用工具，Pipeline不自动成为多Agent"
+      },
+      "boundary": "序列化Pipeline定义不等于持久化每次run检查点；复杂恢复需显式设计。更适合证据RAG而非开箱作品集编辑器。",
+      "evidence": [
+        {
+          "title": "核验commit的README原件",
+          "url": "https://github.com/deepset-ai/haystack/blob/ec258fcb9d152cf5cc2fd0e3ce19c053dfd8ec72/README.md",
+          "claim": "上述机制与安装路径的版本化来源；不等于本次运行验证"
+        },
+        {
+          "title": "官方能力/运行文档",
+          "url": "https://docs.haystack.deepset.ai/docs/intro",
+          "claim": "能力、接口与约束的公开原件；网页可随发布更新"
+        }
+      ],
+      "diagram": {
+        "label": "机制示意，按一手资料重绘；不是真实运行轨迹",
+        "nodes": [
+          {
+            "id": "n0",
+            "label": "材料与引用ID"
+          },
+          {
+            "id": "n1",
+            "label": "DocumentStore检索"
+          },
+          {
+            "id": "n2",
+            "label": "生成组件"
+          },
+          {
+            "id": "n3",
+            "label": "Validator/Router"
+          },
+          {
+            "id": "n4",
+            "label": "证据化评审包"
+          }
+        ],
+        "edges": [
+          {
+            "from": "n0",
+            "to": "n1",
+            "label": ""
+          },
+          {
+            "from": "n1",
+            "to": "n2",
+            "label": ""
+          },
+          {
+            "from": "n2",
+            "to": "n3",
+            "label": ""
+          },
+          {
+            "from": "n3",
+            "to": "n4",
+            "label": ""
+          },
+          {
+            "from": "n3",
+            "to": "n1",
+            "label": "证据不足"
+          }
+        ],
+        "mermaid": "flowchart LR\n  n0[\"材料与引用ID\"]\n  n1[\"DocumentStore检索\"]\n  n2[\"生成组件\"]\n  n3[\"Validator/Router\"]\n  n4[\"证据化评审包\"]\n  n0 --> n1\n  n1 --> n2\n  n2 --> n3\n  n3 --> n4\n  n3 -->|\"证据不足\"| n1"
+      },
+      "screenshot": {
+        "status": "本研究代理未截取真实界面",
+        "entry": "https://haystack.deepset.ai",
+        "version": "ec258fcb9d152cf5cc2fd0e3ce19c053dfd8ec72",
+        "note": "无截图时使用中文机制示意，不能把示意图标为实测UI"
+      },
+      "trial": {
+        "command": "uv run --with haystack-ai python -c \"from haystack import Pipeline; print(Pipeline.__name__)\"",
+        "command_level": "官方启动/SDK环境入口，之后按action配置样题",
+        "input": "trials/sample.json：虚构座舱空调案例、来源ID S1–S5、未证实的效果主张；不是用户真实经历",
+        "action": "把相同材料和证据schema接入抽取→反证→人工退回→修订导出；先单模型再接本地/远程两个Provider。将模型ID、输入hash、runId和步骤输出写日志。",
+        "pass": "S1–S5引用存在；未证实效果保持未知；JSON结构通过；人工退回只改指定段；超时后保留已完成产物且没有重复最终写入。",
+        "limits": "凭证和服务先就绪；启动或import成功不算业务样题通过。命令未全部实跑，未锁定的包启动命令须按README固定版本再用于长期比较。",
+        "copy_instruction": "在隔离目录使用 deepset-ai/haystack（核验源码commit ec258fcb9d152cf5cc2fd0e3ce19c053dfd8ec72）复现 folio-case-review-v1。输入为 trials/sample.json 中明确标注虚构的座舱案例。先用单模型 qwen3:4b 生成 claims.json，再用该项目的 组件Pipeline显式组织检索、路由、生成与验证；Agent工具可与模块化上下文流水线组合。 实现抽取→反证→人工退回→修订导出。只在已有本地Ollama可用时调用；远端Provider没有独立凭证就标未验证，不提取浏览器登录信息。注入一次模型超时和一次人工退回，记录输入hash/runId、实际模型、耗时、原始响应、结构及语义结果、人工修改。通过条件为引用S1–S5可定位、效果未知不编造、已完成产物保留、只重跑退回步骤且最终写入不重复。启动或import成功不能标业务通过，不能把机制示意当真实日志。",
+        "environment": "先在独立venv/容器按项目官方文档安装；本任务runner需配套trials目录与requirements lock。公开启动命令中@latest是入口示例，不代表与核验commit完全同版本。"
+      },
+      "score_rationale": {
+        "business": "能承接本样题的抽取/反证/交付步骤；序列化Pipeline定义不等于持久化每次run检查点；复杂恢复需显式设计",
+        "hybrid": "模型组件/Ollama集成或远端服务；Router/条件组件可实现任务路径选择",
+        "recovery": "已见运行/消息/观测或导出接口，未证明完整跨进程checkpoint与幂等恢复。序列化Pipeline定义不等于持久化每次run检查点；复杂恢复需显式设计。更适合证据RAG而非开箱作品集编辑器。",
+        "maintenance": "Apache-2.0；本次读取活动主仓库commit，未运行全部测试或审计插件。"
+      }
+    },
+    {
+      "id": "WF-10",
+      "rank": 10,
+      "repo": "n8n-io/n8n",
+      "url": "https://github.com/n8n-io/n8n",
+      "version_sha": "62f9362faa80d5e1bc160641f6c78eebc75050ef",
+      "version_commit_date": "2026-12-13T02:35:50Z",
+      "checked_date": "2026-12-13",
+      "stars": 214006,
+      "license": "Sustainable Use License / Enterprise，fair-code",
+      "scores": {
+        "business": 4.5,
+        "hybrid": 4.5,
+        "recovery": 4.5,
+        "maintenance": 2.5
+      },
+      "score_total": 86.0,
+      "evidence_status": "源码或文档可见",
+      "implementation_test_status": "未由本研究代理运行，前3由主任务另作实测记录",
+      "mechanism": "自托管画布把文件、模型调用、条件、Wait与外部工具连接；执行记录可定位失败节点并重试。",
+      "borrow": "移植执行ID、Wait人工回执、Error Workflow；写入产物前以材料hash/runId检查重复。",
+      "execution": {
+        "client": "本机Docker/Node服务加浏览器编辑器",
+        "inference": "Ollama本地或远端模型节点/HTTP；自托管不等于所有连接器本地",
+        "handoff": "节点数据、子工作流与AI Agent工具交接",
+        "data": "持久volume与数据库保存配置/执行记录；原文件路径/二进制存储另设"
+      },
+      "model_modes": {
+        "manual": "节点手动切模型",
+        "automatic": "条件分支/路由器可实现自动选模型",
+        "multi_agent": "AI Agent节点可调用工具/子工作流，不把每个节点都称Agent"
+      },
+      "boundary": "Sustainable Use与Enterprise为fair-code/源码可见许可，非普通MIT。retry可能从前面重做，外部写入必须幂等；本次不发送邮件或消息。",
+      "evidence": [
+        {
+          "title": "核验commit的README原件",
+          "url": "https://github.com/n8n-io/n8n/blob/62f9362faa80d5e1bc160641f6c78eebc75050ef/README.md",
+          "claim": "上述机制与安装路径的版本化来源；不等于本次运行验证"
+        },
+        {
+          "title": "官方能力/运行文档",
+          "url": "https://docs.n8n.io/build/flow-logic/wait.md",
+          "claim": "能力、接口与约束的公开原件；网页可随发布更新"
+        },
+        {
+          "title": "官方能力/运行文档",
+          "url": "https://docs.n8n.io/deploy/host-n8n/deploy-with-the-ai-starter-kit.md",
+          "claim": "能力、接口与约束的公开原件；网页可随发布更新"
+        }
+      ],
+      "diagram": {
+        "label": "机制示意，按一手资料重绘；不是真实运行轨迹",
+        "nodes": [
+          {
+            "id": "n0",
+            "label": "本地文件触发"
+          },
+          {
+            "id": "n1",
+            "label": "抽取模型节点"
+          },
+          {
+            "id": "n2",
+            "label": "反证与IF"
+          },
+          {
+            "id": "n3",
+            "label": "Wait人工回执"
+          },
+          {
+            "id": "n4",
+            "label": "幂等写出"
+          }
+        ],
+        "edges": [
+          {
+            "from": "n0",
+            "to": "n1",
+            "label": ""
+          },
+          {
+            "from": "n1",
+            "to": "n2",
+            "label": ""
+          },
+          {
+            "from": "n2",
+            "to": "n3",
+            "label": ""
+          },
+          {
+            "from": "n3",
+            "to": "n4",
+            "label": ""
+          },
+          {
+            "from": "n2",
+            "to": "n2",
+            "label": "Error Workflow"
+          }
+        ],
+        "mermaid": "flowchart LR\n  n0[\"本地文件触发\"]\n  n1[\"抽取模型节点\"]\n  n2[\"反证与IF\"]\n  n3[\"Wait人工回执\"]\n  n4[\"幂等写出\"]\n  n0 --> n1\n  n1 --> n2\n  n2 --> n3\n  n3 --> n4\n  n2 -->|\"Error Workflow\"| n2"
+      },
+      "screenshot": {
+        "status": "本研究代理未截取真实界面",
+        "entry": "https://n8n.io",
+        "version": "62f9362faa80d5e1bc160641f6c78eebc75050ef",
+        "note": "无截图时使用中文机制示意，不能把示意图标为实测UI"
+      },
+      "trial": {
+        "command": "docker run --rm -it -p 127.0.0.1:5678:5678 -v folio_n8n:/home/node/.n8n docker.n8n.io/n8nio/n8n",
+        "command_level": "官方启动/SDK环境入口，之后按action配置样题",
+        "input": "trials/sample.json：虚构座舱空调案例、来源ID S1–S5、未证实的效果主张；不是用户真实经历",
+        "action": "把相同材料和证据schema接入抽取→反证→人工退回→修订导出；先单模型再接本地/远程两个Provider。将模型ID、输入hash、runId和步骤输出写日志。",
+        "pass": "S1–S5引用存在；未证实效果保持未知；JSON结构通过；人工退回只改指定段；超时后保留已完成产物且没有重复最终写入。",
+        "limits": "凭证和服务先就绪；启动或import成功不算业务样题通过。命令未全部实跑，未锁定的包启动命令须按README固定版本再用于长期比较。",
+        "copy_instruction": "在隔离目录使用 n8n-io/n8n（核验源码commit 62f9362faa80d5e1bc160641f6c78eebc75050ef）复现 folio-case-review-v1。输入为 trials/sample.json 中明确标注虚构的座舱案例。先用单模型 qwen3:4b 生成 claims.json，再用该项目的 自托管画布把文件、模型调用、条件、Wait与外部工具连接；执行记录可定位失败节点并重试。 实现抽取→反证→人工退回→修订导出。只在已有本地Ollama可用时调用；远端Provider没有独立凭证就标未验证，不提取浏览器登录信息。注入一次模型超时和一次人工退回，记录输入hash/runId、实际模型、耗时、原始响应、结构及语义结果、人工修改。通过条件为引用S1–S5可定位、效果未知不编造、已完成产物保留、只重跑退回步骤且最终写入不重复。启动或import成功不能标业务通过，不能把机制示意当真实日志。",
+        "environment": "先在独立venv/容器按项目官方文档安装；本任务runner需配套trials目录与requirements lock。公开启动命令中@latest是入口示例，不代表与核验commit完全同版本。"
+      },
+      "score_rationale": {
+        "business": "能承接本样题的抽取/反证/交付步骤；Sustainable Use与Enterprise为fair-code/源码可见许可，非普通MIT",
+        "hybrid": "Ollama本地或远端模型节点/HTTP；自托管不等于所有连接器本地；条件分支/路由器可实现自动选模型",
+        "recovery": "Sustainable Use与Enterprise为fair-code/源码可见许可，非普通MIT。retry可能从前面重做，外部写入必须幂等；本次不发送邮件或消息。",
+        "maintenance": "Sustainable Use License / Enterprise，fair-code；本次读取活动主仓库commit，未运行全部测试或审计插件。"
+      }
+    },
+    {
+      "id": "WF-11",
+      "rank": 11,
+      "repo": "langgenius/dify",
+      "url": "https://github.com/langgenius/dify",
+      "version_sha": "1e17da8bd1b4d160431a9d9cee933c7acf0b91d5",
+      "version_commit_date": "2026-12-13T04:35:53Z",
+      "checked_date": "2026-12-13",
+      "stars": 162954,
+      "license": "Dify Open Source License，Apache-2.0附额外条件",
+      "scores": {
+        "business": 4.5,
+        "hybrid": 4.5,
+        "recovery": 4,
+        "maintenance": 3
+      },
+      "score_total": 85.0,
+      "evidence_status": "源码或文档可见",
+      "implementation_test_status": "未由本研究代理运行，前3由主任务另作实测记录",
+      "mechanism": "自托管工作流画布连接知识检索、LLM、条件、迭代与输出；模型供应商及插件配置本地/远程连接。",
+      "borrow": "把“已证实/自述/未知”抽取为变量，证据缺口驱动分支，保留DSL和运行日志。",
+      "execution": {
+        "client": "本机Docker Compose服务加浏览器工作台",
+        "inference": "LLM插件可接本机Ollama/远端Provider，实际endpoint须核查",
+        "handoff": "工作流变量、条件与Agent节点；DSL导出流程",
+        "data": "本机挂载数据库/对象存储/向量库保存知识与运行信息"
+      },
+      "model_modes": {
+        "manual": "节点/Provider手动选择",
+        "automatic": "条件或路由逻辑才是自动模型分派",
+        "multi_agent": "Agent节点与工作流控制分开"
+      },
+      "boundary": "Dify许可基于Apache-2.0附额外条件；多租户商用与品牌等须读LICENSE。容器较重；日志/DSL不自动证明跨重启从中间节点续跑。",
+      "evidence": [
+        {
+          "title": "核验commit的README原件",
+          "url": "https://github.com/langgenius/dify/blob/1e17da8bd1b4d160431a9d9cee933c7acf0b91d5/README.md",
+          "claim": "上述机制与安装路径的版本化来源；不等于本次运行验证"
+        },
+        {
+          "title": "官方能力/运行文档",
+          "url": "https://docs.dify.ai/en/guides/workflow",
+          "claim": "能力、接口与约束的公开原件；网页可随发布更新"
+        },
+        {
+          "title": "官方能力/运行文档",
+          "url": "https://github.com/langgenius/dify/tree/main/docker",
+          "claim": "能力、接口与约束的公开原件；网页可随发布更新"
+        }
+      ],
+      "diagram": {
+        "label": "机制示意，按一手资料重绘；不是真实运行轨迹",
+        "nodes": [
+          {
+            "id": "n0",
+            "label": "材料/知识"
+          },
+          {
+            "id": "n1",
+            "label": "结构化LLM抽取"
+          },
+          {
+            "id": "n2",
+            "label": "条件判断缺口"
+          },
+          {
+            "id": "n3",
+            "label": "反证Agent"
+          },
+          {
+            "id": "n4",
+            "label": "DSL与结果输出"
+          }
+        ],
+        "edges": [
+          {
+            "from": "n0",
+            "to": "n1",
+            "label": ""
+          },
+          {
+            "from": "n1",
+            "to": "n2",
+            "label": ""
+          },
+          {
+            "from": "n2",
+            "to": "n3",
+            "label": ""
+          },
+          {
+            "from": "n3",
+            "to": "n4",
+            "label": ""
+          },
+          {
+            "from": "n2",
+            "to": "n1",
+            "label": "补证分支"
+          }
+        ],
+        "mermaid": "flowchart LR\n  n0[\"材料/知识\"]\n  n1[\"结构化LLM抽取\"]\n  n2[\"条件判断缺口\"]\n  n3[\"反证Agent\"]\n  n4[\"DSL与结果输出\"]\n  n0 --> n1\n  n1 --> n2\n  n2 --> n3\n  n3 --> n4\n  n2 -->|\"补证分支\"| n1"
+      },
+      "screenshot": {
+        "status": "本研究代理未截取真实界面",
+        "entry": "https://dify.ai",
+        "version": "1e17da8bd1b4d160431a9d9cee933c7acf0b91d5",
+        "note": "无截图时使用中文机制示意，不能把示意图标为实测UI"
+      },
+      "trial": {
+        "command": "git clone https://github.com/langgenius/dify.git folio-dify && cd folio-dify/docker && cp .env.example .env && docker compose up -d",
+        "command_level": "官方启动/SDK环境入口，之后按action配置样题",
+        "input": "trials/sample.json：虚构座舱空调案例、来源ID S1–S5、未证实的效果主张；不是用户真实经历",
+        "action": "把相同材料和证据schema接入抽取→反证→人工退回→修订导出；先单模型再接本地/远程两个Provider。将模型ID、输入hash、runId和步骤输出写日志。",
+        "pass": "S1–S5引用存在；未证实效果保持未知；JSON结构通过；人工退回只改指定段；超时后保留已完成产物且没有重复最终写入。",
+        "limits": "凭证和服务先就绪；启动或import成功不算业务样题通过。命令未全部实跑，未锁定的包启动命令须按README固定版本再用于长期比较。",
+        "copy_instruction": "在隔离目录使用 langgenius/dify（核验源码commit 1e17da8bd1b4d160431a9d9cee933c7acf0b91d5）复现 folio-case-review-v1。输入为 trials/sample.json 中明确标注虚构的座舱案例。先用单模型 qwen3:4b 生成 claims.json，再用该项目的 自托管工作流画布连接知识检索、LLM、条件、迭代与输出；模型供应商及插件配置本地/远程连接。 实现抽取→反证→人工退回→修订导出。只在已有本地Ollama可用时调用；远端Provider没有独立凭证就标未验证，不提取浏览器登录信息。注入一次模型超时和一次人工退回，记录输入hash/runId、实际模型、耗时、原始响应、结构及语义结果、人工修改。通过条件为引用S1–S5可定位、效果未知不编造、已完成产物保留、只重跑退回步骤且最终写入不重复。启动或import成功不能标业务通过，不能把机制示意当真实日志。",
+        "environment": "先在独立venv/容器按项目官方文档安装；本任务runner需配套trials目录与requirements lock。公开启动命令中@latest是入口示例，不代表与核验commit完全同版本。"
+      },
+      "score_rationale": {
+        "business": "能承接本样题的抽取/反证/交付步骤；Dify许可基于Apache-2.0附额外条件；多租户商用与品牌等须读LICENSE",
+        "hybrid": "LLM插件可接本机Ollama/远端Provider，实际endpoint须核查；条件或路由逻辑才是自动模型分派",
+        "recovery": "Dify许可基于Apache-2.0附额外条件；多租户商用与品牌等须读LICENSE。容器较重；日志/DSL不自动证明跨重启从中间节点续跑。",
+        "maintenance": "Dify Open Source License，Apache-2.0附额外条件；本次读取活动主仓库commit，未运行全部测试或审计插件。"
+      }
+    },
+    {
+      "id": "WF-12",
+      "rank": 12,
+      "repo": "openai/openai-agents-python",
+      "url": "https://github.com/openai/openai-agents-python",
+      "version_sha": "f997fdc44f9a99b6c41d5b75ea59620100144c58",
+      "version_commit_date": "2026-12-13T02:08:51Z",
+      "checked_date": "2026-12-13",
+      "stars": 31190,
+      "license": "MIT",
+      "scores": {
+        "business": 4,
+        "hybrid": 4.5,
+        "recovery": 4,
+        "maintenance": 5
+      },
+      "score_total": 85.0,
+      "evidence_status": "源码或文档可见",
+      "implementation_test_status": "未由本研究代理运行，前3由主任务另作实测记录",
+      "mechanism": "轻量Agent、工具、handoff、guardrails与Runner；Sessions和人工工具审批为应用提供状态接口。",
+      "borrow": "用handoff明确移交“引用ID+职责+预算”，让反证Agent只检查主张，不自由改写全部材料。",
+      "execution": {
+        "client": "本机Python Runner/自建客户端",
+        "inference": "默认OpenAI；其他Provider通过兼容模型适配，Ollama功能支持另测",
+        "handoff": "agents-as-tools或handoff；两种交接语义不同",
+        "data": "Session backend保存历史；RunState序列化/审批恢复由应用保存，产物目录另设"
+      },
+      "model_modes": {
+        "manual": "Agent.model手动设置",
+        "automatic": "handoff/应用路由可自动分派任务，非默认自动最佳模型",
+        "multi_agent": "原生工具化Agent与handoff多Agent"
+      },
+      "boundary": "默认追踪可向远端发送运行信息，处理敏感材料前需配置；本次只用脱敏fixture。Session历史不等于任意副作用可安全重放。",
+      "evidence": [
+        {
+          "title": "核验commit的README原件",
+          "url": "https://github.com/openai/openai-agents-python/blob/f997fdc44f9a99b6c41d5b75ea59620100144c58/README.md",
+          "claim": "上述机制与安装路径的版本化来源；不等于本次运行验证"
+        },
+        {
+          "title": "官方能力/运行文档",
+          "url": "https://openai.github.io/openai-agents-python/handoffs/",
+          "claim": "能力、接口与约束的公开原件；网页可随发布更新"
+        },
+        {
+          "title": "官方能力/运行文档",
+          "url": "https://openai.github.io/openai-agents-python/human_in_the_loop/",
+          "claim": "能力、接口与约束的公开原件；网页可随发布更新"
+        }
+      ],
+      "diagram": {
+        "label": "机制示意，按一手资料重绘；不是真实运行轨迹",
+        "nodes": [
+          {
+            "id": "n0",
+            "label": "脱敏材料"
+          },
+          {
+            "id": "n1",
+            "label": "抽取Agent"
+          },
+          {
+            "id": "n2",
+            "label": "handoff审阅Agent"
+          },
+          {
+            "id": "n3",
+            "label": "工具批准"
+          },
+          {
+            "id": "n4",
+            "label": "报告RunResult"
+          }
+        ],
+        "edges": [
+          {
+            "from": "n0",
+            "to": "n1",
+            "label": ""
+          },
+          {
+            "from": "n1",
+            "to": "n2",
+            "label": ""
+          },
+          {
+            "from": "n2",
+            "to": "n3",
+            "label": ""
+          },
+          {
+            "from": "n3",
+            "to": "n4",
+            "label": ""
+          }
+        ],
+        "mermaid": "flowchart LR\n  n0[\"脱敏材料\"]\n  n1[\"抽取Agent\"]\n  n2[\"handoff审阅Agent\"]\n  n3[\"工具批准\"]\n  n4[\"报告RunResult\"]\n  n0 --> n1\n  n1 --> n2\n  n2 --> n3\n  n3 --> n4"
+      },
+      "screenshot": {
+        "status": "本研究代理未截取真实界面",
+        "entry": "https://openai.github.io/openai-agents-python/",
+        "version": "f997fdc44f9a99b6c41d5b75ea59620100144c58",
+        "note": "无截图时使用中文机制示意，不能把示意图标为实测UI"
+      },
+      "trial": {
+        "command": "uv run --with openai-agents python -c \"from agents import Agent; print(Agent.__name__)\"",
+        "command_level": "官方启动/SDK环境入口，之后按action配置样题",
+        "input": "trials/sample.json：虚构座舱空调案例、来源ID S1–S5、未证实的效果主张；不是用户真实经历",
+        "action": "把相同材料和证据schema接入抽取→反证→人工退回→修订导出；先单模型再接本地/远程两个Provider。将模型ID、输入hash、runId和步骤输出写日志。",
+        "pass": "S1–S5引用存在；未证实效果保持未知；JSON结构通过；人工退回只改指定段；超时后保留已完成产物且没有重复最终写入。",
+        "limits": "凭证和服务先就绪；启动或import成功不算业务样题通过。命令未全部实跑，未锁定的包启动命令须按README固定版本再用于长期比较。",
+        "copy_instruction": "在隔离目录使用 openai/openai-agents-python（核验源码commit f997fdc44f9a99b6c41d5b75ea59620100144c58）复现 folio-case-review-v1。输入为 trials/sample.json 中明确标注虚构的座舱案例。先用单模型 qwen3:4b 生成 claims.json，再用该项目的 轻量Agent、工具、handoff、guardrails与Runner；Sessions和人工工具审批为应用提供状态接口。 实现抽取→反证→人工退回→修订导出。只在已有本地Ollama可用时调用；远端Provider没有独立凭证就标未验证，不提取浏览器登录信息。注入一次模型超时和一次人工退回，记录输入hash/runId、实际模型、耗时、原始响应、结构及语义结果、人工修改。通过条件为引用S1–S5可定位、效果未知不编造、已完成产物保留、只重跑退回步骤且最终写入不重复。启动或import成功不能标业务通过，不能把机制示意当真实日志。",
+        "environment": "先在独立venv/容器按项目官方文档安装；本任务runner需配套trials目录与requirements lock。公开启动命令中@latest是入口示例，不代表与核验commit完全同版本。"
+      },
+      "score_rationale": {
+        "business": "能承接本样题的抽取/反证/交付步骤；默认追踪可向远端发送运行信息，处理敏感材料前需配置；本次只用脱敏fixture",
+        "hybrid": "默认OpenAI；其他Provider通过兼容模型适配，Ollama功能支持另测；handoff/应用路由可自动分派任务，非默认自动最佳模型",
+        "recovery": "默认追踪可向远端发送运行信息，处理敏感材料前需配置；本次只用脱敏fixture。Session历史不等于任意副作用可安全重放。",
+        "maintenance": "MIT；本次读取活动主仓库commit，未运行全部测试或审计插件。"
+      }
+    },
+    {
+      "id": "WF-13",
+      "rank": 13,
+      "repo": "simstudioai/sim",
+      "url": "https://github.com/simstudioai/sim",
+      "version_sha": "e5d924cfa697a32cdd27ab006b1923877afa5528",
+      "version_commit_date": "2026-12-10T05:58:19Z",
+      "checked_date": "2026-12-13",
+      "stars": 30312,
+      "license": "Apache-2.0",
+      "scores": {
+        "business": 4.5,
+        "hybrid": 4,
+        "recovery": 3.5,
+        "maintenance": 5
+      },
+      "score_total": 84.0,
+      "evidence_status": "源码或文档可见",
+      "implementation_test_status": "未由本研究代理运行，前3由主任务另作实测记录",
+      "mechanism": "自托管可视化业务Agent工作流，连接知识、工具与后台自动化；提供运行日志与执行入口。",
+      "borrow": "保留画布、变量和运行产物之间的对应关系，把业务动作做成可检查节点。",
+      "execution": {
+        "client": "本机Node+Docker Compose服务，浏览器工作台",
+        "inference": "连接器和模型端点决定推理所在位置；本机LLM集成须按文档配置",
+        "handoff": "画布节点/Agent工具与条件分支",
+        "data": "Compose服务的数据库/存储保存工作区、知识与日志，产物导出另设"
+      },
+      "model_modes": {
+        "manual": "模型连接配置",
+        "automatic": "条件分支可自动任务分派，需显式流程",
+        "multi_agent": "Agent块和普通自动化节点不等价"
+      },
+      "boundary": "npx sim-setup需要Node20+、Docker并会生成.env；客户端本地不保证数据全留本地。恢复语义未实测。",
+      "evidence": [
+        {
+          "title": "核验commit的README原件",
+          "url": "https://github.com/simstudioai/sim/blob/e5d924cfa697a32cdd27ab006b1923877afa5528/README.md",
+          "claim": "上述机制与安装路径的版本化来源；不等于本次运行验证"
+        },
+        {
+          "title": "官方能力/运行文档",
+          "url": "https://docs.sim.ai/platform/self-hosting/docker",
+          "claim": "能力、接口与约束的公开原件；网页可随发布更新"
+        }
+      ],
+      "diagram": {
+        "label": "机制示意，按一手资料重绘；不是真实运行轨迹",
+        "nodes": [
+          {
+            "id": "n0",
+            "label": "案例表单"
+          },
+          {
+            "id": "n1",
+            "label": "知识/证据块"
+          },
+          {
+            "id": "n2",
+            "label": "Agent评审块"
+          },
+          {
+            "id": "n3",
+            "label": "条件与人工输入"
+          },
+          {
+            "id": "n4",
+            "label": "运行日志和产物"
+          }
+        ],
+        "edges": [
+          {
+            "from": "n0",
+            "to": "n1",
+            "label": ""
+          },
+          {
+            "from": "n1",
+            "to": "n2",
+            "label": ""
+          },
+          {
+            "from": "n2",
+            "to": "n3",
+            "label": ""
+          },
+          {
+            "from": "n3",
+            "to": "n4",
+            "label": ""
+          }
+        ],
+        "mermaid": "flowchart LR\n  n0[\"案例表单\"]\n  n1[\"知识/证据块\"]\n  n2[\"Agent评审块\"]\n  n3[\"条件与人工输入\"]\n  n4[\"运行日志和产物\"]\n  n0 --> n1\n  n1 --> n2\n  n2 --> n3\n  n3 --> n4"
+      },
+      "screenshot": {
+        "status": "本研究代理未截取真实界面",
+        "entry": "https://www.sim.ai",
+        "version": "e5d924cfa697a32cdd27ab006b1923877afa5528",
+        "note": "无截图时使用中文机制示意，不能把示意图标为实测UI"
+      },
+      "trial": {
+        "command": "npx sim-setup",
+        "command_level": "官方启动/SDK环境入口，之后按action配置样题",
+        "input": "trials/sample.json：虚构座舱空调案例、来源ID S1–S5、未证实的效果主张；不是用户真实经历",
+        "action": "把相同材料和证据schema接入抽取→反证→人工退回→修订导出；先单模型再接本地/远程两个Provider。将模型ID、输入hash、runId和步骤输出写日志。",
+        "pass": "S1–S5引用存在；未证实效果保持未知；JSON结构通过；人工退回只改指定段；超时后保留已完成产物且没有重复最终写入。",
+        "limits": "凭证和服务先就绪；启动或import成功不算业务样题通过。命令未全部实跑，未锁定的包启动命令须按README固定版本再用于长期比较。",
+        "copy_instruction": "在隔离目录使用 simstudioai/sim（核验源码commit e5d924cfa697a32cdd27ab006b1923877afa5528）复现 folio-case-review-v1。输入为 trials/sample.json 中明确标注虚构的座舱案例。先用单模型 qwen3:4b 生成 claims.json，再用该项目的 自托管可视化业务Agent工作流，连接知识、工具与后台自动化；提供运行日志与执行入口。 实现抽取→反证→人工退回→修订导出。只在已有本地Ollama可用时调用；远端Provider没有独立凭证就标未验证，不提取浏览器登录信息。注入一次模型超时和一次人工退回，记录输入hash/runId、实际模型、耗时、原始响应、结构及语义结果、人工修改。通过条件为引用S1–S5可定位、效果未知不编造、已完成产物保留、只重跑退回步骤且最终写入不重复。启动或import成功不能标业务通过，不能把机制示意当真实日志。",
+        "environment": "先在独立venv/容器按项目官方文档安装；本任务runner需配套trials目录与requirements lock。公开启动命令中@latest是入口示例，不代表与核验commit完全同版本。"
+      },
+      "score_rationale": {
+        "business": "能承接本样题的抽取/反证/交付步骤；npx sim-setup需要Node20+、Docker并会生成.env；客户端本地不保证数据全留本地",
+        "hybrid": "连接器和模型端点决定推理所在位置；本机LLM集成须按文档配置；条件分支可自动任务分派，需显式流程",
+        "recovery": "已见运行/消息/观测或导出接口，未证明完整跨进程checkpoint与幂等恢复。npx sim-setup需要Node20+、Docker并会生成.env；客户端本地不保证数据全留本地。恢复语义未实测。",
+        "maintenance": "Apache-2.0；本次读取活动主仓库commit，未运行全部测试或审计插件。"
+      }
+    },
+    {
+      "id": "WF-14",
+      "rank": 14,
+      "repo": "activepieces/activepieces",
+      "url": "https://github.com/activepieces/activepieces",
+      "version_sha": "33e195969a6b7176762880d9706a4a51d302a4d0",
+      "version_commit_date": "2026-12-12T20:45:20Z",
+      "checked_date": "2026-12-13",
+      "stars": 26051,
+      "license": "社区MIT；企业功能商业许可",
+      "scores": {
+        "business": 4,
+        "hybrid": 4.5,
+        "recovery": 4,
+        "maintenance": 4
+      },
+      "score_total": 83.0,
+      "evidence_status": "源码或文档可见",
+      "implementation_test_status": "未由本研究代理运行，前3由主任务另作实测记录",
+      "mechanism": "可视化Flow与TypeScript Pieces把触发、模型、循环和人工审批连接；失败run可追踪。",
+      "borrow": "把人工审阅做成明确表单输入而非聊天“差不多了”，保存拒绝理由与下一版输入。",
+      "execution": {
+        "client": "本机Docker服务和浏览器Builder",
+        "inference": "AI Piece/HTTP连接选择本地兼容端点或远端Provider，具体Piece兼容性待试",
+        "handoff": "Piece步骤数据、分支和子流程交接",
+        "data": "数据库/volume保存流程与运行；文件存储随部署配置"
+      },
+      "model_modes": {
+        "manual": "Piece模型参数手动设置",
+        "automatic": "条件分支可自动选路径，非所有Piece原生任务路由",
+        "multi_agent": "AI Agent/普通Flow区分"
+      },
+      "boundary": "社区版MIT、企业部分商业许可；不要由社区README推断所有治理功能免费。超时重试仍需验证写入幂等。",
+      "evidence": [
+        {
+          "title": "核验commit的README原件",
+          "url": "https://github.com/activepieces/activepieces/blob/33e195969a6b7176762880d9706a4a51d302a4d0/README.md",
+          "claim": "上述机制与安装路径的版本化来源；不等于本次运行验证"
+        },
+        {
+          "title": "官方能力/运行文档",
+          "url": "https://www.activepieces.com/docs/install/overview",
+          "claim": "能力、接口与约束的公开原件；网页可随发布更新"
+        }
+      ],
+      "diagram": {
+        "label": "机制示意，按一手资料重绘；不是真实运行轨迹",
+        "nodes": [
+          {
+            "id": "n0",
+            "label": "Form案例输入"
+          },
+          {
+            "id": "n1",
+            "label": "抽取Piece"
+          },
+          {
+            "id": "n2",
+            "label": "反证步骤"
+          },
+          {
+            "id": "n3",
+            "label": "Approval表单"
+          },
+          {
+            "id": "n4",
+            "label": "版本化文件"
+          }
+        ],
+        "edges": [
+          {
+            "from": "n0",
+            "to": "n1",
+            "label": ""
+          },
+          {
+            "from": "n1",
+            "to": "n2",
+            "label": ""
+          },
+          {
+            "from": "n2",
+            "to": "n3",
+            "label": ""
+          },
+          {
+            "from": "n3",
+            "to": "n4",
+            "label": ""
+          }
+        ],
+        "mermaid": "flowchart LR\n  n0[\"Form案例输入\"]\n  n1[\"抽取Piece\"]\n  n2[\"反证步骤\"]\n  n3[\"Approval表单\"]\n  n4[\"版本化文件\"]\n  n0 --> n1\n  n1 --> n2\n  n2 --> n3\n  n3 --> n4"
+      },
+      "screenshot": {
+        "status": "本研究代理未截取真实界面",
+        "entry": "https://www.activepieces.com",
+        "version": "33e195969a6b7176762880d9706a4a51d302a4d0",
+        "note": "无截图时使用中文机制示意，不能把示意图标为实测UI"
+      },
+      "trial": {
+        "command": "git clone https://github.com/activepieces/activepieces.git folio-activepieces",
+        "command_level": "官方启动/SDK环境入口，之后按action配置样题",
+        "input": "trials/sample.json：虚构座舱空调案例、来源ID S1–S5、未证实的效果主张；不是用户真实经历",
+        "action": "把相同材料和证据schema接入抽取→反证→人工退回→修订导出；先单模型再接本地/远程两个Provider。将模型ID、输入hash、runId和步骤输出写日志。",
+        "pass": "S1–S5引用存在；未证实效果保持未知；JSON结构通过；人工退回只改指定段；超时后保留已完成产物且没有重复最终写入。",
+        "limits": "凭证和服务先就绪；启动或import成功不算业务样题通过。命令未全部实跑，未锁定的包启动命令须按README固定版本再用于长期比较。",
+        "copy_instruction": "在隔离目录使用 activepieces/activepieces（核验源码commit 33e195969a6b7176762880d9706a4a51d302a4d0）复现 folio-case-review-v1。输入为 trials/sample.json 中明确标注虚构的座舱案例。先用单模型 qwen3:4b 生成 claims.json，再用该项目的 可视化Flow与TypeScript Pieces把触发、模型、循环和人工审批连接；失败run可追踪。 实现抽取→反证→人工退回→修订导出。只在已有本地Ollama可用时调用；远端Provider没有独立凭证就标未验证，不提取浏览器登录信息。注入一次模型超时和一次人工退回，记录输入hash/runId、实际模型、耗时、原始响应、结构及语义结果、人工修改。通过条件为引用S1–S5可定位、效果未知不编造、已完成产物保留、只重跑退回步骤且最终写入不重复。启动或import成功不能标业务通过，不能把机制示意当真实日志。",
+        "environment": "先在独立venv/容器按项目官方文档安装；本任务runner需配套trials目录与requirements lock。公开启动命令中@latest是入口示例，不代表与核验commit完全同版本。"
+      },
+      "score_rationale": {
+        "business": "能承接本样题的抽取/反证/交付步骤；社区版MIT、企业部分商业许可；不要由社区README推断所有治理功能免费",
+        "hybrid": "AI Piece/HTTP连接选择本地兼容端点或远端Provider，具体Piece兼容性待试；条件分支可自动选路径，非所有Piece原生任务路由",
+        "recovery": "社区版MIT、企业部分商业许可；不要由社区README推断所有治理功能免费。超时重试仍需验证写入幂等。",
+        "maintenance": "社区MIT；企业功能商业许可；本次读取活动主仓库commit，未运行全部测试或审计插件。"
+      }
+    },
+    {
+      "id": "WF-15",
+      "rank": 15,
+      "repo": "Mintplex-Labs/anything-llm",
+      "url": "https://github.com/Mintplex-Labs/anything-llm",
+      "version_sha": "53ac2230e3c7d90cc66c7cb31a61bab70862bda9",
+      "version_commit_date": "2026-12-11T23:49:46Z",
+      "checked_date": "2026-12-13",
+      "stars": 69168,
+      "license": "MIT",
+      "scores": {
+        "business": 4,
+        "hybrid": 4.5,
+        "recovery": 2.5,
+        "maintenance": 5
+      },
+      "score_total": 79.0,
+      "evidence_status": "源码或文档可见",
+      "implementation_test_status": "未由本研究代理运行，前3由主任务另作实测记录",
+      "mechanism": "Desktop/Docker工作区把本地文档、检索和Agent工具接到本地或云端LLM。",
+      "borrow": "用一个受控工作区放脱敏证据，资料与对话关联；先做单Agent检索基线再决定是否多Agent。",
+      "execution": {
+        "client": "macOS/Windows/Linux Desktop或本机Docker浏览器",
+        "inference": "Provider可选Ollama等本地服务或远端模型",
+        "handoff": "工作区RAG与Agent技能；不是原生图式多Agent调度器",
+        "data": "本地存储目录/数据库与向量库；外接Provider仍可能离机"
+      },
+      "model_modes": {
+        "manual": "工作区/全局手动模型配置",
+        "automatic": "任务自动挑模型需额外自定义",
+        "multi_agent": "Agent技能不等于多个独立Agent协作"
+      },
+      "boundary": "适合收材料和检索基线，复杂检查点、退回局部恢复与独立反证须另建；不因Desktop就声明全部数据不出设备。",
+      "evidence": [
+        {
+          "title": "核验commit的README原件",
+          "url": "https://github.com/Mintplex-Labs/anything-llm/blob/53ac2230e3c7d90cc66c7cb31a61bab70862bda9/README.md",
+          "claim": "上述机制与安装路径的版本化来源；不等于本次运行验证"
+        },
+        {
+          "title": "官方能力/运行文档",
+          "url": "https://docs.anythingllm.com/installation-desktop/overview",
+          "claim": "能力、接口与约束的公开原件；网页可随发布更新"
+        }
+      ],
+      "diagram": {
+        "label": "机制示意，按一手资料重绘；不是真实运行轨迹",
+        "nodes": [
+          {
+            "id": "n0",
+            "label": "本地Workspace材料"
+          },
+          {
+            "id": "n1",
+            "label": "检索证据"
+          },
+          {
+            "id": "n2",
+            "label": "单Agent工具"
+          },
+          {
+            "id": "n3",
+            "label": "人工核查"
+          },
+          {
+            "id": "n4",
+            "label": "导出报告"
+          }
+        ],
+        "edges": [
+          {
+            "from": "n0",
+            "to": "n1",
+            "label": ""
+          },
+          {
+            "from": "n1",
+            "to": "n2",
+            "label": ""
+          },
+          {
+            "from": "n2",
+            "to": "n3",
+            "label": ""
+          },
+          {
+            "from": "n3",
+            "to": "n4",
+            "label": ""
+          }
+        ],
+        "mermaid": "flowchart LR\n  n0[\"本地Workspace材料\"]\n  n1[\"检索证据\"]\n  n2[\"单Agent工具\"]\n  n3[\"人工核查\"]\n  n4[\"导出报告\"]\n  n0 --> n1\n  n1 --> n2\n  n2 --> n3\n  n3 --> n4"
+      },
+      "screenshot": {
+        "status": "本研究代理未截取真实界面",
+        "entry": "https://anythingllm.com",
+        "version": "53ac2230e3c7d90cc66c7cb31a61bab70862bda9",
+        "note": "无截图时使用中文机制示意，不能把示意图标为实测UI"
+      },
+      "trial": {
+        "command": "git clone https://github.com/Mintplex-Labs/anything-llm.git folio-anythingllm",
+        "command_level": "官方启动/SDK环境入口，之后按action配置样题",
+        "input": "trials/sample.json：虚构座舱空调案例、来源ID S1–S5、未证实的效果主张；不是用户真实经历",
+        "action": "把相同材料和证据schema接入抽取→反证→人工退回→修订导出；先单模型再接本地/远程两个Provider。将模型ID、输入hash、runId和步骤输出写日志。",
+        "pass": "S1–S5引用存在；未证实效果保持未知；JSON结构通过；人工退回只改指定段；超时后保留已完成产物且没有重复最终写入。",
+        "limits": "凭证和服务先就绪；启动或import成功不算业务样题通过。命令未全部实跑，未锁定的包启动命令须按README固定版本再用于长期比较。",
+        "copy_instruction": "在隔离目录使用 Mintplex-Labs/anything-llm（核验源码commit 53ac2230e3c7d90cc66c7cb31a61bab70862bda9）复现 folio-case-review-v1。输入为 trials/sample.json 中明确标注虚构的座舱案例。先用单模型 qwen3:4b 生成 claims.json，再用该项目的 Desktop/Docker工作区把本地文档、检索和Agent工具接到本地或云端LLM。 实现抽取→反证→人工退回→修订导出。只在已有本地Ollama可用时调用；远端Provider没有独立凭证就标未验证，不提取浏览器登录信息。注入一次模型超时和一次人工退回，记录输入hash/runId、实际模型、耗时、原始响应、结构及语义结果、人工修改。通过条件为引用S1–S5可定位、效果未知不编造、已完成产物保留、只重跑退回步骤且最终写入不重复。启动或import成功不能标业务通过，不能把机制示意当真实日志。",
+        "environment": "先在独立venv/容器按项目官方文档安装；本任务runner需配套trials目录与requirements lock。公开启动命令中@latest是入口示例，不代表与核验commit完全同版本。"
+      },
+      "score_rationale": {
+        "business": "能承接本样题的抽取/反证/交付步骤；适合收材料和检索基线，复杂检查点、退回局部恢复与独立反证须另建；不因Desktop就声明全部数据不出设备",
+        "hybrid": "Provider可选Ollama等本地服务或远端模型；任务自动挑模型需额外自定义",
+        "recovery": "已见运行/消息/观测或导出接口，未证明完整跨进程checkpoint与幂等恢复。适合收材料和检索基线，复杂检查点、退回局部恢复与独立反证须另建；不因Desktop就声明全部数据不出设备。",
+        "maintenance": "MIT；本次读取活动主仓库commit，未运行全部测试或审计插件。"
+      }
+    },
+    {
+      "id": "WF-16",
+      "rank": 16,
+      "repo": "letta-ai/letta-code",
+      "url": "https://github.com/letta-ai/letta-code",
+      "version_sha": "1c67902208f17ddf23f78106b936e353a30b6a85",
+      "version_commit_date": "2026-12-13T07:44:10Z",
+      "checked_date": "2026-12-13",
+      "stars": 4008,
+      "license": "Apache-2.0",
+      "scores": {
+        "business": 3.5,
+        "hybrid": 4.5,
+        "recovery": 3.5,
+        "maintenance": 5
+      },
+      "score_total": 79.0,
+      "evidence_status": "源码或文档可见",
+      "implementation_test_status": "未由本研究代理运行，前3由主任务另作实测记录",
+      "mechanism": "本机CLI/App Server上的有状态Agent；MemFS以Git跟踪上下文，后台Subagents调用其他Agent。",
+      "borrow": "把可复用的领域约束与用户决策写进版本化memory，而不是每轮重复粘贴大上下文。",
+      "execution": {
+        "client": "本机CLI/App Server；也有云/网页客户端",
+        "inference": "/connect配置Provider；/model手动换模型，本地backend与本地推理是两件事",
+        "handoff": "内置background subagents与其他Agent调用",
+        "data": "local/cloud backend决定记忆身份会话位置；MemFS可关联自选Git仓库"
+      },
+      "model_modes": {
+        "manual": "/model手动切模型",
+        "automatic": "自动路由须检查Agent逻辑，不能从菜单推断",
+        "multi_agent": "内置Subagents可委派与共享/隔离上下文"
+      },
+      "boundary": "默认Letta Cloud；必须明确选backend local。原letta仓库主分支已迁移，不能用旧V1服务器教程代表现版。持久记忆不保证判断正确。",
+      "evidence": [
+        {
+          "title": "核验commit的README原件",
+          "url": "https://github.com/letta-ai/letta-code/blob/1c67902208f17ddf23f78106b936e353a30b6a85/README.md",
+          "claim": "上述机制与安装路径的版本化来源；不等于本次运行验证"
+        },
+        {
+          "title": "官方能力/运行文档",
+          "url": "https://docs.letta.com/letta-code/subagents",
+          "claim": "能力、接口与约束的公开原件；网页可随发布更新"
+        },
+        {
+          "title": "官方能力/运行文档",
+          "url": "https://docs.letta.com/letta-code/cli",
+          "claim": "能力、接口与约束的公开原件；网页可随发布更新"
+        }
+      ],
+      "diagram": {
+        "label": "机制示意，按一手资料重绘；不是真实运行轨迹",
+        "nodes": [
+          {
+            "id": "n0",
+            "label": "案例文件"
+          },
+          {
+            "id": "n1",
+            "label": "主Agent与MemFS"
+          },
+          {
+            "id": "n2",
+            "label": "background subagent"
+          },
+          {
+            "id": "n3",
+            "label": "人工纠偏memory"
+          },
+          {
+            "id": "n4",
+            "label": "交付与上下文版本"
+          }
+        ],
+        "edges": [
+          {
+            "from": "n0",
+            "to": "n1",
+            "label": ""
+          },
+          {
+            "from": "n1",
+            "to": "n2",
+            "label": ""
+          },
+          {
+            "from": "n2",
+            "to": "n3",
+            "label": ""
+          },
+          {
+            "from": "n3",
+            "to": "n4",
+            "label": ""
+          }
+        ],
+        "mermaid": "flowchart LR\n  n0[\"案例文件\"]\n  n1[\"主Agent与MemFS\"]\n  n2[\"background subagent\"]\n  n3[\"人工纠偏memory\"]\n  n4[\"交付与上下文版本\"]\n  n0 --> n1\n  n1 --> n2\n  n2 --> n3\n  n3 --> n4"
+      },
+      "screenshot": {
+        "status": "本研究代理未截取真实界面",
+        "entry": "https://www.letta.com/agent",
+        "version": "1c67902208f17ddf23f78106b936e353a30b6a85",
+        "note": "无截图时使用中文机制示意，不能把示意图标为实测UI"
+      },
+      "trial": {
+        "command": "npx @letta-ai/letta-code",
+        "command_level": "官方启动/SDK环境入口，之后按action配置样题",
+        "input": "trials/sample.json：虚构座舱空调案例、来源ID S1–S5、未证实的效果主张；不是用户真实经历",
+        "action": "把相同材料和证据schema接入抽取→反证→人工退回→修订导出；先单模型再接本地/远程两个Provider。将模型ID、输入hash、runId和步骤输出写日志。",
+        "pass": "S1–S5引用存在；未证实效果保持未知；JSON结构通过；人工退回只改指定段；超时后保留已完成产物且没有重复最终写入。",
+        "limits": "凭证和服务先就绪；启动或import成功不算业务样题通过。命令未全部实跑，未锁定的包启动命令须按README固定版本再用于长期比较。",
+        "copy_instruction": "在隔离目录使用 letta-ai/letta-code（核验源码commit 1c67902208f17ddf23f78106b936e353a30b6a85）复现 folio-case-review-v1。输入为 trials/sample.json 中明确标注虚构的座舱案例。先用单模型 qwen3:4b 生成 claims.json，再用该项目的 本机CLI/App Server上的有状态Agent；MemFS以Git跟踪上下文，后台Subagents调用其他Agent。 实现抽取→反证→人工退回→修订导出。只在已有本地Ollama可用时调用；远端Provider没有独立凭证就标未验证，不提取浏览器登录信息。注入一次模型超时和一次人工退回，记录输入hash/runId、实际模型、耗时、原始响应、结构及语义结果、人工修改。通过条件为引用S1–S5可定位、效果未知不编造、已完成产物保留、只重跑退回步骤且最终写入不重复。启动或import成功不能标业务通过，不能把机制示意当真实日志。",
+        "environment": "先在独立venv/容器按项目官方文档安装；本任务runner需配套trials目录与requirements lock。公开启动命令中@latest是入口示例，不代表与核验commit完全同版本。"
+      },
+      "score_rationale": {
+        "business": "能承接本样题的抽取/反证/交付步骤；默认Letta Cloud；必须明确选backend local",
+        "hybrid": "/connect配置Provider；/model手动换模型，本地backend与本地推理是两件事；自动路由须检查Agent逻辑，不能从菜单推断",
+        "recovery": "已见运行/消息/观测或导出接口，未证明完整跨进程checkpoint与幂等恢复。默认Letta Cloud；必须明确选backend local。原letta仓库主分支已迁移，不能用旧V1服务器教程代表现版。持久记忆不保证判断正确。",
+        "maintenance": "Apache-2.0；本次读取活动主仓库commit，未运行全部测试或审计插件。"
+      }
+    },
+    {
+      "id": "WF-17",
+      "rank": 17,
+      "repo": "inkeep/agents",
+      "url": "https://github.com/inkeep/agents",
+      "version_sha": "811e37b97bb603294d56fb41c272fd9f180ad9e4",
+      "version_commit_date": "2026-12-11T21:28:58Z",
+      "checked_date": "2026-12-13",
+      "stars": 1512,
+      "license": "Elastic License 2.0 + Supplemental Terms",
+      "scores": {
+        "business": 4,
+        "hybrid": 4.5,
+        "recovery": 3.5,
+        "maintenance": 3
+      },
+      "score_total": 79.0,
+      "evidence_status": "源码或文档可见",
+      "implementation_test_status": "未由本研究代理运行，前3由主任务另作实测记录",
+      "mechanism": "Visual Builder与TypeScript SDK双向同步；Sub Agents、MCP工具、配置API与OTel Traces。",
+      "borrow": "从可视化编辑和代码配置双向同步借鉴，避免评审流程只活在一个客户端中。",
+      "execution": {
+        "client": "本机Node/API+管理UI，或自托管Docker",
+        "inference": "Vercel AI SDK Provider决定远端或兼容本地端点，后者待具体配置验证",
+        "handoff": "Agent默认子Agent、工具与CanUse关系",
+        "data": "agents-api保存配置/对话状态并发OTel，数据库与追踪后端由部署选择"
+      },
+      "model_modes": {
+        "manual": "default模型配置手动选择",
+        "automatic": "子Agent关系/路由规则支持自动交接",
+        "multi_agent": "原生多Agent，代码与画布共用定义"
+      },
+      "boundary": "ELv2加Supplemental Terms，不能称MIT或无条件商用；trace不自动证明持久恢复，接口与数据库部署成本需算。",
+      "evidence": [
+        {
+          "title": "核验commit的README原件",
+          "url": "https://github.com/inkeep/agents/blob/811e37b97bb603294d56fb41c272fd9f180ad9e4/README.md",
+          "claim": "上述机制与安装路径的版本化来源；不等于本次运行验证"
+        },
+        {
+          "title": "官方能力/运行文档",
+          "url": "https://docs.inkeep.com/get-started/quick-start",
+          "claim": "能力、接口与约束的公开原件；网页可随发布更新"
+        }
+      ],
+      "diagram": {
+        "label": "机制示意，按一手资料重绘；不是真实运行轨迹",
+        "nodes": [
+          {
+            "id": "n0",
+            "label": "案例输入"
+          },
+          {
+            "id": "n1",
+            "label": "Visual/SDK同一配置"
+          },
+          {
+            "id": "n2",
+            "label": "Sub Agent反证"
+          },
+          {
+            "id": "n3",
+            "label": "MCP工具校验"
+          },
+          {
+            "id": "n4",
+            "label": "Trace与报告"
+          }
+        ],
+        "edges": [
+          {
+            "from": "n0",
+            "to": "n1",
+            "label": ""
+          },
+          {
+            "from": "n1",
+            "to": "n2",
+            "label": ""
+          },
+          {
+            "from": "n2",
+            "to": "n3",
+            "label": ""
+          },
+          {
+            "from": "n3",
+            "to": "n4",
+            "label": ""
+          }
+        ],
+        "mermaid": "flowchart LR\n  n0[\"案例输入\"]\n  n1[\"Visual/SDK同一配置\"]\n  n2[\"Sub Agent反证\"]\n  n3[\"MCP工具校验\"]\n  n4[\"Trace与报告\"]\n  n0 --> n1\n  n1 --> n2\n  n2 --> n3\n  n3 --> n4"
+      },
+      "screenshot": {
+        "status": "本研究代理未截取真实界面",
+        "entry": "https://docs.inkeep.com",
+        "version": "811e37b97bb603294d56fb41c272fd9f180ad9e4",
+        "note": "无截图时使用中文机制示意，不能把示意图标为实测UI"
+      },
+      "trial": {
+        "command": "git clone https://github.com/inkeep/agents.git folio-inkeep",
+        "command_level": "官方启动/SDK环境入口，之后按action配置样题",
+        "input": "trials/sample.json：虚构座舱空调案例、来源ID S1–S5、未证实的效果主张；不是用户真实经历",
+        "action": "把相同材料和证据schema接入抽取→反证→人工退回→修订导出；先单模型再接本地/远程两个Provider。将模型ID、输入hash、runId和步骤输出写日志。",
+        "pass": "S1–S5引用存在；未证实效果保持未知；JSON结构通过；人工退回只改指定段；超时后保留已完成产物且没有重复最终写入。",
+        "limits": "凭证和服务先就绪；启动或import成功不算业务样题通过。命令未全部实跑，未锁定的包启动命令须按README固定版本再用于长期比较。",
+        "copy_instruction": "在隔离目录使用 inkeep/agents（核验源码commit 811e37b97bb603294d56fb41c272fd9f180ad9e4）复现 folio-case-review-v1。输入为 trials/sample.json 中明确标注虚构的座舱案例。先用单模型 qwen3:4b 生成 claims.json，再用该项目的 Visual Builder与TypeScript SDK双向同步；Sub Agents、MCP工具、配置API与OTel Traces。 实现抽取→反证→人工退回→修订导出。只在已有本地Ollama可用时调用；远端Provider没有独立凭证就标未验证，不提取浏览器登录信息。注入一次模型超时和一次人工退回，记录输入hash/runId、实际模型、耗时、原始响应、结构及语义结果、人工修改。通过条件为引用S1–S5可定位、效果未知不编造、已完成产物保留、只重跑退回步骤且最终写入不重复。启动或import成功不能标业务通过，不能把机制示意当真实日志。",
+        "environment": "先在独立venv/容器按项目官方文档安装；本任务runner需配套trials目录与requirements lock。公开启动命令中@latest是入口示例，不代表与核验commit完全同版本。"
+      },
+      "score_rationale": {
+        "business": "能承接本样题的抽取/反证/交付步骤；ELv2加Supplemental Terms，不能称MIT或无条件商用；trace不自动证明持久恢复，接口与数据库部署成本需算",
+        "hybrid": "Vercel AI SDK Provider决定远端或兼容本地端点，后者待具体配置验证；子Agent关系/路由规则支持自动交接",
+        "recovery": "已见运行/消息/观测或导出接口，未证明完整跨进程checkpoint与幂等恢复。ELv2加Supplemental Terms，不能称MIT或无条件商用；trace不自动证明持久恢复，接口与数据库部署成本需算。",
+        "maintenance": "Elastic License 2.0 + Supplemental Terms；本次读取活动主仓库commit，未运行全部测试或审计插件。"
+      }
+    },
+    {
+      "id": "WF-18",
+      "rank": 18,
+      "repo": "huggingface/smolagents",
+      "url": "https://github.com/huggingface/smolagents",
+      "version_sha": "cc4678498680a31d22755137c40b4d62e78c2ff1",
+      "version_commit_date": "2026-12-11T17:08:53Z",
+      "checked_date": "2026-12-13",
+      "stars": 30797,
+      "license": "Apache-2.0",
+      "scores": {
+        "business": 3.5,
+        "hybrid": 4.5,
+        "recovery": 2.5,
+        "maintenance": 5
+      },
+      "score_total": 75.0,
+      "evidence_status": "源码或文档可见",
+      "implementation_test_status": "未由本研究代理运行，前3由主任务另作实测记录",
+      "mechanism": "CodeAgent或ToolCallingAgent在循环中调用工具；可配置Managed Agents与本地/远程模型。",
+      "borrow": "小规模借用可检查的工具调用与沙箱执行，避免为一个案例先搭庞大平台。",
+      "execution": {
+        "client": "本机Python库/脚本客户端",
+        "inference": "Ollama/Transformers本地或LiteLLM/API远程",
+        "handoff": "工具调用及managed agents委派",
+        "data": "运行日志/Agent保存接口可导出；跨进程durable恢复需额外实现"
+      },
+      "model_modes": {
+        "manual": "Model对象手动配置",
+        "automatic": "任务路由需额外程序/Agent逻辑",
+        "multi_agent": "可构造managed agents，默认CodeAgent是单Agent"
+      },
+      "boundary": "执行生成代码必须限制工作目录和工具；轻量不等于具备持久恢复。脱敏、只读工具基线优先。",
+      "evidence": [
+        {
+          "title": "核验commit的README原件",
+          "url": "https://github.com/huggingface/smolagents/blob/cc4678498680a31d22755137c40b4d62e78c2ff1/README.md",
+          "claim": "上述机制与安装路径的版本化来源；不等于本次运行验证"
+        },
+        {
+          "title": "官方能力/运行文档",
+          "url": "https://huggingface.co/docs/smolagents",
+          "claim": "能力、接口与约束的公开原件；网页可随发布更新"
+        }
+      ],
+      "diagram": {
+        "label": "机制示意，按一手资料重绘；不是真实运行轨迹",
+        "nodes": [
+          {
+            "id": "n0",
+            "label": "脱敏材料"
+          },
+          {
+            "id": "n1",
+            "label": "CodeAgent"
+          },
+          {
+            "id": "n2",
+            "label": "受限证据工具"
+          },
+          {
+            "id": "n3",
+            "label": "Managed反证Agent"
+          },
+          {
+            "id": "n4",
+            "label": "人工检查报告"
+          }
+        ],
+        "edges": [
+          {
+            "from": "n0",
+            "to": "n1",
+            "label": ""
+          },
+          {
+            "from": "n1",
+            "to": "n2",
+            "label": ""
+          },
+          {
+            "from": "n1",
+            "to": "n3",
+            "label": ""
+          },
+          {
+            "from": "n3",
+            "to": "n4",
+            "label": ""
+          }
+        ],
+        "mermaid": "flowchart LR\n  n0[\"脱敏材料\"]\n  n1[\"CodeAgent\"]\n  n2[\"受限证据工具\"]\n  n3[\"Managed反证Agent\"]\n  n4[\"人工检查报告\"]\n  n0 --> n1\n  n1 --> n2\n  n1 --> n3\n  n3 --> n4"
+      },
+      "screenshot": {
+        "status": "本研究代理未截取真实界面",
+        "entry": "https://huggingface.co/docs/smolagents",
+        "version": "cc4678498680a31d22755137c40b4d62e78c2ff1",
+        "note": "无截图时使用中文机制示意，不能把示意图标为实测UI"
+      },
+      "trial": {
+        "command": "uv run --with \"smolagents[toolkit]\" python -c \"from smolagents import CodeAgent; print(CodeAgent.__name__)\"",
+        "command_level": "官方启动/SDK环境入口，之后按action配置样题",
+        "input": "trials/sample.json：虚构座舱空调案例、来源ID S1–S5、未证实的效果主张；不是用户真实经历",
+        "action": "把相同材料和证据schema接入抽取→反证→人工退回→修订导出；先单模型再接本地/远程两个Provider。将模型ID、输入hash、runId和步骤输出写日志。",
+        "pass": "S1–S5引用存在；未证实效果保持未知；JSON结构通过；人工退回只改指定段；超时后保留已完成产物且没有重复最终写入。",
+        "limits": "凭证和服务先就绪；启动或import成功不算业务样题通过。命令未全部实跑，未锁定的包启动命令须按README固定版本再用于长期比较。",
+        "copy_instruction": "在隔离目录使用 huggingface/smolagents（核验源码commit cc4678498680a31d22755137c40b4d62e78c2ff1）复现 folio-case-review-v1。输入为 trials/sample.json 中明确标注虚构的座舱案例。先用单模型 qwen3:4b 生成 claims.json，再用该项目的 CodeAgent或ToolCallingAgent在循环中调用工具；可配置Managed Agents与本地/远程模型。 实现抽取→反证→人工退回→修订导出。只在已有本地Ollama可用时调用；远端Provider没有独立凭证就标未验证，不提取浏览器登录信息。注入一次模型超时和一次人工退回，记录输入hash/runId、实际模型、耗时、原始响应、结构及语义结果、人工修改。通过条件为引用S1–S5可定位、效果未知不编造、已完成产物保留、只重跑退回步骤且最终写入不重复。启动或import成功不能标业务通过，不能把机制示意当真实日志。",
+        "environment": "先在独立venv/容器按项目官方文档安装；本任务runner需配套trials目录与requirements lock。公开启动命令中@latest是入口示例，不代表与核验commit完全同版本。"
+      },
+      "score_rationale": {
+        "business": "能承接本样题的抽取/反证/交付步骤；执行生成代码必须限制工作目录和工具；轻量不等于具备持久恢复",
+        "hybrid": "Ollama/Transformers本地或LiteLLM/API远程；任务路由需额外程序/Agent逻辑",
+        "recovery": "已见运行/消息/观测或导出接口，未证明完整跨进程checkpoint与幂等恢复。执行生成代码必须限制工作目录和工具；轻量不等于具备持久恢复。脱敏、只读工具基线优先。",
+        "maintenance": "Apache-2.0；本次读取活动主仓库commit，未运行全部测试或审计插件。"
+      }
+    },
+    {
+      "id": "WF-19",
+      "rank": 19,
+      "repo": "OpenHands/OpenHands",
+      "url": "https://github.com/OpenHands/OpenHands",
+      "version_sha": "720355c9b4bab9f5b9ffad5f133d886819f193c8",
+      "version_commit_date": "2026-12-12T19:17:52Z",
+      "checked_date": "2026-12-13",
+      "stars": 95453,
+      "license": "MIT",
+      "scores": {
+        "business": 3,
+        "hybrid": 4,
+        "recovery": 3.5,
+        "maintenance": 4.5
+      },
+      "score_total": 71.0,
+      "evidence_status": "源码或文档可见",
+      "implementation_test_status": "未由本研究代理运行，前3由主任务另作实测记录",
+      "mechanism": "本机Agent Canvas与隔离conversation workspace帮助Agent读代码、执行工具、修改并验证文件。",
+      "borrow": "用于把已确定的案例网页改进落到代码与测试，工作区只挂授权副本，审查diff后交付。",
+      "execution": {
+        "client": "本机Node Agent Canvas，可选Docker conversation runtime",
+        "inference": "连接的LLM Provider决定推理位置，本地兼容模型需另测",
+        "handoff": "Agent工具/会话工作区；不把自动编码直接等同设计评审群组",
+        "data": "每会话workspace与persisted state；容器/主机volume配置决定保留位置"
+      },
+      "model_modes": {
+        "manual": "Provider模型配置手动",
+        "automatic": "自动模型路由须额外配置或代码，不默认存在",
+        "multi_agent": "适合编码Agent任务，不是开箱交互设计多角色评审"
+      },
+      "boundary": "执行权限与文件写入面较大，仅对隔离副本；本样题的设计证据审核适配成本高，因此排序靠后。企业目录许可须按实际使用查。",
+      "evidence": [
+        {
+          "title": "核验commit的README原件",
+          "url": "https://github.com/OpenHands/OpenHands/blob/720355c9b4bab9f5b9ffad5f133d886819f193c8/README.md",
+          "claim": "上述机制与安装路径的版本化来源；不等于本次运行验证"
+        },
+        {
+          "title": "官方能力/运行文档",
+          "url": "https://docs.openhands.dev/",
+          "claim": "能力、接口与约束的公开原件；网页可随发布更新"
+        }
+      ],
+      "diagram": {
+        "label": "机制示意，按一手资料重绘；不是真实运行轨迹",
+        "nodes": [
+          {
+            "id": "n0",
+            "label": "案例网站副本"
+          },
+          {
+            "id": "n1",
+            "label": "Agent Canvas任务"
+          },
+          {
+            "id": "n2",
+            "label": "沙箱读/改/测试"
+          },
+          {
+            "id": "n3",
+            "label": "人工审diff"
+          },
+          {
+            "id": "n4",
+            "label": "保留产物"
+          }
+        ],
+        "edges": [
+          {
+            "from": "n0",
+            "to": "n1",
+            "label": ""
+          },
+          {
+            "from": "n1",
+            "to": "n2",
+            "label": ""
+          },
+          {
+            "from": "n2",
+            "to": "n3",
+            "label": ""
+          },
+          {
+            "from": "n3",
+            "to": "n4",
+            "label": ""
+          }
+        ],
+        "mermaid": "flowchart LR\n  n0[\"案例网站副本\"]\n  n1[\"Agent Canvas任务\"]\n  n2[\"沙箱读/改/测试\"]\n  n3[\"人工审diff\"]\n  n4[\"保留产物\"]\n  n0 --> n1\n  n1 --> n2\n  n2 --> n3\n  n3 --> n4"
+      },
+      "screenshot": {
+        "status": "本研究代理未截取真实界面",
+        "entry": "https://openhands.dev",
+        "version": "720355c9b4bab9f5b9ffad5f133d886819f193c8",
+        "note": "无截图时使用中文机制示意，不能把示意图标为实测UI"
+      },
+      "trial": {
+        "command": "npx @openhands/agent-canvas",
+        "command_level": "官方启动/SDK环境入口，之后按action配置样题",
+        "input": "trials/sample.json：虚构座舱空调案例、来源ID S1–S5、未证实的效果主张；不是用户真实经历",
+        "action": "把相同材料和证据schema接入抽取→反证→人工退回→修订导出；先单模型再接本地/远程两个Provider。将模型ID、输入hash、runId和步骤输出写日志。",
+        "pass": "S1–S5引用存在；未证实效果保持未知；JSON结构通过；人工退回只改指定段；超时后保留已完成产物且没有重复最终写入。",
+        "limits": "凭证和服务先就绪；启动或import成功不算业务样题通过。命令未全部实跑，未锁定的包启动命令须按README固定版本再用于长期比较。",
+        "copy_instruction": "在隔离目录使用 OpenHands/OpenHands（核验源码commit 720355c9b4bab9f5b9ffad5f133d886819f193c8）复现 folio-case-review-v1。输入为 trials/sample.json 中明确标注虚构的座舱案例。先用单模型 qwen3:4b 生成 claims.json，再用该项目的 本机Agent Canvas与隔离conversation workspace帮助Agent读代码、执行工具、修改并验证文件。 实现抽取→反证→人工退回→修订导出。只在已有本地Ollama可用时调用；远端Provider没有独立凭证就标未验证，不提取浏览器登录信息。注入一次模型超时和一次人工退回，记录输入hash/runId、实际模型、耗时、原始响应、结构及语义结果、人工修改。通过条件为引用S1–S5可定位、效果未知不编造、已完成产物保留、只重跑退回步骤且最终写入不重复。启动或import成功不能标业务通过，不能把机制示意当真实日志。",
+        "environment": "先在独立venv/容器按项目官方文档安装；本任务runner需配套trials目录与requirements lock。公开启动命令中@latest是入口示例，不代表与核验commit完全同版本。"
+      },
+      "score_rationale": {
+        "business": "能承接本样题的抽取/反证/交付步骤；执行权限与文件写入面较大，仅对隔离副本；本样题的设计证据审核适配成本高，因此排序靠后",
+        "hybrid": "连接的LLM Provider决定推理位置，本地兼容模型需另测；自动模型路由须额外配置或代码，不默认存在",
+        "recovery": "已见运行/消息/观测或导出接口，未证明完整跨进程checkpoint与幂等恢复。执行权限与文件写入面较大，仅对隔离副本；本样题的设计证据审核适配成本高，因此排序靠后。企业目录许可须按实际使用查。",
+        "maintenance": "MIT；本次读取活动主仓库commit，未运行全部测试或审计插件。"
+      }
+    },
+    {
+      "id": "WF-20",
+      "rank": 20,
+      "repo": "open-webui/open-webui",
+      "url": "https://github.com/open-webui/open-webui",
+      "version_sha": "f8e9e6cef585b4bb83029d717ac4bef47ddb2a28",
+      "version_commit_date": "2026-12-07T23:23:09Z",
+      "checked_date": "2026-12-13",
+      "stars": 160940,
+      "license": "Open WebUI License及历史许可，含品牌保留条件",
+      "scores": {
+        "business": 3.5,
+        "hybrid": 4.5,
+        "recovery": 2,
+        "maintenance": 3
+      },
+      "score_total": 69.0,
+      "evidence_status": "源码或文档可见",
+      "implementation_test_status": "未由本研究代理运行，前3由主任务另作实测记录",
+      "mechanism": "本机Web界面管理Ollama/OpenAI兼容连接、资料和工具；Functions/Pipelines可扩展处理路径。",
+      "borrow": "把它作为本地/远端单模型比较入口，复用同一材料和prompt，不把聊天界面自动当调度系统。",
+      "execution": {
+        "client": "本机Python/Docker服务+浏览器",
+        "inference": "Ollama本地或OpenAI兼容远程端点",
+        "handoff": "工具/Functions/Pipelines扩展；多Agent与自动路由需要自定义",
+        "data": "本地DATA_DIR数据库和文件；远端模型请求仍可离机"
+      },
+      "model_modes": {
+        "manual": "模型菜单手动切换",
+        "automatic": "Filter/Pipeline自定义才可自动路由",
+        "multi_agent": "多模型并排对话不等于独立多Agent工作流"
+      },
+      "boundary": "Open WebUI License含品牌保留条件，历史代码许可分层。对话持久化不等于业务节点检查点；适合作为基线客户端。",
+      "evidence": [
+        {
+          "title": "核验commit的README原件",
+          "url": "https://github.com/open-webui/open-webui/blob/f8e9e6cef585b4bb83029d717ac4bef47ddb2a28/README.md",
+          "claim": "上述机制与安装路径的版本化来源；不等于本次运行验证"
+        },
+        {
+          "title": "官方能力/运行文档",
+          "url": "https://docs.openwebui.com/getting-started/",
+          "claim": "能力、接口与约束的公开原件；网页可随发布更新"
+        }
+      ],
+      "diagram": {
+        "label": "机制示意，按一手资料重绘；不是真实运行轨迹",
+        "nodes": [
+          {
+            "id": "n0",
+            "label": "相同案例材料"
+          },
+          {
+            "id": "n1",
+            "label": "模型菜单对照"
+          },
+          {
+            "id": "n2",
+            "label": "单模型回答"
+          },
+          {
+            "id": "n3",
+            "label": "人工反证"
+          },
+          {
+            "id": "n4",
+            "label": "导出对话"
+          }
+        ],
+        "edges": [
+          {
+            "from": "n0",
+            "to": "n1",
+            "label": ""
+          },
+          {
+            "from": "n1",
+            "to": "n2",
+            "label": ""
+          },
+          {
+            "from": "n2",
+            "to": "n3",
+            "label": ""
+          },
+          {
+            "from": "n3",
+            "to": "n4",
+            "label": ""
+          }
+        ],
+        "mermaid": "flowchart LR\n  n0[\"相同案例材料\"]\n  n1[\"模型菜单对照\"]\n  n2[\"单模型回答\"]\n  n3[\"人工反证\"]\n  n4[\"导出对话\"]\n  n0 --> n1\n  n1 --> n2\n  n2 --> n3\n  n3 --> n4"
+      },
+      "screenshot": {
+        "status": "本研究代理未截取真实界面",
+        "entry": "https://openwebui.com",
+        "version": "f8e9e6cef585b4bb83029d717ac4bef47ddb2a28",
+        "note": "无截图时使用中文机制示意，不能把示意图标为实测UI"
+      },
+      "trial": {
+        "command": "DATA_DIR=./folio-open-webui uvx --python 3.12 open-webui@latest serve --host 127.0.0.1",
+        "command_level": "官方启动/SDK环境入口，之后按action配置样题",
+        "input": "trials/sample.json：虚构座舱空调案例、来源ID S1–S5、未证实的效果主张；不是用户真实经历",
+        "action": "把相同材料和证据schema接入抽取→反证→人工退回→修订导出；先单模型再接本地/远程两个Provider。将模型ID、输入hash、runId和步骤输出写日志。",
+        "pass": "S1–S5引用存在；未证实效果保持未知；JSON结构通过；人工退回只改指定段；超时后保留已完成产物且没有重复最终写入。",
+        "limits": "凭证和服务先就绪；启动或import成功不算业务样题通过。命令未全部实跑，未锁定的包启动命令须按README固定版本再用于长期比较。",
+        "copy_instruction": "在隔离目录使用 open-webui/open-webui（核验源码commit f8e9e6cef585b4bb83029d717ac4bef47ddb2a28）复现 folio-case-review-v1。输入为 trials/sample.json 中明确标注虚构的座舱案例。先用单模型 qwen3:4b 生成 claims.json，再用该项目的 本机Web界面管理Ollama/OpenAI兼容连接、资料和工具；Functions/Pipelines可扩展处理路径。 实现抽取→反证→人工退回→修订导出。只在已有本地Ollama可用时调用；远端Provider没有独立凭证就标未验证，不提取浏览器登录信息。注入一次模型超时和一次人工退回，记录输入hash/runId、实际模型、耗时、原始响应、结构及语义结果、人工修改。通过条件为引用S1–S5可定位、效果未知不编造、已完成产物保留、只重跑退回步骤且最终写入不重复。启动或import成功不能标业务通过，不能把机制示意当真实日志。",
+        "environment": "先在独立venv/容器按项目官方文档安装；本任务runner需配套trials目录与requirements lock。公开启动命令中@latest是入口示例，不代表与核验commit完全同版本。"
+      },
+      "score_rationale": {
+        "business": "能承接本样题的抽取/反证/交付步骤；Open WebUI License含品牌保留条件，历史代码许可分层",
+        "hybrid": "Ollama本地或OpenAI兼容远程端点；Filter/Pipeline自定义才可自动路由",
+        "recovery": "已见运行/消息/观测或导出接口，未证明完整跨进程checkpoint与幂等恢复。Open WebUI License含品牌保留条件，历史代码许可分层。对话持久化不等于业务节点检查点；适合作为基线客户端。",
+        "maintenance": "Open WebUI License及历史许可，含品牌保留条件；本次读取活动主仓库commit，未运行全部测试或审计插件。"
+      }
+    }
+  ]
+}

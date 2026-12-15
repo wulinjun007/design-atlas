@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-13",
+  "type": "原创数据图与无音轨机制视频，非截图/录屏",
+  "source": "trials/results/langgraph-timeout-v2/trial.json and langgraph-return-v2/trial.json; trials/sample.json",
+  "font": "System STHeiti, rasterized text only; no font file redistributed",
+  "video": {
+    "width": 1280,
+    "height": 720,
+    "fps": 24,
+    "duration_s": 20,
+    "audio": false
+  },
+  "files": {
+    "recovery-transcript.md": {
+      "bytes": 402,
+      "sha256": "37fb0eff8ce1a18930b750dd6b843d96f3808060acd31abbd651e2b4b0c56577"
+    },
+    "recovery-path.png": {
+      "bytes": 96455,
+      "sha256": "b067d16ba408c912cd82759bc23ce3f8f39644e83ec9da74c85015113bbfecb0"
+    },
+    "recovery-path-mobile.png": {
+      "bytes": 89703,
+      "sha256": "2f7234b69e41ea674b828242a203564ba9ac276cbbe52caecbc58d4f02d252f1"
+    },
+    "recovery-replay.vtt": {
+      "bytes": 451,
+      "sha256": "33d0dd3868b3a162724a7ca99099cd50933dce3554be086e85e9589227c53a36"
+    },
+    "recovery-poster.png": {
+      "bytes": 71039,
+      "sha256": "9d157330695fed3e3c01f9949b6239877665ecddf493db434d467170e5b7bc9d"
+    },
+    "evidence-map-mobile.png": {
+      "bytes": 108716,
+      "sha256": "47fbf60421459f1790f82a67710f948959a845d7f940a76de6ae5d372c23760d"
+    },
+    "deliverable-preview.png": {
+      "bytes": 75429,
+      "sha256": "2a7d01620cd22dc4d08d7ba10724150c68a08a2c10a4837b6b69c79ea3b68a16"
+    },
+    "recovery-replay.mp4": {
+      "bytes": 180265,
+      "sha256": "79e64d225b824198329e24c9163b284af70c4f479f01bdc4b82c52c365031899"
+    },
+    "evidence-map.png": {
+      "bytes": 134300,
+      "sha256": "689aefa4de0558f84c99e1600154ffb906ba2db973390e1ab5813c896beca896"
+    }
+  }
+}

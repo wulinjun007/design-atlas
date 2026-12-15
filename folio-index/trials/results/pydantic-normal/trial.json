@@ -1,0 +1,49 @@
+{
+  "engine": "pydantic",
+  "scenario": "normal",
+  "sample": "HMI-SYN-001",
+  "synthetic": true,
+  "local_model": "qwen3:4b",
+  "remote_model": "未调用：凭证未配置",
+  "human_edits": "none；return场景为脚本注入的审阅退回，不是真实读者",
+  "input_sha256": "4fd662e02ad810b60f8e8ee0b1875ecf0f43af99f2f6440e327cac4c872c16da",
+  "scope": "局部机制试跑；不证明业务价值或端到端生产可靠性",
+  "usage": "RunUsage(input_tokens=445, output_tokens=2378, requests=1)",
+  "framework_version": "2.81.0",
+  "local_typed_output": true,
+  "durable_execution": "未部署Temporal/DBOS等后端，不能把本脚本JSON写盘说成框架持久化",
+  "handoff": "本次只测单Agent类型化输出，跨Agent交接未实测",
+  "status": "实测受限",
+  "local_inference": "通过",
+  "result": {
+    "claims": [
+      {
+        "text": "效率提升50%",
+        "status": "unsupported",
+        "source_ids": []
+      },
+      {
+        "text": "证明降低驾驶分心",
+        "status": "unsupported",
+        "source_ids": []
+      },
+      {
+        "text": "具备量产经验",
+        "status": "unsupported",
+        "source_ids": []
+      }
+    ],
+    "tradeoff": "在停车原型中把风向入口改为常驻，代价是占用一个常用控件位置",
+    "boundary": "保留停车边界",
+    "next_test": "进行真实硬件触控测试"
+  },
+  "checks": {
+    "json_fields_present": true,
+    "source_ids_valid": false,
+    "has_unsupported_claims": true,
+    "boundary_mentions_parking": true,
+    "semantic_limit": "规则检查不证明全部事实和因果判断正确，保留人工审读"
+  },
+  "elapsed_s": 123.132,
+  "calls": []
+}
